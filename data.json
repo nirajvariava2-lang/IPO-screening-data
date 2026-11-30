@@ -1,6 +1,6 @@
 {
- "as_of": "2026-11-27T12:00:44.457403+05:30",
- "as_of_label": "27 Nov 2026, 12:00 IST",
+ "as_of": "2026-11-30T10:10:27.588812+05:30",
+ "as_of_label": "30 Nov 2026, 10:10 IST",
  "rows": [
   {
    "company": "Crystal Crop Protection",
@@ -117,9 +117,9 @@
     "ocf": 256.0,
     "ocf_unit": "cr",
     "ind_name": "Pesticides & Agrochemicals",
-    "ind_pe": 17.7,
+    "ind_pe": 17.8,
     "ind_n": 23,
-    "cur_pe": 31.1,
+    "cur_pe": 30.1,
     "rel": 0.46
    },
    "f3_ind": "P",
@@ -434,7 +434,7 @@
     "ind_name": "Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)",
     "ind_pe": 18.3,
     "ind_n": 12,
-    "cur_pe": 21.2,
+    "cur_pe": 21.4,
     "rel": 1.02
    },
    "f3_ind": "F"
@@ -750,7 +750,7 @@
     "ind_name": "Industrial Products",
     "ind_pe": 30.5,
     "ind_n": 21,
-    "cur_pe": 58.4,
+    "cur_pe": 57.7,
     "rel": 1.22
    },
    "f3_ind": "F"
@@ -854,7 +854,7 @@
     "ind_name": "Medical Equipment & Supplies",
     "ind_pe": 36.6,
     "ind_n": 18,
-    "cur_pe": 77.6,
+    "cur_pe": 76.3,
     "rel": 1.58
    },
    "f3_ind": "F"
@@ -968,7 +968,7 @@
     "ind_name": "Telecom - Cellular & Fixed line services",
     "ind_pe": 40.1,
     "ind_n": 8,
-    "cur_pe": 40.6,
+    "cur_pe": 40.9,
     "rel": 0.83
    },
    "f3_ind": "P"
@@ -1084,7 +1084,7 @@
     "ind_name": "Hospital",
     "ind_pe": 50.6,
     "ind_n": 31,
-    "cur_pe": 129.0,
+    "cur_pe": 135.0,
     "rel": 0.75
    },
    "f3_ind": "P"
@@ -1300,7 +1300,7 @@
     "ind_name": "Gems, Jewellery And Watches",
     "ind_pe": 16.9,
     "ind_n": 58,
-    "cur_pe": 15.3,
+    "cur_pe": 15.6,
     "rel": 1.15
    },
    "f3_ind": "F"
@@ -1409,7 +1409,7 @@
     "ind_name": "IT Enabled Services",
     "ind_pe": 20.4,
     "ind_n": 70,
-    "cur_pe": 17.8,
+    "cur_pe": 17.6,
     "rel": 0.95
    },
    "f3_ind": "P"
@@ -1534,7 +1534,7 @@
     "ind_name": "Hospital",
     "ind_pe": 50.6,
     "ind_n": 31,
-    "cur_pe": 93.0,
+    "cur_pe": 97.9,
     "rel": 1.99
    },
    "f3_ind": "F"
@@ -1754,7 +1754,7 @@
     "ind_name": "Residential, Commercial Projects",
     "ind_pe": 23.7,
     "ind_n": 95,
-    "cur_pe": 12.5,
+    "cur_pe": 12.4,
     "rel": 0.83
    },
    "f3_ind": "P"
@@ -1866,7 +1866,7 @@
     "ind_name": "Speciality Retail",
     "ind_pe": 26.7,
     "ind_n": 24,
-    "cur_pe": 64.2,
+    "cur_pe": 65.2,
     "rel": 1.99
    },
    "f3_ind": "F"
@@ -2007,7 +2007,7 @@
     "ind_name": "Heavy Electrical Equipment",
     "ind_pe": 30.0,
     "ind_n": 48,
-    "cur_pe": 49.5,
+    "cur_pe": 49.6,
     "rel": 1.29
    },
    "f3_ind": "F"
@@ -2160,7 +2160,7 @@
     "ind_name": "Financial Technology (Fintech)",
     "ind_pe": 28.6,
     "ind_n": 12,
-    "cur_pe": 18.1,
+    "cur_pe": 18.5,
     "rel": 0.3
    },
    "f3_ind": "P"
@@ -2268,7 +2268,7 @@
     "ind_name": "Stockbroking & Allied",
     "ind_pe": 16.8,
     "ind_n": 32,
-    "cur_pe": 24.3,
+    "cur_pe": 24.9,
     "rel": 1.6
    },
    "f3_ind": "F"
@@ -2616,7 +2616,7 @@
     "ind_name": "Telecom - Equipment & Accessories",
     "ind_pe": 54.1,
     "ind_n": 11,
-    "cur_pe": 82.0,
+    "cur_pe": 82.6,
     "rel": 0.44
    },
    "f3_ind": "P"
@@ -2732,7 +2732,7 @@
     "ind_name": "Metals & Mining",
     "ind_pe": 19.2,
     "ind_n": 8,
-    "cur_pe": 16.1,
+    "cur_pe": 16.4,
     "rel": 1.03
    },
    "f3_ind": "F"
@@ -2845,7 +2845,7 @@
     "ind_name": "Non - Ferrous Metals",
     "ind_pe": 19.2,
     "ind_n": 24,
-    "cur_pe": 24.1,
+    "cur_pe": 25.0,
     "rel": 1.08
    },
    "f3_ind": "F"
@@ -2954,7 +2954,7 @@
     "ind_name": "E-Retail/ E-Commerce",
     "ind_pe": 53.8,
     "ind_n": 14,
-    "cur_pe": 75.8,
+    "cur_pe": 77.5,
     "rel": 0.76
    },
    "f3_ind": "P"
@@ -3061,7 +3061,7 @@
     "ind_name": "Heavy Electrical Equipment",
     "ind_pe": 30.0,
     "ind_n": 48,
-    "cur_pe": 45.1,
+    "cur_pe": 46.7,
     "rel": 1.19
    },
    "f3_ind": "F"
@@ -3178,7 +3178,7 @@
     "ind_name": "Civil Construction",
     "ind_pe": 13.8,
     "ind_n": 124,
-    "cur_pe": 13.4,
+    "cur_pe": 13.0,
     "rel": 1.07
    },
    "f3_ind": "F"
@@ -3292,7 +3292,7 @@
     "ind_name": "Medical Equipment & Supplies",
     "ind_pe": 36.6,
     "ind_n": 18,
-    "cur_pe": 234.0,
+    "cur_pe": 237.0,
     "rel": 1.55
    },
    "f3_ind": "F"
@@ -3407,7 +3407,7 @@
     "ind_name": "Gems, Jewellery And Watches",
     "ind_pe": 16.9,
     "ind_n": 58,
-    "cur_pe": 16.0,
+    "cur_pe": 17.0,
     "rel": 0.66
    },
    "f3_ind": "P"
@@ -3526,7 +3526,7 @@
     "ind_name": "Dairy Products",
     "ind_pe": 31.9,
     "ind_n": 11,
-    "cur_pe": 160.0,
+    "cur_pe": 159.0,
     "rel": 2.66
    },
    "f3_ind": "F"
@@ -3639,7 +3639,7 @@
     "ind_name": "Chemicals & Petrochemicals",
     "ind_pe": 35.4,
     "ind_n": 95,
-    "cur_pe": 105.0,
+    "cur_pe": 109.0,
     "rel": 1.63
    },
    "f3_ind": "F"
@@ -3751,7 +3751,7 @@
     "ind_name": "Gems, Jewellery And Watches",
     "ind_pe": 16.9,
     "ind_n": 58,
-    "cur_pe": 15.5,
+    "cur_pe": 15.6,
     "rel": 0.96
    },
    "f3_ind": "P"
@@ -3873,7 +3873,7 @@
     "ind_name": "Plastic Products - Industrial",
     "ind_pe": 19.1,
     "ind_n": 38,
-    "cur_pe": 19.8,
+    "cur_pe": 20.0,
     "rel": 0.5
    },
    "f3_ind": "P"
@@ -3986,7 +3986,7 @@
     "ind_name": "Water Supply & Management",
     "ind_pe": 16.5,
     "ind_n": 8,
-    "cur_pe": 41.2,
+    "cur_pe": 41.3,
     "rel": 1.17
    },
    "f3_ind": "F"
@@ -4096,7 +4096,7 @@
     "ind_name": "Iron & Steel Products",
     "ind_pe": 20.3,
     "ind_n": 91,
-    "cur_pe": 29.2,
+    "cur_pe": 29.3,
     "rel": 0.71
    },
    "f3_ind": "P"
@@ -4212,7 +4212,7 @@
     "ind_name": "Other Industrial Products",
     "ind_pe": 24.4,
     "ind_n": 33,
-    "cur_pe": 29.1,
+    "cur_pe": 29.2,
     "rel": 0.91
    },
    "f3_ind": "P"
@@ -4329,7 +4329,7 @@
     "ind_name": "Industrial Products",
     "ind_pe": 30.5,
     "ind_n": 138,
-    "cur_pe": 57.0,
+    "cur_pe": 58.6,
     "rel": 1.16
    },
    "f3_ind": "F"
@@ -4445,7 +4445,7 @@
     "ind_name": "Auto Components & Equipments",
     "ind_pe": 26.5,
     "ind_n": 130,
-    "cur_pe": 26.8,
+    "cur_pe": 27.0,
     "rel": 0.87
    },
    "f3_ind": "P"
@@ -4560,7 +4560,7 @@
     "ind_name": "Oil, Gas & Consumable Fuels",
     "ind_pe": 13.4,
     "ind_n": 8,
-    "cur_pe": 20.7,
+    "cur_pe": 20.5,
     "rel": 1.31
    },
    "f3_ind": "F"
@@ -4677,7 +4677,7 @@
     "ind_name": "Cables - Electricals",
     "ind_pe": 20.1,
     "ind_n": 21,
-    "cur_pe": 15.1,
+    "cur_pe": 14.7,
     "rel": 0.78
    },
    "f3_ind": "P"
@@ -4806,7 +4806,7 @@
     "ind_name": "Iron & Steel Products",
     "ind_pe": 20.3,
     "ind_n": 8,
-    "cur_pe": 22.7,
+    "cur_pe": 23.0,
     "rel": 0.92
    },
    "f3_ind": "P"
@@ -4909,7 +4909,7 @@
     "ind_name": "Film Production, Distribution & Exhibition",
     "ind_pe": 47.3,
     "ind_n": 14,
-    "cur_pe": 50.1,
+    "cur_pe": 50.4,
     "rel": 0.59
    },
    "f3_ind": "P"
@@ -5026,7 +5026,7 @@
     "ind_name": "Gems, Jewellery And Watches",
     "ind_pe": 16.9,
     "ind_n": 58,
-    "cur_pe": 24.3,
+    "cur_pe": 24.2,
     "rel": 0.82
    },
    "f3_ind": "P"
@@ -5144,7 +5144,7 @@
     "ind_name": "Packaging",
     "ind_pe": 16.7,
     "ind_n": 51,
-    "cur_pe": 25.5,
+    "cur_pe": 25.6,
     "rel": 1.34
    },
    "f3_ind": "F"
@@ -5375,7 +5375,7 @@
     "ind_name": "Auto Components & Equipments",
     "ind_pe": 26.5,
     "ind_n": 130,
-    "cur_pe": 74.3,
+    "cur_pe": 75.6,
     "rel": 1.69
    },
    "f3_ind": "F"
@@ -5487,7 +5487,7 @@
     "ind_name": "Industrial Products",
     "ind_pe": 30.5,
     "ind_n": 138,
-    "cur_pe": 106.0,
+    "cur_pe": 108.0,
     "rel": 1.47
    },
    "f3_ind": "F"
@@ -5578,7 +5578,7 @@
     "ind_name": "Asset Management Company",
     "ind_pe": 37.0,
     "ind_n": 11,
-    "cur_pe": 35.6,
+    "cur_pe": 35.5,
     "rel": 1.03
    },
    "f3_ind": "F"
@@ -5687,7 +5687,7 @@
     "ind_name": "Cables - Electricals",
     "ind_pe": 20.1,
     "ind_n": 21,
-    "cur_pe": 21.7,
+    "cur_pe": 21.5,
     "rel": 0.99
    },
    "f3_ind": "P"
@@ -5789,7 +5789,7 @@
     "ind_name": "Other Textile Products",
     "ind_pe": 15.5,
     "ind_n": 116,
-    "cur_pe": 44.9,
+    "cur_pe": 44.4,
     "rel": 2.89
    },
    "f3_ind": "F"
@@ -5896,7 +5896,7 @@
     "ind_name": "Aluminium, Copper & Zinc Products",
     "ind_pe": 14.3,
     "ind_n": 18,
-    "cur_pe": 18.3,
+    "cur_pe": 18.2,
     "rel": 1.36
    },
    "f3_ind": "F"
@@ -6001,7 +6001,7 @@
     "ind_name": "Packaged Foods",
     "ind_pe": 44.3,
     "ind_n": 29,
-    "cur_pe": 20.0,
+    "cur_pe": 19.7,
     "rel": 0.35
    },
    "f3_ind": "P"
@@ -6055,10 +6055,7 @@
     "promoter_pre": 95.03,
     "promoter_post": 83.88,
     "anchor_cr": 360.0,
-    "sub_total": 5.51,
-    "sub_qib": 13.8,
-    "sub_nii": 4.81,
-    "sub_retail": 1.08,
+    "sub_total": 4.17,
     "rev_cagr": 28.4,
     "pat_cagr": 23.0,
     "revenue": [
@@ -6102,7 +6099,7 @@
     "ind_name": "Asset Management Company",
     "ind_pe": 37.0,
     "ind_n": 11,
-    "cur_pe": 43.4,
+    "cur_pe": 42.0,
     "rel": 0.9
    },
    "f1": "F",
@@ -6234,7 +6231,7 @@
     "ind_name": "Waste Management",
     "ind_pe": 21.0,
     "ind_n": 14,
-    "cur_pe": 27.0,
+    "cur_pe": 26.9,
     "rel": 25.76
    },
    "f1": "F",
@@ -6546,7 +6543,7 @@
     "ind_name": "Gems, Jewellery And Watches",
     "ind_pe": 16.9,
     "ind_n": 8,
-    "cur_pe": 15.5,
+    "cur_pe": 15.4,
     "rel": 0.95
    },
    "f3_ind": "P",
@@ -6664,7 +6661,7 @@
     "ind_name": "Residential, Commercial Projects",
     "ind_pe": 23.7,
     "ind_n": 8,
-    "cur_pe": 32.9,
+    "cur_pe": 32.8,
     "rel": 1.02
    },
    "f3_ind": "F"
@@ -6885,7 +6882,7 @@
     "ind_name": "Iron & Steel Products",
     "ind_pe": 20.3,
     "ind_n": 91,
-    "cur_pe": 38.2,
+    "cur_pe": 38.8,
     "rel": 1.21
    },
    "f3_ind": "F"
@@ -7006,7 +7003,7 @@
     "ind_name": "IT - Services",
     "ind_pe": 32.2,
     "ind_n": 70,
-    "cur_pe": 20.1,
+    "cur_pe": 20.9,
     "rel": 0.81
    },
    "f3_ind": "P"
@@ -7236,7 +7233,7 @@
     "ind_name": "Diversified Commercial Services",
     "ind_pe": 15.5,
     "ind_n": 61,
-    "cur_pe": 224.0,
+    "cur_pe": 227.0,
     "rel": 2.27
    },
    "f3_ind": "F"
@@ -7352,7 +7349,7 @@
     "ind_name": "Ceramics",
     "ind_pe": 24.3,
     "ind_n": 9,
-    "cur_pe": 31.4,
+    "cur_pe": 33.1,
     "rel": 2.5
    },
    "f3_ind": "F"
@@ -7472,7 +7469,7 @@
     "ind_name": "Other Textile Products",
     "ind_pe": 15.5,
     "ind_n": 116,
-    "cur_pe": 20.5,
+    "cur_pe": 21.4,
     "rel": 1.07
    },
    "f3_ind": "F"
@@ -7568,7 +7565,7 @@
     "ind_name": "Capital Markets",
     "ind_pe": 39.0,
     "ind_n": 25,
-    "cur_pe": 53.8,
+    "cur_pe": 54.2,
     "rel": 0.91
    },
    "f3_ind": "P"
@@ -7689,7 +7686,7 @@
     "ind_name": "Auto Components & Equipments",
     "ind_pe": 26.5,
     "ind_n": 130,
-    "cur_pe": 101.0,
+    "cur_pe": 105.0,
     "rel": 3.48
    },
    "f3_ind": "F"
@@ -7922,7 +7919,7 @@
     "ind_name": "Financial Technology (Fintech)",
     "ind_pe": 28.6,
     "ind_n": 12,
-    "cur_pe": 28.1,
+    "cur_pe": 26.3,
     "rel": 1.08
    },
    "f3_ind": "F"
@@ -8143,7 +8140,7 @@
     "ind_name": "Specialty Chemicals",
     "ind_pe": 35.7,
     "ind_n": 95,
-    "cur_pe": 101.0,
+    "cur_pe": 102.0,
     "rel": 1.35
    },
    "f3_ind": "F"
@@ -8372,7 +8369,7 @@
     "ind_name": "Capital Markets",
     "ind_pe": 39.0,
     "ind_n": 11,
-    "cur_pe": 18.6,
+    "cur_pe": 18.0,
     "rel": 0.71
    }
   },
@@ -8493,7 +8490,7 @@
     "ind_name": "Logistics Solution Provider",
     "ind_pe": 21.3,
     "ind_n": 48,
-    "cur_pe": 29.5,
+    "cur_pe": 35.4,
     "rel": 1.48
    }
   },
@@ -8501,44 +8498,48 @@
    "company": "Integris Medtech",
    "group": "Upcoming",
    "new": true,
-   "timing": "TBA",
-   "flag": "Fresh Rs 600 cr + OFS 1.08 cr shares (price band not declared); net proceeds all debt repayment/prepayment (F2 FAIL); promoter pre-issue 83.24%; FY25 total income Rs 1,959.58 cr vs FY24 1,582.26 cr, PAT 70.68 vs -4.88 (negative base). Price band, F4/F8 pending.",
+   "timing": "04-Dec",
+   "flag": "Fresh Rs 600 cr + OFS Rs 512.60 cr (53.9% fresh), band 450-473, opens 4-8 Dec 2026; objects are debt repayment, incl. at subsidiaries (F2 FAIL); post-issue P/E 32.6x (Chittorgarh); promoter 83.24% pre / 66.28% post, facilities-agreement pledge to be confirmed in RHP; total income FY24 1582.26 -> FY26 2656.76 cr, PAT -4.88 -> 291.65 cr (negative base). F4/F8 pending.",
    "source_url": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
    "source_label": "Chittorgarh",
    "status": "Upcoming",
    "sources": {
     "f2": "Objects: repayment/prepayment of borrowings Rs 509.85 cr + subsidiaries Rs 93.87 cr + step-down Rs 415.98 cr; no productive capex (Chittorgarh objects table)",
-    "f5": "Operating cash flow Rs 155.54 cr in FY25 (FY24 97.26 cr) (p.512, SEBI DRHP Oct 23, 2025 (https://www.sebi.gov.in/sebi_data/attachdocs/oct-2025/1761204614130_1020.pdf)); D/E 0.63 at Mar 2025 (Chittorgarh)"
+    "f5": "Operating cash flow Rs 155.54 cr in FY25 (FY24 97.26 cr) (p.512, SEBI DRHP Oct 23, 2025 (https://www.sebi.gov.in/sebi_data/attachdocs/oct-2025/1761204614130_1020.pdf)); D/E 0.63 at Mar 2025 (Chittorgarh)",
+    "f1": "Fresh Rs 600.00 cr of Rs 1,112.60 cr = 53.9% < 90% (Chittorgarh https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/)",
+    "f3": "Post-issue P/E 32.6x at Rs 473 (Chittorgarh valuation table, appears to annualise the Jun 2026 quarter); on FY26 PAT 291.65 cr against market cap 5,724.39 cr it would be about 19.6x (https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/)"
    },
    "u_reasons": {
-    "f7": "Post-issue holding depends on the price band, not declared; pre-issue 83.24%, no pledge at DRHP date (p.111; facilities agreement provides for a pledge)",
+    "f7": "Post-issue holding 66.28% (Chittorgarh) meets 50%, but pledge status is not settled: no pledge at DRHP date (p.111), yet a facilities agreement requires a promoter pledge, with re-pledge if listing is not completed within 20 business days of the RHP (DRHP pp.44-45). Confirm in RHP",
     "f8": "No auditor qualification (DRHP p.24), but anchor bidding not yet held",
-    "f3": "Price band and dates not declared (Chittorgarh shows [.]), so post-issue P/E is not available",
-    "f6": "FY23 PAT was a loss, so PAT CAGR FY23-25 is not computable (total income CAGR 19.6%)",
-    "f1": "Price band not declared, so fresh share of the issue cannot be computed",
-    "f4": "Issue dates not announced"
+    "f6": "FY24 PAT was a loss (-4.88 cr), so PAT CAGR FY24-26 is not computable (total income CAGR 29.6%) (Chittorgarh restated)",
+    "f4": "Issue opens 4 Dec 2026; no subscription yet"
    },
    "stale": {
     "f5": "FY25"
    },
    "soft": {},
-   "f1": "U",
+   "f1": "F",
    "f2": "F",
-   "f3": "U",
+   "f3": "F",
    "f4": "U",
    "f5": "P",
    "f6": "U",
    "f7": "U",
    "f8": "U",
    "passed": 1,
-   "fails": 1,
-   "unknown": 6,
+   "fails": 3,
+   "unknown": 4,
    "verdict": "Rejected",
    "m": {
-    "price_band": "",
+    "price_band": "₹450 to ₹473",
+    "lot": "31 Shares",
     "sale_type": "Fresh capital cum OFS",
-    "dates": "[.]",
+    "dates": "4 to 8 Dec, 2026",
+    "issue_cr": 1112.6,
     "fresh_cr": 600.0,
+    "ofs_cr": 512.6,
+    "fresh_pct": 53.9,
     "objects": [
      [
       "Repayment/ prepayment, in full or in part, of certain outstanding borrowings, interest accrued and prepayment penalties, as applicable, availed by:",
@@ -8557,49 +8558,56 @@
       null
      ]
     ],
-    "eps_pre": 6.52,
+    "pe_pre": 17.57,
+    "pe_post": 32.6,
+    "eps_pre": 26.92,
+    "eps_post": 14.51,
+    "mcap_pre": 5124.39,
+    "mcap_post": 5724.39,
     "promoter_pre": 83.24,
-    "rev_cagr": 19.6,
+    "promoter_post": 66.28,
+    "rev_cagr": 29.6,
     "revenue": [
-     508.93,
+     744.03,
+     2656.76,
      1959.58,
-     1582.26,
-     1369.66
+     1582.26
     ],
     "pat": [
-     267.57,
+     43.9,
+     291.65,
      70.68,
-     -4.88,
-     -40.54
+     -4.88
     ],
     "periods": [
-     "30 Jun 2025",
+     "30 Jun 2026",
+     "31 Mar 2026",
      "31 Mar 2025",
-     "31 Mar 2024",
-     "31 Mar 2023"
+     "31 Mar 2024"
     ],
     "borrowing": [
-     793.42,
+     831.14,
+     832.46,
      1729.46,
-     813.1,
-     556.54
+     813.1
     ],
     "networth": [
-     3889.99,
+     3836.3,
+     3789.75,
      2752.52,
-     2681.02,
-     2629.52
+     2681.02
     ],
-    "de_calc": 0.2,
-    "roe": "5.35%",
-    "roce": "14.51%",
-    "ronw": "1.48%",
-    "pat_margin": "3.72%",
-    "ebitda_margin": "16.26%",
-    "de": 0.2,
+    "de_calc": 0.22,
+    "roe": "1.88%",
+    "roce": "5.94%",
+    "ronw": "1.08%",
+    "pat_margin": "5.98%",
+    "ebitda_margin": "16.90%",
+    "de": 0.22,
     "de_period": "latest restated period (borrowing / net worth)"
    },
-   "f3_ind": "U"
+   "f3_ind": "F",
+   "post_pe": 32.6
   },
   {
    "company": "Foodlink F&B Holdings",
@@ -8724,12 +8732,12 @@
    "new": true,
    "timing": "02-Dec",
    "status": "Upcoming",
-   "flag": "Fresh issue only (2.70 crore shares, price band not declared); net proceeds Rs 120 cr incremental working capital; promoter 91.37% pre / 65.69% post; revenue CAGR FY24-26 20.0%, PAT CAGR 32.2%. Price band, F4/F5 OCF/F7 pledge/F8 pending.",
+   "flag": "Fresh issue only (2.70 crore shares, price band not declared); net proceeds Rs 120 cr incremental working capital; promoter 91.37% pre / 65.69% post; revenue CAGR FY24-26 20.0%, PAT CAGR 32.2%. Price band, F4/F5 OCF/F7 pledge/F8 pending. Update 30 Nov: Chittorgarh restated post-issue P/E to 24.07x on FY26 earnings (F3 now pass).",
    "source_url": "https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/",
    "source_label": "Chittorgarh",
    "f1": "P",
    "f2": "P",
-   "f3": "F",
+   "f3": "P",
    "f4": "U",
    "f5": "P",
    "f6": "P",
@@ -8741,7 +8749,7 @@
     "f5": "Operating cash flow Rs 16.78 cr in FY25 (latest full year; half year to Sep 2025 was -2.01 cr; FY23 -7.92 cr) (p.397, SEBI DRHP Apr 16, 2026 (https://www.sebi.gov.in/sebi_data/attachdocs/apr-2026/1776339007769_1226.pdf)); D/E 0.75 at Mar 2026 (Chittorgarh)",
     "f6": "Total income 392.14 (FY24) -> 564.74 cr (FY26): CAGR 20.0%; PAT 14.83 -> 25.90 cr: CAGR 32.2% (Chittorgarh restated)",
     "f7": "Post-issue promoter holding 65.69% (Chittorgarh); no promoter shares pledged (p.92, SEBI DRHP Apr 16, 2026 (https://www.sebi.gov.in/sebi_data/attachdocs/apr-2026/1776339007769_1226.pdf))",
-    "f3": "Band Rs 60-65 now declared; Chittorgarh valuation table post-issue P/E 51.59x > 25x (post EPS 1.26 appears to annualise the Jun 2026 quarter; pre-issue P/E on FY26 EPS is 17.33x, and FY26 PAT 25.90 cr against post-issue market cap 624.27 cr would be about 24.1x) (https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/)"
+    "f3": "Post-issue P/E 24.07x at Rs 65 <= 25x (post EPS 2.70, market cap 624.27 cr; Chittorgarh valuation table re-read 30 Nov 2026, https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/). Changed from F: the table earlier showed 51.59x on an annualised Jun 2026 quarter and has since been restated to FY26 earnings"
    },
    "u_reasons": {
     "f8": "No auditor qualification not given effect (SEBI abridged prospectus p.8), but anchor bidding not yet held",
@@ -8752,8 +8760,8 @@
     "f7": "FY25"
    },
    "soft": {},
-   "passed": 5,
-   "fails": 1,
+   "passed": 6,
+   "fails": 0,
    "unknown": 2,
    "verdict": "Provisional",
    "m": {
@@ -8775,9 +8783,9 @@
      ]
     ],
     "pe_pre": 17.33,
-    "pe_post": 51.59,
+    "pe_post": 24.07,
     "eps_pre": 3.75,
-    "eps_post": 1.26,
+    "eps_post": 2.7,
     "mcap_pre": 448.77,
     "mcap_post": 624.27,
     "promoter_pre": 91.37,
@@ -8785,46 +8793,41 @@
     "rev_cagr": 20.0,
     "pat_cagr": 32.2,
     "revenue": [
-     142.82,
      564.74,
      477.29,
      392.14
     ],
     "pat": [
-     3.02,
      25.9,
      18.21,
      14.83
     ],
     "periods": [
-     "30 Jun 2026",
      "31 Mar 2026",
      "31 Mar 2025",
      "31 Mar 2024"
     ],
     "borrowing": [
-     92.12,
      87.34,
      84.77,
      80.16
     ],
     "networth": [
-     119.32,
      116.74,
      73.26,
      60.11
     ],
-    "de_calc": 0.77,
+    "de_calc": 0.75,
     "roe": "2.56%",
     "roce": "2.94%",
     "ronw": "2.53%",
     "pat_margin": "2.12%",
     "ebitda_margin": "5.41%",
-    "de": 0.77,
+    "de": 0.75,
     "de_period": "latest restated period (borrowing / net worth)"
    },
-   "f3_ind": "F",
-   "post_pe": 51.59
+   "f3_ind": "P",
+   "post_pe": 24.07
   },
   {
    "company": "Matangi Rubber",
@@ -8929,6 +8932,217 @@
     "de_period": "latest restated period (borrowing / net worth)"
    },
    "f3_ind": "P"
+  },
+  {
+   "company": "Swara Baby Products",
+   "group": "Upcoming",
+   "new": true,
+   "timing": "02-Dec",
+   "status": "Upcoming",
+   "flag": "Fresh Rs 499.88 cr + OFS Rs 300.00 cr (62.5% fresh), band 105-111, opens 2-4 Dec 2026; capex Rs 198.21 cr vs loan repayment Rs 127.50 cr; post-issue P/E 48.26x (Chittorgarh); promoter 100% pre / 75.09% post; total income FY24 766.61 -> FY26 1212.44 cr, PAT 93.97 -> 95.59 cr. F4/F8 pending until bidding.",
+   "source_url": "https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/",
+   "source_label": "Chittorgarh",
+   "f1": "F",
+   "f2": "P",
+   "f3": "F",
+   "f4": "U",
+   "f5": "P",
+   "f6": "F",
+   "f7": "P",
+   "f8": "U",
+   "post_pe": 48.26,
+   "sources": {
+    "f1": "Fresh Rs 499.88 cr of Rs 799.88 cr = 62.5% < 90% (Chittorgarh https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/)",
+    "f2": "Objects: project capex Rs 198.21 cr vs borrowing repayment Rs 100.00 cr + Rs 27.50 cr (subsidiaries); rest unidentified acquisitions/GCP (Chittorgarh objects table)",
+    "f3": "Post-issue P/E 48.26x at Rs 111 (Chittorgarh valuation table; appears to annualise the Jun 2026 quarter). On FY26 PAT 95.59 cr against post-issue market cap 3,211.56 cr it is about 33.6x, still above 25x",
+    "f5": "FY26 operating cash flow Rs 18.48 cr (FY25 Rs 61.36 cr, FY24 Rs 52.38 cr) (p.81 and p.432); D/E 0.81 at Mar 2026 (p.382). SEBI DRHP Jul 02, 2026 (https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1783337424176_1299.pdf)",
+    "f6": "Total income 766.61 cr (FY24) -> 1,212.44 cr (FY26): CAGR 25.8%; PAT 93.97 -> 95.59 cr: CAGR 0.9% < 15% (Chittorgarh restated)",
+    "f7": "Post-issue promoter holding 75.09% (Chittorgarh); none of the promoters' shares pledged or encumbered (p.104, SEBI DRHP Jul 02, 2026 (https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1783337424176_1299.pdf))"
+   },
+   "u_reasons": {
+    "f4": "Issue opens 2 Dec 2026; no subscription yet",
+    "f8": "Anchor bidding not yet held (issue opens 2 Dec). No auditor qualification not given effect (abridged prospectus p.11 https://www.sebi.gov.in/sebi_data/commondocs/jul-2026/SWARA%20Baby%20Products%20Limited%20-%20DAP_p.pdf; DRHP p.394)"
+   },
+   "stale": {},
+   "soft": {},
+   "m": {
+    "price_band": "₹105 to ₹111",
+    "lot": "135 Shares",
+    "sale_type": "Fresh capital cum OFS",
+    "dates": "2 to 4 Dec, 2026",
+    "issue_cr": 799.88,
+    "fresh_cr": 499.88,
+    "ofs_cr": 300.0,
+    "fresh_pct": 62.5,
+    "objects": [
+     [
+      "Part-financing the capital expenditure towards setting up of the Project",
+      198.21
+     ],
+     [
+      "Repayment/pre-payment, in full or part, of certain outstanding borrowings availed by the Company",
+      100.0
+     ],
+     [
+      "Investment in the wholly-owned Subsidiaries, Solis Hygiene, Swara Hygiene and KAEHPL, for repayment/prepayment, in full or in part, of certain outstanding borrowings availed by them",
+      27.5
+     ],
+     [
+      "Funding inorganic growth through unidentified acquisitions and other strategic initiatives and general corporate purposes",
+      null
+     ]
+    ],
+    "pe_pre": 28.39,
+    "pe_post": 48.26,
+    "eps_pre": 3.91,
+    "eps_post": 2.3,
+    "mcap_pre": 2711.56,
+    "mcap_post": 3211.56,
+    "promoter_pre": 100.0,
+    "promoter_post": 75.09,
+    "rev_cagr": 25.8,
+    "pat_cagr": 0.9,
+    "revenue": [
+     334.83,
+     1212.44,
+     959.67,
+     766.61
+    ],
+    "pat": [
+     16.61,
+     95.59,
+     80.67,
+     93.97
+    ],
+    "periods": [
+     "30 Jun 2026",
+     "31 Mar 2026",
+     "31 Mar 2025",
+     "31 Mar 2024"
+    ],
+    "borrowing": [
+     443.84,
+     443.06,
+     354.82,
+     260.08
+    ],
+    "networth": [
+     570.47,
+     553.22,
+     399.92,
+     319.36
+    ],
+    "de_calc": 0.78,
+    "roce": "2.67%",
+    "ronw": "2.91%",
+    "pat_margin": "5.14%",
+    "ebitda_margin": "12.69%",
+    "de": 0.78,
+    "de_period": "latest restated period (borrowing / net worth)",
+    "ocf": 18.48,
+    "ocf_unit": "cr"
+   },
+   "f3_ind": "F",
+   "passed": 3,
+   "fails": 3,
+   "unknown": 2,
+   "verdict": "Review"
+  },
+  {
+   "company": "Encube Ethicals",
+   "group": "Upcoming",
+   "new": true,
+   "timing": "03-Dec",
+   "status": "Upcoming",
+   "flag": "100% OFS Rs 2,830.79 cr (F1/F2 FAIL), band 625-657, opens 3-7 Dec 2026; post-issue P/E 35.75x (Chittorgarh); promoter 80.63% pre / 71.49% post; total income FY24 1098.20 -> FY26 1911.80 cr (CAGR 31.9%), PAT 156.10 -> 436.70 cr (CAGR 67.3%). Audit reports carry audit-trail and CARO observations (DRHP p.71). F4/F8 pending until bidding.",
+   "source_url": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/",
+   "source_label": "Chittorgarh",
+   "f1": "F",
+   "f2": "F",
+   "f3": "F",
+   "f4": "U",
+   "f5": "P",
+   "f6": "P",
+   "f7": "P",
+   "f8": "U",
+   "post_pe": 35.75,
+   "sources": {
+    "f1": "Offer is entirely OFS, Rs 2,830.79 cr (Chittorgarh https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/)",
+    "f2": "No fresh issue; no proceeds to the company (Chittorgarh)",
+    "f3": "Post-issue P/E 35.75x at Rs 657 (Chittorgarh valuation table, appears to annualise the Sep 2026 half year); on FY26 PAT 436.70 cr against market cap 20,033.65 cr it is about 45.9x; above 25x either way",
+    "f5": "FY26 operating cash flow Rs 303.1 cr (FY25 Rs 299.8 cr, FY24 Rs 181.9 cr) (p.91 and p.396); D/E 0.13 at Mar 2026 (abridged prospectus p.9). SEBI DRHP Aug 06, 2026 (https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1785994501228.pdf)",
+    "f6": "Total income 1,098.20 cr (FY24) -> 1,911.80 cr (FY26): CAGR 31.9%; PAT 156.10 -> 436.70 cr: CAGR 67.3% (Chittorgarh restated consolidated)",
+    "f7": "Post-issue promoter holding 71.49% (Chittorgarh); none of the promoter's shares pledged (p.114, SEBI DRHP Aug 06, 2026 (https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1785994501228.pdf))"
+   },
+   "u_reasons": {
+    "f4": "Issue opens 3 Dec 2026; no subscription yet",
+    "f8": "Anchor bidding not yet held (issue opens 3 Dec). No audit qualification in FY24-FY26 audit reports (DRHP p.363; abridged prospectus p.13 https://www.sebi.gov.in/sebi_data/commondocs/aug-2026/Encube%20Ethicals%20Limited%20-%20AP_p.pdf), but DRHP p.71 discloses audit-trail and CARO 2020 observations; review in RHP"
+   },
+   "stale": {},
+   "soft": {},
+   "m": {
+    "price_band": "₹625 to ₹657",
+    "lot": "22 Shares",
+    "sale_type": "OFS only",
+    "dates": "3 to 7 Dec, 2026",
+    "issue_cr": 2830.79,
+    "ofs_cr": 2830.79,
+    "fresh_pct": 0.0,
+    "pe_pre": 45.88,
+    "pe_post": 35.75,
+    "eps_pre": 14.32,
+    "eps_post": 18.38,
+    "mcap_pre": 20033.65,
+    "mcap_post": 20033.65,
+    "promoter_pre": 80.63,
+    "promoter_post": 71.49,
+    "rev_cagr": 31.9,
+    "pat_cagr": 67.3,
+    "revenue": [
+     1091.9,
+     1911.8,
+     1369.0,
+     1098.2
+    ],
+    "pat": [
+     280.3,
+     436.7,
+     249.6,
+     156.1
+    ],
+    "periods": [
+     "30 Sep 2026",
+     "31 Mar 2026",
+     "31 Mar 2025",
+     "31 Mar 2024"
+    ],
+    "borrowing": [
+     213.2,
+     221.7,
+     230.5,
+     228.1
+    ],
+    "networth": [
+     null,
+     1953.6,
+     1512.8,
+     1258.4
+    ],
+    "roe": "13.70%",
+    "roce": "17.69%",
+    "ronw": "13.42%",
+    "pat_margin": "26.33%",
+    "ebitda_margin": "38.56%",
+    "ocf": 303.1,
+    "ocf_unit": "cr",
+    "de": 0.13,
+    "de_period": "FY26 (SEBI abridged prospectus p.9)"
+   },
+   "f3_ind": "F",
+   "passed": 3,
+   "fails": 3,
+   "unknown": 2,
+   "verdict": "Review"
   }
  ],
  "sebi_note": "Only filings with FY26+ financials used for F5-F8. 51/53 IPOs have SEBI filings; most are older DRHPs. See u_reasons."
