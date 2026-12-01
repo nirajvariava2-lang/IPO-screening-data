@@ -99,8 +99,10 @@ def gov_text(name, q):
 
 
 def build(name):
-    ind = IND.get(name, {})
+    ind = IND.get(name) or {}
     code = ind.get("code")
+    if not code:
+        print("SKIP (no Screener code):", name); return None
     d = json.load(open(CACHE / "screener_full" / f"{code}.json", encoding="utf-8"))
     m = MET.get(name, {})
     ab = json.load(open(ABOUT_DIR / f"{code}.json", encoding="utf-8")).get("about", "") if (ABOUT_DIR / f"{code}.json").exists() else ""

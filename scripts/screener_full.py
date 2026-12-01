@@ -17,6 +17,8 @@ def table(s, sec):
     if not tb:
         return None
     hdr = [t.get_text(" ", strip=True) for t in tb.find("thead").find_all("th")]
+    # drop the standalone marker "(S)" and period notes so headers read "Mar 2024", not "Mar 2024 (S) 10m"
+    hdr = [re.sub(r"\s*\(S\).*$", "", re.sub(r"\s+", " ", h)) for h in hdr]
     rows = {}
     for tr in tb.find("tbody").find_all("tr"):
         x = [t.get_text(" ", strip=True) for t in tr.find_all(["th", "td"])]
