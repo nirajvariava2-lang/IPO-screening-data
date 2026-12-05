@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-04T10:19:57.638055+05:30",
- "as_of_label": "4 Dec 2026, 10:19 IST",
+ "as_of": "2026-12-05T11:17:54.639412+05:30",
+ "as_of_label": "5 Dec 2026, 11:17 IST",
  "rows": [
   {
    "company": "Gujarat Victory Forging",
@@ -8255,7 +8255,7 @@
    "flag": "Fresh Rs 600 cr + OFS Rs 512.60 cr (53.9% fresh), band 450-473, opens 4-8 Dec 2026; objects are debt repayment, incl. at subsidiaries (F2 FAIL); post-issue P/E 32.6x (Chittorgarh); promoter 83.24% pre / 66.28% post, facilities-agreement pledge to be confirmed in RHP; total income FY24 1582.26 -> FY26 2656.76 cr, PAT -4.88 -> 291.65 cr (negative base). F4/F8 pending.",
    "source_url": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
    "source_label": "Chittorgarh",
-   "status": "Upcoming",
+   "status": "Open now",
    "sources": {
     "f2": "Objects: repayment/prepayment of borrowings Rs 509.85 cr + subsidiaries Rs 93.87 cr + step-down Rs 415.98 cr; no productive capex (Chittorgarh objects table)",
     "f5": "Operating cash flow Rs 155.54 cr in FY25 (FY24 97.26 cr) (p.512, SEBI DRHP Oct 23, 2025 (https://www.sebi.gov.in/sebi_data/attachdocs/oct-2025/1761204614130_1020.pdf)); D/E 0.63 at Mar 2025 (Chittorgarh)",
@@ -8496,14 +8496,14 @@
    "group": "Upcoming",
    "new": true,
    "timing": "02-Dec",
-   "status": "Open now",
+   "status": "Closed, awaiting listing",
    "flag": "Fresh issue only (2.70 crore shares, price band not declared); net proceeds Rs 120 cr incremental working capital; promoter 91.37% pre / 65.69% post; revenue CAGR FY24-26 20.0%, PAT CAGR 32.2%. Price band, F4/F5 OCF/F7 pledge/F8 pending. Update 30 Nov: Chittorgarh restated post-issue P/E to 24.07x on FY26 earnings (F3 now pass).",
    "source_url": "https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/",
    "source_label": "Chittorgarh",
    "f1": "P",
    "f2": "P",
    "f3": "P",
-   "f4": "U",
+   "f4": "P",
    "f5": "P",
    "f6": "P",
    "f7": "P",
@@ -8515,7 +8515,8 @@
     "f6": "Total income 392.14 (FY24) -> 564.74 cr (FY26): CAGR 20.0%; PAT 14.83 -> 25.90 cr: CAGR 32.2% (Chittorgarh restated)",
     "f7": "Post-issue promoter holding 65.69% (Chittorgarh); no promoter shares pledged (p.92, SEBI DRHP Apr 16, 2026 (https://www.sebi.gov.in/sebi_data/attachdocs/apr-2026/1776339007769_1226.pdf))",
     "f3": "Post-issue P/E 24.07x at Rs 65 <= 25x (post EPS 2.70, market cap 624.27 cr; Chittorgarh valuation table re-read 30 Nov 2026, https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/). Changed from F: the table earlier showed 51.59x on an annualised Jun 2026 quarter and has since been restated to FY26 earnings",
-    "f8": "Anchor allocation exists; no auditor qualification (SEBI MONOMARK ENGINEERING INDIA LIM p.238). Confirm in RHP"
+    "f8": "Anchor allocation exists; no auditor qualification (SEBI MONOMARK ENGINEERING INDIA LIM p.238). Confirm in RHP",
+    "f4": "Final subscription 139.82x overall, QIB (ex-anchor) 133.27x, NII 270.71x, retail 87.35x (Chittorgarh ipo_subscription/monomark-engineering-ipo/2972, day 3, 4 Dec 2026)"
    },
    "u_reasons": {
     "f4": "Bidding closes 4 Dec 2026; final subscription not yet published (Day-3 morning figure only)"
@@ -8526,9 +8527,9 @@
     "f8": "FY25"
    },
    "soft": {},
-   "passed": 7,
+   "passed": 8,
    "fails": 0,
-   "unknown": 1,
+   "unknown": 0,
    "verdict": "Provisional",
    "m": {
     "price_band": "₹60 to ₹65",
@@ -8557,6 +8558,10 @@
     "promoter_pre": 91.37,
     "promoter_post": 65.69,
     "anchor_cr": 52.59,
+    "sub_total": 139.82,
+    "sub_qib": 133.27,
+    "sub_nii": 270.71,
+    "sub_retail": 87.35,
     "rev_cagr": 20.0,
     "pat_cagr": 32.2,
     "revenue": [
@@ -8717,14 +8722,14 @@
    "group": "Upcoming",
    "new": true,
    "timing": "02-Dec",
-   "status": "Open now",
+   "status": "Closed, awaiting listing",
    "flag": "Fresh Rs 499.88 cr + OFS Rs 300.00 cr (62.5% fresh), band 105-111, opens 2-4 Dec 2026; capex Rs 198.21 cr vs loan repayment Rs 127.50 cr; post-issue P/E 48.26x (Chittorgarh); promoter 100% pre / 75.09% post; total income FY24 766.61 -> FY26 1212.44 cr, PAT 93.97 -> 95.59 cr. F4/F8 pending until bidding.",
    "source_url": "https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/",
    "source_label": "Chittorgarh",
    "f1": "F",
    "f2": "P",
    "f3": "F",
-   "f4": "U",
+   "f4": "F",
    "f5": "P",
    "f6": "F",
    "f7": "P",
@@ -8737,7 +8742,8 @@
     "f5": "FY26 operating cash flow Rs 18.48 cr (FY25 Rs 61.36 cr, FY24 Rs 52.38 cr) (p.81 and p.432); D/E 0.81 at Mar 2026 (p.382). SEBI DRHP Jul 02, 2026 (https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1783337424176_1299.pdf)",
     "f6": "Total income 766.61 cr (FY24) -> 1,212.44 cr (FY26): CAGR 25.8%; PAT 93.97 -> 95.59 cr: CAGR 0.9% < 15% (Chittorgarh restated)",
     "f7": "Post-issue promoter holding 75.09% (Chittorgarh); none of the promoters' shares pledged or encumbered (p.104, SEBI DRHP Jul 02, 2026 (https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1783337424176_1299.pdf))",
-    "f8": "Anchor allocation exists; no auditor qualification (SEBI SWARA BABY PRODUCTS LIMITED -  p.45). Confirm in RHP"
+    "f8": "Anchor allocation exists; no auditor qualification (SEBI SWARA BABY PRODUCTS LIMITED -  p.45). Confirm in RHP",
+    "f4": "Final subscription 0.70x overall, QIB (ex-anchor) 1.69x, retail 0.30x (Chittorgarh ipo_subscription/swara-baby-products-ipo/3186, day 3, 4 Dec 2026)"
    },
    "u_reasons": {
     "f4": "Bidding closes 4 Dec 2026; final subscription not yet published (Day-3 morning figure only)"
@@ -8782,6 +8788,10 @@
     "promoter_pre": 100.0,
     "promoter_post": 75.09,
     "anchor_cr": 239.62,
+    "sub_total": 0.7,
+    "sub_qib": 1.69,
+    "sub_nii": 0.33,
+    "sub_retail": 0.3,
     "rev_cagr": 25.8,
     "pat_cagr": 0.9,
     "revenue": [
@@ -8826,8 +8836,8 @@
    },
    "f3_ind": "F",
    "passed": 4,
-   "fails": 3,
-   "unknown": 1,
+   "fails": 4,
+   "unknown": 0,
    "verdict": "Review"
   },
   {
@@ -8835,7 +8845,7 @@
    "group": "Upcoming",
    "new": true,
    "timing": "03-Dec",
-   "status": "Upcoming",
+   "status": "Open now",
    "flag": "100% OFS Rs 2,830.79 cr (F1/F2 FAIL), band 625-657, opens 3-7 Dec 2026; post-issue P/E 35.75x (Chittorgarh); promoter 80.63% pre / 71.49% post; total income FY24 1098.20 -> FY26 1911.80 cr (CAGR 31.9%), PAT 156.10 -> 436.70 cr (CAGR 67.3%). Audit reports carry audit-trail and CARO observations (DRHP p.71). F4/F8 pending until bidding.",
    "source_url": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/",
    "source_label": "Chittorgarh",
@@ -8930,7 +8940,7 @@
    "group": "Upcoming",
    "new": true,
    "timing": "04-Dec",
-   "status": "Upcoming",
+   "status": "Open now",
    "passed": 3,
    "fails": 3,
    "unknown": 2,
@@ -9046,7 +9056,7 @@
    "group": "Upcoming",
    "new": true,
    "timing": "04-Dec",
-   "status": "Upcoming",
+   "status": "Open now",
    "passed": 4,
    "fails": 2,
    "unknown": 2,
@@ -10347,7 +10357,7 @@
    "soft": {
     "f4": "total only"
    },
-   "f3_ind": "P"
+   "f3_ind": "F"
   },
   {
    "company": "CSM Technologies",
@@ -10950,8 +10960,14 @@
       null
      ]
     ],
-    "eps_pre": 0.6,
-    "promoter_pre": 20.97,
+    "pe_pre": 20.97,
+    "pe_post": 14.77,
+    "eps_pre": 6.2,
+    "eps_post": 8.8,
+    "mcap_pre": 8723.79,
+    "mcap_post": 9473.79,
+    "promoter_pre": 20.88,
+    "promoter_post": 19.38,
     "rev_cagr": 40.9,
     "pat_cagr": 16.0,
     "revenue": [
