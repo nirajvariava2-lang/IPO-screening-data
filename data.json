@@ -1,13 +1,13 @@
 {
- "as_of": "2026-12-05T11:17:54.639412+05:30",
- "as_of_label": "5 Dec 2026, 11:17 IST",
+ "as_of": "2026-12-09T10:34:32.061076+05:30",
+ "as_of_label": "9 Dec 2026, 10:34 IST",
  "rows": [
   {
    "company": "Gujarat Victory Forging",
    "group": "Upcoming",
    "new": true,
    "timing": "07-Dec",
-   "status": "Upcoming",
+   "status": "Open now",
    "flag": "Fresh Rs 98.80 cr + OFS Rs 182.40 cr (35.1% fresh), band 142-152; Rs 40 cr of Rs 72.92 cr net proceeds repay borrowings; post-issue EPS 8.23 -> P/E about 18.5x; promoter 99.94% pre / 74.93% post; revenue CAGR FY24-26 27.2%, PAT CAGR 131.6%. Opens 7 Dec 2026. F4/F5 OCF/F7 pledge/F8 pending.",
    "source_url": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
    "source_label": "Chittorgarh",
@@ -28,7 +28,9 @@
     "f5": "SEBI Gujarat Victory Forgings Limited - DRHP  (Apr 08, 2026): operating cash flow 308.78 mn (p.335; prior 276.57); D/E 0.34 (p.177)",
     "f7": "Post-issue promoter holding 74.93% (Chittorgarh); no pledge (SEBI Gujarat Victory Forgings Limited - DRHP  (Apr 08, 2026) p.66)"
    },
-   "u_reasons": {},
+   "u_reasons": {
+    "f4": "Bidding closes 9 Dec 2026; final subscription not yet published on Chittorgarh"
+   },
    "stale": {
     "f8": "FY26",
     "f5": "FY26",
@@ -58,10 +60,15 @@
       null
      ]
     ],
+    "pe_pre": 20.54,
+    "pe_post": 18.47,
     "eps_pre": 7.4,
     "eps_post": 8.23,
+    "mcap_pre": 1025.2,
+    "mcap_post": 1124.0,
     "promoter_pre": 99.94,
     "promoter_post": 74.93,
+    "anchor_cr": 84.36,
     "rev_cagr": 27.2,
     "pat_cagr": 131.6,
     "revenue": [
@@ -8255,7 +8262,7 @@
    "flag": "Fresh Rs 600 cr + OFS Rs 512.60 cr (53.9% fresh), band 450-473, opens 4-8 Dec 2026; objects are debt repayment, incl. at subsidiaries (F2 FAIL); post-issue P/E 32.6x (Chittorgarh); promoter 83.24% pre / 66.28% post, facilities-agreement pledge to be confirmed in RHP; total income FY24 1582.26 -> FY26 2656.76 cr, PAT -4.88 -> 291.65 cr (negative base). F4/F8 pending.",
    "source_url": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
    "source_label": "Chittorgarh",
-   "status": "Open now",
+   "status": "Closed, awaiting listing",
    "sources": {
     "f2": "Objects: repayment/prepayment of borrowings Rs 509.85 cr + subsidiaries Rs 93.87 cr + step-down Rs 415.98 cr; no productive capex (Chittorgarh objects table)",
     "f5": "Operating cash flow Rs 155.54 cr in FY25 (FY24 97.26 cr) (p.512, SEBI DRHP Oct 23, 2025 (https://www.sebi.gov.in/sebi_data/attachdocs/oct-2025/1761204614130_1020.pdf)); D/E 0.63 at Mar 2025 (Chittorgarh)",
@@ -8263,7 +8270,8 @@
     "f3": "Post-issue P/E 32.6x at Rs 473 (Chittorgarh valuation table, appears to annualise the Jun 2026 quarter); on FY26 PAT 291.65 cr against market cap 5,724.39 cr it would be about 19.6x (https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/)",
     "f8": "Anchor allocation exists; no auditor qualification (SEBI Integris Medtech Limited p.24). Confirm in RHP",
     "f6": "Total income 1,582.26 (FY24) -> 2,656.76 cr (FY26): CAGR 29.6%; PAT FY24 -4.88 (loss) -> 70.68 (FY25) -> 291.65 cr (FY26): +313% FY25-26; FY24 loss so 2-yr CAGR undefined (Chittorgarh restated consolidated)",
-    "f7": "Post-issue promoter holding 66.28% (Chittorgarh); no pledge or non-disposal undertaking over promoters' shares at DRHP date (SEBI DRHP Oct 23, 2025, p.50), but shares will be re-pledged if listing not completed within 20 business days of RHP; confirm in RHP"
+    "f7": "Post-issue promoter holding 66.28% (Chittorgarh); no pledge or non-disposal undertaking over promoters' shares at DRHP date (SEBI DRHP Oct 23, 2025, p.50), but shares will be re-pledged if listing not completed within 20 business days of RHP; confirm in RHP",
+    "f4": "Day-3 (closing day, 8 Dec) subscription 1.97x overall, QIB ex-anchor 1.52x, NII 2.85x, retail 2.00x (Chittorgarh https://www.chittorgarh.com/ipo_subscription/integris-medtech-ipo/2774/); closing-day figure, may be revised"
    },
    "u_reasons": {},
    "stale": {
@@ -8272,19 +8280,20 @@
     "f7": "FY25 DRHP; conditional re-pledge"
    },
    "soft": {
-    "f6": "loss-to-profit; PAT growth measured FY25-26"
+    "f6": "loss-to-profit; PAT growth measured FY25-26",
+    "f4": "closing-day figure"
    },
    "f1": "F",
    "f2": "F",
    "f3": "F",
-   "f4": "U",
+   "f4": "F",
    "f5": "P",
    "f6": "P",
    "f7": "P",
    "f8": "P",
    "passed": 4,
-   "fails": 3,
-   "unknown": 1,
+   "fails": 4,
+   "unknown": 0,
    "verdict": "Review",
    "m": {
     "price_band": "₹450 to ₹473",
@@ -8318,6 +8327,10 @@
     "promoter_pre": 83.24,
     "promoter_post": 66.28,
     "anchor_cr": 500.67,
+    "sub_total": 1.97,
+    "sub_qib": 1.52,
+    "sub_nii": 2.85,
+    "sub_retail": 2.0,
     "rev_cagr": 29.6,
     "revenue": [
      744.03,
@@ -8493,10 +8506,10 @@
   },
   {
    "company": "Monomark Engineering (India)",
-   "group": "Upcoming",
+   "group": "Listed",
    "new": true,
    "timing": "02-Dec",
-   "status": "Closed, awaiting listing",
+   "status": "Listed",
    "flag": "Fresh issue only (2.70 crore shares, price band not declared); net proceeds Rs 120 cr incremental working capital; promoter 91.37% pre / 65.69% post; revenue CAGR FY24-26 20.0%, PAT CAGR 32.2%. Price band, F4/F5 OCF/F7 pledge/F8 pending. Update 30 Nov: Chittorgarh restated post-issue P/E to 24.07x on FY26 earnings (F3 now pass).",
    "source_url": "https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/",
    "source_label": "Chittorgarh",
@@ -8536,6 +8549,7 @@
     "lot": "225 Shares",
     "sale_type": "Fresh capital only",
     "dates": "2 to 4 Dec, 2026",
+    "listed_on": "Wed, Dec 9, 2026",
     "issue_cr": 175.5,
     "fresh_cr": 175.5,
     "fresh_pct": 100.0,
@@ -8546,7 +8560,7 @@
      ],
      [
       "General corporate purposes",
-      null
+      33.67
      ]
     ],
     "pe_pre": 17.33,
@@ -8606,10 +8620,10 @@
   },
   {
    "company": "Matangi Rubber",
-   "group": "Upcoming",
+   "group": "Listed",
    "new": true,
    "timing": "01-Dec",
-   "status": "Closed, awaiting listing",
+   "status": "Listed",
    "flag": "Fresh Rs 99.10 cr + OFS Rs 26.06 cr (79.2% fresh), band 163-172; Rs 45 cr of Rs 72.49 cr net proceeds go to loan repayment (F2 FAIL); post-issue P/E 19.18x (Chittorgarh); promoter 81.11% pre / 60.01% post; total income FY24 91.26 -> FY26 132.22 cr (CAGR 20.4%), PAT 4.81 -> 22.33 cr (FY24 standalone). F4/F8 pending until bidding closes; No auditor qualification (abridged prospectus p.11); F8 awaits anchor bidding. Update 1 Dec: issue open; anchors Rs 37.55 cr, F8 filled (soft).",
    "source_url": "https://www.chittorgarh.com/ipo/matangi-rubber-ipo/3136/",
    "source_label": "Chittorgarh",
@@ -8643,9 +8657,11 @@
    "verdict": "Provisional",
    "m": {
     "price_band": "₹163 to ₹172",
+    "issue_price": 172.0,
     "lot": "87 Shares",
     "sale_type": "Fresh capital cum OFS",
     "dates": "1 to 3 Dec, 2026",
+    "listed_on": "Tue, Dec 8, 2026",
     "issue_cr": 125.16,
     "fresh_cr": 99.1,
     "ofs_cr": 26.06,
@@ -8665,7 +8681,7 @@
      ],
      [
       "General Corporate Purposes",
-      null
+      10.5
      ]
     ],
     "pe_pre": 17.6,
@@ -8719,10 +8735,10 @@
   },
   {
    "company": "Swara Baby Products",
-   "group": "Upcoming",
+   "group": "Listed",
    "new": true,
    "timing": "02-Dec",
-   "status": "Closed, awaiting listing",
+   "status": "Listed",
    "flag": "Fresh Rs 499.88 cr + OFS Rs 300.00 cr (62.5% fresh), band 105-111, opens 2-4 Dec 2026; capex Rs 198.21 cr vs loan repayment Rs 127.50 cr; post-issue P/E 48.26x (Chittorgarh); promoter 100% pre / 75.09% post; total income FY24 766.61 -> FY26 1212.44 cr, PAT 93.97 -> 95.59 cr. F4/F8 pending until bidding.",
    "source_url": "https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/",
    "source_label": "Chittorgarh",
@@ -8754,13 +8770,15 @@
    "soft": {},
    "m": {
     "price_band": "₹105 to ₹111",
+    "issue_price": 111.0,
     "lot": "135 Shares",
     "sale_type": "Fresh capital cum OFS",
     "dates": "2 to 4 Dec, 2026",
-    "issue_cr": 799.88,
-    "fresh_cr": 499.88,
-    "ofs_cr": 300.0,
-    "fresh_pct": 62.5,
+    "listed_on": "Wed, Dec 9, 2026",
+    "issue_cr": 631.69,
+    "fresh_cr": 450.0,
+    "ofs_cr": 181.69,
+    "fresh_pct": 71.2,
     "objects": [
      [
       "Part-financing the capital expenditure towards setting up of the Project",
@@ -8776,7 +8794,7 @@
      ],
      [
       "Funding inorganic growth through unidentified acquisitions and other strategic initiatives and general corporate purposes",
-      null
+      85.02
      ]
     ],
     "pe_pre": 28.39,
@@ -8786,7 +8804,7 @@
     "mcap_pre": 2711.56,
     "mcap_post": 3211.56,
     "promoter_pre": 100.0,
-    "promoter_post": 75.09,
+    "promoter_post": 80.02,
     "anchor_cr": 239.62,
     "sub_total": 0.7,
     "sub_qib": 1.69,
@@ -8845,14 +8863,14 @@
    "group": "Upcoming",
    "new": true,
    "timing": "03-Dec",
-   "status": "Open now",
+   "status": "Closed, awaiting listing",
    "flag": "100% OFS Rs 2,830.79 cr (F1/F2 FAIL), band 625-657, opens 3-7 Dec 2026; post-issue P/E 35.75x (Chittorgarh); promoter 80.63% pre / 71.49% post; total income FY24 1098.20 -> FY26 1911.80 cr (CAGR 31.9%), PAT 156.10 -> 436.70 cr (CAGR 67.3%). Audit reports carry audit-trail and CARO observations (DRHP p.71). F4/F8 pending until bidding.",
    "source_url": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/",
    "source_label": "Chittorgarh",
    "f1": "F",
    "f2": "F",
    "f3": "F",
-   "f4": "U",
+   "f4": "P",
    "f5": "P",
    "f6": "P",
    "f7": "P",
@@ -8865,13 +8883,16 @@
     "f5": "FY26 operating cash flow Rs 303.1 cr (FY25 Rs 299.8 cr, FY24 Rs 181.9 cr) (p.91 and p.396); D/E 0.13 at Mar 2026 (abridged prospectus p.9). SEBI DRHP Aug 06, 2026 (https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1785994501228.pdf)",
     "f6": "Total income 1,098.20 cr (FY24) -> 1,911.80 cr (FY26): CAGR 31.9%; PAT 156.10 -> 436.70 cr: CAGR 67.3% (Chittorgarh restated consolidated)",
     "f7": "Post-issue promoter holding 71.49% (Chittorgarh); none of the promoter's shares pledged (p.114, SEBI DRHP Aug 06, 2026 (https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1785994501228.pdf))",
-    "f8": "Anchor allocation exists; no auditor qualification (SEBI Encube Ethicals Limited - DRHP p.308). Confirm in RHP"
+    "f8": "Anchor allocation exists; no auditor qualification (SEBI Encube Ethicals Limited - DRHP p.308). Confirm in RHP",
+    "f4": "Day-3 (closing day, 8 Dec) subscription 85.96x overall, QIB ex-anchor 237.95x, NII 66.15x, retail 8.31x (Chittorgarh https://www.chittorgarh.com/ipo_subscription/encube-ethicals-ipo/3211/); closing-day figure, may be revised"
    },
    "u_reasons": {},
    "stale": {
     "f8": "FY26"
    },
-   "soft": {},
+   "soft": {
+    "f4": "closing-day figure"
+   },
    "m": {
     "price_band": "₹625 to ₹657",
     "lot": "22 Shares",
@@ -8889,6 +8910,10 @@
     "promoter_pre": 80.63,
     "promoter_post": 71.49,
     "anchor_cr": 846.6,
+    "sub_total": 85.96,
+    "sub_qib": 237.95,
+    "sub_nii": 66.15,
+    "sub_retail": 8.31,
     "rev_cagr": 31.9,
     "pat_cagr": 67.3,
     "revenue": [
@@ -8930,20 +8955,20 @@
     "ocf_unit": "cr"
    },
    "f3_ind": "F",
-   "passed": 4,
+   "passed": 5,
    "fails": 3,
-   "unknown": 1,
-   "verdict": "Review"
+   "unknown": 0,
+   "verdict": "Provisional"
   },
   {
    "company": "Travelstack Tech",
    "group": "Upcoming",
    "new": true,
    "timing": "04-Dec",
-   "status": "Open now",
+   "status": "Closed, awaiting listing",
    "passed": 3,
-   "fails": 3,
-   "unknown": 2,
+   "fails": 4,
+   "unknown": 1,
    "verdict": "Review",
    "flag": "Fresh capital cum OFS, Rs 662.65 cr, band ₹166 to ₹175; fresh 30.2%; promoter 90.42% pre / 54.22% post; post P/E 77.43. Fails: fresh<90%, P/E, D/E or cash flow. Added 1 Dec 2026.",
    "source_url": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/",
@@ -8951,7 +8976,7 @@
    "f1": "F",
    "f2": "P",
    "f3": "F",
-   "f4": "U",
+   "f4": "F",
    "f5": "F",
    "f6": "U",
    "f7": "P",
@@ -8963,7 +8988,8 @@
     "f2": "Objects: Working capital Rs 108 cr vs borrowing repayment Rs 36 cr, plus general corporate purposes (Chittorgarh objects table, https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/)",
     "f5": "Operating cash flow six months to Sep 2025 -112.97 mn, FY25 -184.19 mn, FY24 -550.89 mn (p.48, SEBI DRHP Jan 02, 2026 (https://www.sebi.gov.in/sebi_data/attachdocs/jan-2026/1767339026316_1046.pdf)); borrowings 80.03 / net worth 193.45 cr = D/E 0.41 at Mar 2026 (Chittorgarh)",
     "f7": "Post-issue promoter holding 54.22% (pre 90.42%) (Chittorgarh https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/); no promoter shares pledged at DRHP date (p.119, SEBI DRHP Jan 02, 2026 (https://www.sebi.gov.in/sebi_data/attachdocs/jan-2026/1767339026316_1046.pdf))",
-    "f8": "Anchor allocation exists; no auditor qualification (SEBI TRAVELSTACK TECH LIMITED p.34). Confirm in RHP"
+    "f8": "Anchor allocation exists; no auditor qualification (SEBI TRAVELSTACK TECH LIMITED p.34). Confirm in RHP",
+    "f4": "Day-3 (closing day, 8 Dec) subscription 0.96x overall, QIB ex-anchor 1.42x, NII 0.12x, retail 0.81x (Chittorgarh https://www.chittorgarh.com/ipo_subscription/travelstack-tech-ipo/2811/); closing-day figure, may be revised"
    },
    "u_reasons": {
     "f6": "PAT negative in FY24 (-114.07) and FY25 (-6.27); first profit FY26 (43.16 cr), so PAT CAGR undefined; left U for review"
@@ -9005,6 +9031,10 @@
     "promoter_pre": 25.48,
     "promoter_post": 18.1,
     "anchor_cr": 298.19,
+    "sub_total": 0.96,
+    "sub_qib": 1.42,
+    "sub_nii": 0.12,
+    "sub_retail": 0.81,
     "rev_cagr": 32.1,
     "revenue": [
      236.07,
@@ -9048,7 +9078,9 @@
     "ocf_unit": "mn",
     "ocf_period": "FY25 DRHP"
    },
-   "soft": {},
+   "soft": {
+    "f4": "closing-day figure"
+   },
    "f3_ind": "F"
   },
   {
@@ -9056,18 +9088,18 @@
    "group": "Upcoming",
    "new": true,
    "timing": "04-Dec",
-   "status": "Open now",
-   "passed": 4,
+   "status": "Closed, awaiting listing",
+   "passed": 5,
    "fails": 2,
-   "unknown": 2,
-   "verdict": "Review",
+   "unknown": 1,
+   "verdict": "Provisional",
    "flag": "Fresh capital only, Rs 550 cr, band ₹611 to ₹642; fresh 100%; promoter 96.57% pre / 85.89% post; post P/E 51.98. Fails: P/E, D/E or cash flow. Added 1 Dec 2026.",
    "source_url": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/",
    "source_label": "Chittorgarh",
    "f1": "P",
    "f2": "P",
    "f3": "F",
-   "f4": "U",
+   "f4": "P",
    "f5": "F",
    "f6": "P",
    "f7": "P",
@@ -9079,7 +9111,8 @@
     "f2": "Objects: New facility capex Rs 231.78 cr and working capital Rs 165.95 cr, plus general corporate purposes (Chittorgarh objects table, https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/)",
     "f5": "Operating cash flow FY26 -98.19 mn (FY25 212.57, FY24 112.91) (p.91, SEBI DRHP Jul 08, 2026 (https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1783495804607_1303.pdf)); borrowings 117.42 / net worth 205.33 cr = D/E 0.57 (Chittorgarh)",
     "f6": "Revenue 248 cr (FY24) -> 419.65 cr (FY26): CAGR 30.1%; PAT 15.1 -> 95.71 cr: CAGR 151.8% (Chittorgarh restated, https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/)",
-    "f7": "Post-issue promoter holding 85.89% (pre 96.57%) (Chittorgarh https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/); none of promoter or promoter group shares pledged or encumbered (p.121, SEBI DRHP Jul 08, 2026 (https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1783495804607_1303.pdf))"
+    "f7": "Post-issue promoter holding 85.89% (pre 96.57%) (Chittorgarh https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/); none of promoter or promoter group shares pledged or encumbered (p.121, SEBI DRHP Jul 08, 2026 (https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1783495804607_1303.pdf))",
+    "f4": "Day-3 (closing day, 8 Dec) subscription 3.5x overall, QIB ex-anchor 1.98x, NII 5.33x, retail 5.35x (Chittorgarh https://www.chittorgarh.com/ipo_subscription/tmc-transformers-india-ipo/3177/); closing-day figure, may be revised"
    },
    "u_reasons": {
     "f8": "Not found in SEBI TMC Transformers India Limited (Jul 08, 2026); needs RHP"
@@ -9090,8 +9123,8 @@
     "lot": "23 Shares",
     "sale_type": "Fresh capital only",
     "dates": "4 to 8 Dec, 2026",
-    "issue_cr": 550.0,
-    "fresh_cr": 550.0,
+    "issue_cr": 549.79,
+    "fresh_cr": 549.79,
     "fresh_pct": 100.0,
     "objects": [
      [
@@ -9114,6 +9147,10 @@
     "promoter_pre": 96.57,
     "promoter_post": 83.8,
     "anchor_cr": 246.6,
+    "sub_total": 3.5,
+    "sub_qib": 1.98,
+    "sub_nii": 5.33,
+    "sub_retail": 5.35,
     "rev_cagr": 30.1,
     "pat_cagr": 151.8,
     "revenue": [
@@ -9155,7 +9192,9 @@
     "de": 0.63,
     "de_period": "latest restated period (borrowing / net worth)"
    },
-   "soft": {},
+   "soft": {
+    "f4": "closing-day figure"
+   },
    "f3_ind": "F"
   },
   {
@@ -9269,7 +9308,7 @@
    "soft": {
     "f4": "total only"
    },
-   "f3_ind": "P"
+   "f3_ind": "F"
   },
   {
    "company": "Symbiotec Pharmalab",
@@ -10357,7 +10396,7 @@
    "soft": {
     "f4": "total only"
    },
-   "f3_ind": "F"
+   "f3_ind": "P"
   },
   {
    "company": "CSM Technologies",
@@ -10744,8 +10783,8 @@
     "lot": "60 Shares",
     "sale_type": "Fresh capital only",
     "dates": "8 to 10 Dec, 2026",
-    "issue_cr": 153.5,
-    "fresh_cr": 153.5,
+    "issue_cr": 153.24,
+    "fresh_cr": 153.24,
     "fresh_pct": 100.0,
     "objects": [
      [
@@ -10769,6 +10808,7 @@
     "mcap_post": 577.24,
     "promoter_pre": 95.16,
     "promoter_post": 69.85,
+    "anchor_cr": 45.19,
     "rev_cagr": 29.9,
     "pat_cagr": 34.6,
     "revenue": [
@@ -10869,6 +10909,7 @@
     "eps_post": 26.66,
     "mcap_pre": 4608.08,
     "mcap_post": 5508.08,
+    "anchor_cr": 355.07,
     "rev_cagr": 18.7,
     "pat_cagr": 12.0,
     "revenue": [
@@ -10968,6 +11009,7 @@
     "mcap_post": 9473.79,
     "promoter_pre": 20.88,
     "promoter_post": 19.38,
+    "anchor_cr": 445.21,
     "rev_cagr": 40.9,
     "pat_cagr": 16.0,
     "revenue": [
@@ -11075,6 +11117,7 @@
     "mcap_post": 2798.0,
     "promoter_pre": 100.0,
     "promoter_post": 59.94,
+    "anchor_cr": 292.5,
     "rev_cagr": 17.0,
     "pat_cagr": 123.3,
     "revenue": [
@@ -11121,6 +11164,496 @@
    "fails": 4,
    "unknown": 3,
    "verdict": "Rejected"
+  },
+  {
+   "company": "Oravel Stays (OYO)",
+   "group": "Upcoming",
+   "new": true,
+   "timing": "11-Dec",
+   "status": "Upcoming",
+   "flag": "Fresh-only Rs 3,350 cr (100% fresh), band 12-13; Rs 2,512.5 cr (75%) of proceeds repays borrowings of subsidiary Oravel Stays Singapore (F2 FAIL); post-issue P/E 16.25x; promoter 70.42% pre, post-issue not yet shown; D/E 1.13 (Jun 2026); income CAGR FY24-26 32.3%, PAT CAGR 108%. Opens 11 Dec 2026. Added 9 Dec 2026.",
+   "source_url": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
+   "source_label": "Chittorgarh",
+   "f1": "P",
+   "f2": "F",
+   "f3": "P",
+   "f4": "U",
+   "f5": "F",
+   "f6": "P",
+   "f7": "U",
+   "f8": "U",
+   "sources": {
+    "f1": "Fresh Rs 3,350 cr of Rs 3,350 cr = 100% (Chittorgarh)",
+    "f2": "Objects: Rs 2,512.5 cr of Rs 3,350 cr to repay/prepay borrowings of subsidiary = 75% (Chittorgarh objects table)",
+    "f3": "Post-issue EPS 0.80 at upper band Rs 13 = 16.25x <= 25x (Chittorgarh valuation table)",
+    "f5": "Borrowings 7,800.73 / net worth 6,913.85 = D/E 1.13 at 30 Jun 2026 (Chittorgarh restated) > 1",
+    "f6": "Total income 5,541.59 (FY24) -> 9,697.93 cr (FY26): CAGR 32.3%; PAT 229.58 -> 994.18 cr: CAGR 108% (Chittorgarh restated)"
+   },
+   "u_reasons": {
+    "f4": "Issue opens 11 Dec 2026; subscription not available",
+    "f7": "Post-issue promoter holding not yet shown (pre 70.42%); pledge statement not read (RHP needed)",
+    "f8": "Anchors not yet allotted; auditor opinion not read (RHP needed)"
+   },
+   "stale": {},
+   "soft": {},
+   "passed": 3,
+   "fails": 2,
+   "unknown": 3,
+   "verdict": "Review",
+   "m": {
+    "price_band": "₹12 to ₹13",
+    "lot": "1,153 Shares",
+    "sale_type": "Fresh capital only",
+    "dates": "11 to 15 Dec, 2026",
+    "issue_cr": 3350.0,
+    "fresh_cr": 3350.0,
+    "fresh_pct": 100.0,
+    "objects": [
+     [
+      "Investment in the Subsidiary, Oravel Stays Singapore Pte. Ltd. for repayment/prepayment, in part or full, of certain of its borrowings",
+      2512.5
+     ],
+     [
+      "General corporate purposes",
+      null
+     ]
+    ],
+    "pe_pre": 19.7,
+    "pe_post": 16.25,
+    "eps_pre": 0.66,
+    "eps_post": 0.8,
+    "mcap_pre": 19606.96,
+    "mcap_post": 22957.04,
+    "promoter_pre": 70.42,
+    "rev_cagr": 32.3,
+    "pat_cagr": 108.1,
+    "revenue": [
+     2884.34,
+     9697.93,
+     6325.89,
+     5541.59
+    ],
+    "pat": [
+     353.02,
+     994.18,
+     244.82,
+     229.58
+    ],
+    "periods": [
+     "30 Jun 2026",
+     "31 Mar 2026",
+     "31 Mar 2025",
+     "31 Mar 2024"
+    ],
+    "borrowing": [
+     7800.73,
+     7809.56,
+     7144.05,
+     3602.97
+    ],
+    "networth": [
+     6913.85,
+     6547.13,
+     4763.9,
+     1856.55
+    ],
+    "de_calc": 1.13,
+    "ronw": "5.07%",
+    "de": 1.13,
+    "de_period": "latest restated period (borrowing / net worth)"
+   },
+   "f3_ind": "P"
+  },
+  {
+   "company": "Atomberg Technologies",
+   "group": "Upcoming",
+   "new": true,
+   "timing": "11-Dec",
+   "status": "Upcoming",
+   "flag": "Fresh Rs 425 cr + OFS Rs 904.57 cr (32.0% fresh), band 120-127; repayment Rs 90 cr, marketing Rs 130 cr, R&D Rs 100 cr; loss-making (PAT -148.88 cr FY26), post-issue P/E not meaningful; promoter 27.55% pre / 25.93% post; D/E 1.16; revenue CAGR FY24-26 26.6%. Opens 11 Dec 2026. Added 9 Dec 2026.",
+   "source_url": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
+   "source_label": "Chittorgarh",
+   "f1": "F",
+   "f2": "P",
+   "f3": "F",
+   "f4": "U",
+   "f5": "F",
+   "f6": "F",
+   "f7": "F",
+   "f8": "U",
+   "sources": {
+    "f1": "Fresh Rs 425 cr of Rs 1,329.57 cr = 32.0% < 90% (Chittorgarh)",
+    "f2": "Objects: repayment Rs 90 cr, marketing Rs 130 cr, R&D Rs 100 cr; debt repayment about 21% of fresh proceeds (Chittorgarh objects table)",
+    "f3": "EPS negative (pre-issue -2.89), P/E not meaningful (Chittorgarh valuation table)",
+    "f5": "Borrowings 257.53 / net worth 222.04 = D/E 1.16 at Mar 2026 (Chittorgarh restated) > 1",
+    "f6": "PAT negative in FY24 (-199.08), FY25 (-117.41) and FY26 (-148.88 cr); revenue 825.93 -> 1,324.03 cr (CAGR 26.6%) but no profit growth (Chittorgarh restated)",
+    "f7": "Post-issue promoter holding 25.93% < 50% (pre 27.55%) (Chittorgarh promoter table)"
+   },
+   "u_reasons": {
+    "f4": "Issue opens 11 Dec 2026; subscription not available",
+    "f8": "Anchors not yet allotted; auditor opinion not read (RHP needed)"
+   },
+   "stale": {},
+   "soft": {},
+   "passed": 1,
+   "fails": 5,
+   "unknown": 2,
+   "verdict": "Rejected",
+   "m": {
+    "price_band": "₹120 to ₹127",
+    "lot": "118 Shares",
+    "sale_type": "Fresh capital cum OFS",
+    "dates": "11 to 15 Dec, 2026",
+    "issue_cr": 1329.57,
+    "fresh_cr": 425.0,
+    "ofs_cr": 904.57,
+    "fresh_pct": 32.0,
+    "objects": [
+     [
+      "Repayment / prepayment, in full or in part, of certain borrowings availed by the Company",
+      90.0
+     ],
+     [
+      "Brand awareness and performance marketing activities",
+      130.0
+     ],
+     [
+      "Investment in research and development",
+      100.0
+     ],
+     [
+      "General corporate purposes",
+      null
+     ]
+    ],
+    "pe_pre": -43.94,
+    "eps_pre": -2.89,
+    "mcap_pre": 6543.69,
+    "mcap_post": 6968.69,
+    "promoter_pre": 27.55,
+    "promoter_post": 25.93,
+    "rev_cagr": 26.6,
+    "revenue": [
+     1324.03,
+     1000.65,
+     825.93
+    ],
+    "pat": [
+     -148.88,
+     -117.41,
+     -199.08
+    ],
+    "periods": [
+     "31 Mar 2026",
+     "31 Mar 2025",
+     "31 Mar 2024"
+    ],
+    "borrowing": [
+     257.53,
+     176.31,
+     159.6
+    ],
+    "networth": [
+     222.04,
+     107.91,
+     201.44
+    ],
+    "de_calc": 1.16,
+    "ronw": "5.86%",
+    "ebitda_margin": "-0.68%",
+    "de": 1.16,
+    "de_period": "latest restated period (borrowing / net worth)"
+   },
+   "f3_ind": "F"
+  },
+  {
+   "company": "Lalbaba Engineering",
+   "group": "Upcoming",
+   "new": true,
+   "timing": "10-Dec",
+   "status": "Upcoming",
+   "flag": "Fresh Rs 680 cr + OFS Rs 287 cr (70.3% fresh), band 400-422; capex Rs 265.03 cr (Haldia) + repayment Rs 250 cr; pre-issue EPS 6.97 -> P/E about 60x; promoter 100% pre / 80.66% post; D/E 1.35 (Jun 2026); income CAGR FY24-26 35.2%, PAT CAGR 63.8%. Opens 10 Dec 2026. Added 9 Dec 2026.",
+   "source_url": "https://www.chittorgarh.com/ipo/lalbaba-engineering-ipo/2660/",
+   "source_label": "Chittorgarh",
+   "f1": "F",
+   "f2": "P",
+   "f3": "F",
+   "f4": "U",
+   "f5": "F",
+   "f6": "P",
+   "f7": "U",
+   "f8": "U",
+   "sources": {
+    "f1": "Fresh Rs 680 cr of Rs 967 cr = 70.3% < 90% (Chittorgarh)",
+    "f2": "Objects: Haldia capex Rs 265.03 cr + debt repayment Rs 250 cr (36.8% of fresh issue) (Chittorgarh objects table)",
+    "f3": "Pre-issue EPS 6.97 at upper band Rs 422 = 60.5x > 25x; post-issue EPS not yet published, dilution only lowers EPS marginally (Chittorgarh valuation table)",
+    "f5": "Borrowings 342.03 / net worth 253.08 = D/E 1.35 at 30 Jun 2026 (Chittorgarh restated) > 1",
+    "f6": "Total income 600.44 (FY24) -> 1,097.95 cr (FY26): CAGR 35.2%; PAT 26.61 -> 71.36 cr: CAGR 63.8% (Chittorgarh restated)"
+   },
+   "u_reasons": {
+    "f4": "Issue opens 10 Dec 2026; subscription not available",
+    "f7": "Post-issue promoter 80.66% (Chittorgarh); pledge statement not read (RHP/DRHP needed)",
+    "f8": "Anchors not yet allotted; auditor opinion not read (RHP needed)"
+   },
+   "stale": {},
+   "soft": {},
+   "passed": 2,
+   "fails": 3,
+   "unknown": 3,
+   "verdict": "Rejected",
+   "m": {
+    "price_band": "₹400 to ₹422",
+    "lot": "35 Shares",
+    "sale_type": "Fresh capital cum OFS",
+    "dates": "10 to 14 Dec, 2026",
+    "issue_cr": 967.0,
+    "fresh_cr": 680.0,
+    "ofs_cr": 287.0,
+    "fresh_pct": 70.3,
+    "objects": [
+     [
+      "Funding capital expenditure requirement for expansion of Haldia Facility",
+      265.03
+     ],
+     [
+      "Repayment/ prepayment, in full or in part, of certain outstanding borrowings availed by Company",
+      250.0
+     ],
+     [
+      "General Corporate Purposes",
+      null
+     ]
+    ],
+    "eps_pre": 6.97,
+    "promoter_pre": 100.0,
+    "promoter_post": 80.66,
+    "rev_cagr": 35.2,
+    "pat_cagr": 63.8,
+    "revenue": [
+     221.51,
+     1097.95,
+     773.45,
+     600.44
+    ],
+    "pat": [
+     14.69,
+     71.36,
+     42.44,
+     26.61
+    ],
+    "periods": [
+     "30 Jun 2026",
+     "31 Mar 2026",
+     "31 Mar 2025",
+     "31 Mar 2024"
+    ],
+    "borrowing": [
+     342.03,
+     369.22,
+     264.72,
+     197.02
+    ],
+    "networth": [
+     253.08,
+     241.15,
+     181.63,
+     140.85
+    ],
+    "de_calc": 1.35,
+    "roe": "5.00%",
+    "roce": "4.90%",
+    "ronw": "5.02%",
+    "pat_margin": "6.63%",
+    "ebitda_margin": "16.56%",
+    "de": 1.35,
+    "de_period": "latest restated period (borrowing / net worth)"
+   },
+   "f3_ind": "F"
+  },
+  {
+   "company": "Social Worth Technologies",
+   "group": "Upcoming",
+   "new": true,
+   "timing": "10-Dec",
+   "status": "Upcoming",
+   "flag": "NBFC. Fresh Rs 750.42 cr + OFS Rs 668.39 cr (52.9% fresh), band 170-179; Rs 562.6 cr into subsidiary for onward lending; post-issue P/E 15.14x; D/E 1.69 (Sep 2026); income CAGR FY24-26 43.3%, PAT CAGR 59.5%. Opens 10 Dec 2026. Added 9 Dec 2026.",
+   "source_url": "https://www.chittorgarh.com/ipo/social-worth-technologies-ipo/3164/",
+   "source_label": "Chittorgarh",
+   "f1": "F",
+   "f2": "P",
+   "f3": "P",
+   "f4": "U",
+   "f5": "F",
+   "f6": "P",
+   "f7": "U",
+   "f8": "U",
+   "sources": {
+    "f1": "Fresh Rs 750.42 cr of Rs 1,418.81 cr = 52.9% < 90% (Chittorgarh)",
+    "f2": "Objects: Rs 562.6 cr investment in subsidiary ESPL for onward lending; no debt repayment (Chittorgarh objects table)",
+    "f3": "Post-issue EPS 11.82 at upper band Rs 179 = 15.14x <= 25x (Chittorgarh valuation table)",
+    "f5": "Borrowings 4,258.12 / net worth 2,523.99 = D/E 1.69 at 30 Sep 2026 (Chittorgarh restated) > 1",
+    "f6": "Total income 780.09 (FY24) -> 1,601.47 cr (FY26): CAGR 43.3%; PAT 101.25 -> 257.47 cr: CAGR 59.5% (Chittorgarh restated)"
+   },
+   "u_reasons": {
+    "f4": "Issue opens 10 Dec 2026; subscription not available",
+    "f7": "Promoter pre/post holding not shown on Chittorgarh yet; pledge not read (RHP needed)",
+    "f8": "Anchors not yet allotted; auditor opinion not read (RHP needed)"
+   },
+   "stale": {},
+   "soft": {},
+   "passed": 3,
+   "fails": 2,
+   "unknown": 3,
+   "verdict": "Review",
+   "m": {
+    "price_band": "₹170 to ₹179",
+    "lot": "83 Shares",
+    "sale_type": "Fresh capital cum OFS",
+    "dates": "10 to 14 Dec, 2026",
+    "issue_cr": 1418.81,
+    "fresh_cr": 750.42,
+    "ofs_cr": 668.39,
+    "fresh_pct": 52.9,
+    "objects": [
+     [
+      "Investment in the Material Subsidiary, ESPL for augmenting its capital base, to meet its onward lending requirement",
+      562.6
+     ],
+     [
+      "General corporate purposes",
+      null
+     ]
+    ],
+    "pe_pre": 23.49,
+    "pe_post": 15.14,
+    "eps_pre": 7.62,
+    "eps_post": 11.82,
+    "mcap_pre": 6050.41,
+    "mcap_post": 6800.83,
+    "rev_cagr": 43.3,
+    "pat_cagr": 59.5,
+    "revenue": [
+     1116.34,
+     1601.47,
+     1224.86,
+     780.09
+    ],
+    "pat": [
+     224.59,
+     257.47,
+     113.73,
+     101.25
+    ],
+    "periods": [
+     "30 Sep 2026",
+     "31 Mar 2026",
+     "31 Mar 2025",
+     "31 Mar 2024"
+    ],
+    "borrowing": [
+     4258.12,
+     3553.37,
+     1872.75,
+     1434.45
+    ],
+    "networth": [
+     2523.99,
+     2185.81,
+     1705.96,
+     1038.36
+    ],
+    "de_calc": 1.69,
+    "roe": "9.54%",
+    "ronw": "9.54%",
+    "de": 1.69,
+    "de_period": "latest restated period (borrowing / net worth)"
+   },
+   "f3_ind": "P"
+  },
+  {
+   "company": "Svatantra Microfin",
+   "group": "Upcoming",
+   "new": true,
+   "timing": "TBA",
+   "status": "Upcoming",
+   "flag": "NBFC (microfinance). Fresh Rs 1,500 cr + OFS Rs 1,500 cr (50% fresh), issue Rs 3,000 cr; price band and dates not yet announced; objects: Tier I capital for onward lending; pre-issue EPS 8.09; promoter 60.23% pre; D/E 3.93 (Mar 2026); income CAGR FY24-26 30.4%, PAT CAGR 37.2%. Added 9 Dec 2026.",
+   "source_url": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
+   "source_label": "Chittorgarh",
+   "f1": "F",
+   "f2": "P",
+   "f3": "U",
+   "f4": "U",
+   "f5": "F",
+   "f6": "P",
+   "f7": "U",
+   "f8": "U",
+   "sources": {
+    "f1": "Fresh Rs 1,500 cr of Rs 3,000 cr = 50% < 90% (Chittorgarh)",
+    "f2": "Objects: Tier I capital base for onward lending; no debt repayment (Chittorgarh objects table)",
+    "f5": "Borrowings 18,613.26 / net worth 4,738.01 = D/E 3.93 at Mar 2026 (Chittorgarh restated) > 1",
+    "f6": "Total income 2,465.20 (FY24) -> 4,188.84 cr (FY26): CAGR 30.4%; PAT 345.14 -> 649.40 cr: CAGR 37.2% (Chittorgarh restated)"
+   },
+   "u_reasons": {
+    "f3": "Price band not announced; post-issue EPS/P-E not available",
+    "f4": "Issue dates not announced",
+    "f7": "Post-issue promoter holding not yet shown (pre 60.23%); pledge not read",
+    "f8": "Anchors not yet allotted; auditor opinion not read"
+   },
+   "stale": {},
+   "soft": {},
+   "passed": 2,
+   "fails": 2,
+   "unknown": 4,
+   "verdict": "Rejected",
+   "m": {
+    "price_band": "",
+    "sale_type": "Fresh capital cum OFS",
+    "dates": "[.]",
+    "issue_cr": 3000.0,
+    "fresh_cr": 1500.0,
+    "ofs_cr": 1500.0,
+    "fresh_pct": 50.0,
+    "objects": [
+     [
+      "Tier I capital base to meet the future capital requirements including onward lending, arising out of growth of the business and assets",
+      null
+     ]
+    ],
+    "eps_pre": 8.09,
+    "promoter_pre": 60.23,
+    "rev_cagr": 30.4,
+    "pat_cagr": 37.2,
+    "revenue": [
+     4188.84,
+     3494.01,
+     2465.2
+    ],
+    "pat": [
+     649.4,
+     445.38,
+     345.14
+    ],
+    "periods": [
+     "31 Mar 2026",
+     "31 Mar 2025",
+     "31 Mar 2024"
+    ],
+    "borrowing": [
+     18613.26,
+     11988.37,
+     12917.28
+    ],
+    "networth": [
+     4738.01,
+     3569.72,
+     2369.81
+    ],
+    "de_calc": 3.93,
+    "ronw": "15.63%",
+    "de": 3.93,
+    "de_period": "latest restated period (borrowing / net worth)"
+   },
+   "f3_ind": "U"
   }
  ],
  "sebi_note": "Only filings with FY26+ financials used for F5-F8. 51/53 IPOs have SEBI filings; most are older DRHPs. See u_reasons."
