@@ -1,20 +1,20 @@
 {
- "as_of": "2026-12-09T10:34:32.061076+05:30",
- "as_of_label": "9 Dec 2026, 10:34 IST",
+ "as_of": "2026-12-10T11:48:14.044657+05:30",
+ "as_of_label": "10 Dec 2026, 11:48 IST",
  "rows": [
   {
    "company": "Gujarat Victory Forging",
    "group": "Upcoming",
    "new": true,
    "timing": "07-Dec",
-   "status": "Open now",
+   "status": "Closed, awaiting listing",
    "flag": "Fresh Rs 98.80 cr + OFS Rs 182.40 cr (35.1% fresh), band 142-152; Rs 40 cr of Rs 72.92 cr net proceeds repay borrowings; post-issue EPS 8.23 -> P/E about 18.5x; promoter 99.94% pre / 74.93% post; revenue CAGR FY24-26 27.2%, PAT CAGR 131.6%. Opens 7 Dec 2026. F4/F5 OCF/F7 pledge/F8 pending.",
    "source_url": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
    "source_label": "Chittorgarh",
    "f1": "F",
    "f2": "F",
    "f3": "P",
-   "f4": "U",
+   "f4": "F",
    "f5": "P",
    "f6": "P",
    "f7": "P",
@@ -26,10 +26,8 @@
     "f6": "Total income 515.46 (FY24) -> 834.10 cr (FY26): CAGR 27.2%; PAT 9.31 -> 49.92 cr: CAGR 131.6% (Chittorgarh restated consolidated)",
     "f8": "Anchor allocation exists; no auditor qualification (SEBI Gujarat Victory Forgings Limit p.337). Confirm in RHP",
     "f5": "SEBI Gujarat Victory Forgings Limited - DRHP  (Apr 08, 2026): operating cash flow 308.78 mn (p.335; prior 276.57); D/E 0.34 (p.177)",
-    "f7": "Post-issue promoter holding 74.93% (Chittorgarh); no pledge (SEBI Gujarat Victory Forgings Limited - DRHP  (Apr 08, 2026) p.66)"
-   },
-   "u_reasons": {
-    "f4": "Bidding closes 9 Dec 2026; final subscription not yet published on Chittorgarh"
+    "f7": "Post-issue promoter holding 74.93% (Chittorgarh); no pledge (SEBI Gujarat Victory Forgings Limited - DRHP  (Apr 08, 2026) p.66)",
+    "f4": "Final subscription 2.98x overall; QIB (ex-anchor) 1.45x, NII 5.90x, Retail 2.61x at close on 9 Dec 2026 Day 3 (Chittorgarh IPO page, listing 14 Dec 2026). Below 3x"
    },
    "stale": {
     "f8": "FY26",
@@ -69,6 +67,10 @@
     "promoter_pre": 99.94,
     "promoter_post": 74.93,
     "anchor_cr": 84.36,
+    "sub_total": 2.98,
+    "sub_qib": 1.45,
+    "sub_nii": 5.9,
+    "sub_retail": 2.61,
     "rev_cagr": 27.2,
     "pat_cagr": 131.6,
     "revenue": [
@@ -114,9 +116,10 @@
    },
    "f3_ind": "P",
    "passed": 5,
-   "fails": 2,
-   "unknown": 1,
-   "verdict": "Provisional"
+   "fails": 3,
+   "unknown": 0,
+   "verdict": "Provisional",
+   "u_reasons": {}
   },
   {
    "company": "Crystal Crop Protection",
@@ -483,10 +486,6 @@
      [
       "Investment in step-down subsidiaries, Omind Technologies Inc. and Omind Technologies Pvt.Ltd., for upgrading IT tools i.e. Arya and MindVoice",
       61.15
-     ],
-     [
-      "Pursuing inorganic growth through unidentified acquisitions and other strategic initiatives and general corporate purposes",
-      126.11
      ]
     ],
     "pe_pre": 21.62,
@@ -608,7 +607,10 @@
     "promoter_pre": 21.08,
     "promoter_post": 15.71,
     "anchor_cr": 2251.23,
-    "sub_total": 2.16,
+    "sub_total": 3.1,
+    "sub_qib": 4.71,
+    "sub_nii": 1.45,
+    "sub_retail": 0.77,
     "rev_cagr": 13.4,
     "revenue": [
      4195.7,
@@ -1112,10 +1114,6 @@
      [
       "Investment in our wholly owned Subsidiary, PMHPL (which also operates hospital in Srinagar), for repayment/prepayment of borrowings, in full or part, of PMHPL",
       54.1
-     ],
-     [
-      "General Corporate Purposes",
-      101.11
      ]
     ],
     "pe_pre": 159.68,
@@ -1220,10 +1218,6 @@
      [
       "Repayment and/ or pre-payment, in part or full of term loans",
       19.0
-     ],
-     [
-      "General Corporate Purposes",
-      34.29
      ]
     ],
     "pe_pre": 17.45,
@@ -1423,10 +1417,6 @@
      [
       "Funding working capital requirements of the Company",
       124.0
-     ],
-     [
-      "Achieving inorganic growth through unidentified acquisitions and other strategic initiatives and general corporate purposes",
-      55.13
      ]
     ],
     "pe_pre": 14.25,
@@ -1529,34 +1519,6 @@
      [
       "School Collaboration Centres",
       5.54
-     ],
-     [
-      "Centre for Excellence and Research",
-      2.45
-     ],
-     [
-      "Upskilling Academy",
-      2.05
-     ],
-     [
-      "Technology (hardware) costs",
-      4.44
-     ],
-     [
-      "Expenditure for lease payments for existing centres in India",
-      14.45
-     ],
-     [
-      "Investment in Subsidiary, Moms Belief US Inc., for making lease / license payments for existing centres in the USA",
-      10.13
-     ],
-     [
-      "Expenditure for brand awareness and inclusive outreach programs",
-      10.21
-     ],
-     [
-      "Funding inorganic growth through unidentified acquisition and General corporate purposes",
-      38.55
      ]
     ],
     "pe_pre": 75.63,
@@ -1648,10 +1610,6 @@
      [
       "Prepayment or re-payment, in full or in part, of certain outstanding borrowings availed by the Company",
       7.7
-     ],
-     [
-      "General Corporate Purposes",
-      29.5
      ]
     ],
     "pe_pre": 9.48,
@@ -1753,10 +1711,6 @@
      [
       "Repayment and/ or pre-payment, in full or part, of certain borrowings availed by the Company",
       91.5
-     ],
-     [
-      "Funding acquisition of future redevelopment projects and general corporate purposes.",
-      42.57
      ]
     ],
     "pe_pre": 15.16,
@@ -1860,10 +1814,6 @@
      [
       "Part funding of the incremental working capital requirements of Company",
       241.35
-     ],
-     [
-      "General Corporate Purposes",
-      79.75
      ]
     ],
     "pe_pre": 47.11,
@@ -1999,10 +1949,6 @@
      [
       "Funding the incremental working capital requirements of Company",
       155.0
-     ],
-     [
-      "General Corporate Purposes",
-      55.5
      ]
     ],
     "pe_pre": 36.26,
@@ -2137,10 +2083,6 @@
      [
       "Investment in WFPL, the Material Subsidiary, for the purpose of augmenting its capital base",
       250.0
-     ],
-     [
-      "General corporate purposes",
-      111.72
      ]
     ],
     "pe_pre": 21.52,
@@ -2357,10 +2299,6 @@
      [
       "Repayment/pre-payment, in full or in part, of certain outstanding borrowings availed by Company from scheduled commercial banks",
       65.0
-     ],
-     [
-      "General Corporate Purposes",
-      14.21
      ]
     ],
     "pe_pre": 18.41,
@@ -2473,10 +2411,6 @@
      [
       "Investment in research design and development activities for new power electronic equipment",
       21.0
-     ],
-     [
-      "General corporate purpose",
-      53.46
      ]
     ],
     "pe_pre": -68.88,
@@ -2578,10 +2512,6 @@
      [
       "Repayment or prepayment, in full or in part, of all or a portion of certain outstanding borrowings availed by Company",
       155.5
-     ],
-     [
-      "General Corporate Purposes",
-      48.34
      ]
     ],
     "pe_pre": 51.81,
@@ -2693,10 +2623,6 @@
      [
       "Repayment and/or pre-payment, in full or in part, of certain borrowings availed by Company",
       20.0
-     ],
-     [
-      "General Corporate Purposes",
-      46.27
      ]
     ],
     "pe_pre": 15.96,
@@ -2906,10 +2832,6 @@
      [
       "Payment of lease rental/ license fee for our warehouses and experience stores",
       42.5
-     ],
-     [
-      "General corporate purposes",
-      28.87
      ]
     ],
     "pe_pre": 39.26,
@@ -3116,14 +3038,6 @@
      [
       "Prepayment and/or repayment, in full or in part, of all or a portion of certain outstanding borrowings availed by Company",
       180.0
-     ],
-     [
-      "General corporate purposes",
-      41.73
-     ],
-     [
-      "Issue Expense",
-      35.69
      ]
     ],
     "pe_pre": 13.87,
@@ -3229,10 +3143,6 @@
      [
       "Funding capital expenditure towards the purchase of certain plant, machinery and other equipment for Goa Unit I, Goa Unit II and Visakhapatnam Unit, and",
       72.28
-     ],
-     [
-      "General Corporate Purposes",
-      9.47
      ]
     ],
     "pe_pre": 55.43,
@@ -3340,10 +3250,6 @@
      [
       "Funding expenditure towards setting-up of 10 New Stores: (b) Expenditure towards inventory costs for setting up of New Stores",
       998.68
-     ],
-     [
-      "General corporate purposes",
-      84.58
      ]
     ],
     "pe_pre": 9.95,
@@ -3448,14 +3354,6 @@
      [
       "Financing the capital expenditure requirements in relation to the expansion and modernisation of Perundurai Manufacturing Facility",
       469.24
-     ],
-     [
-      "Deployment of visi coolers, ice cream freezers and chocolate coolers",
-      155.31
-     ],
-     [
-      "General corporate purposes",
-      206.62
      ]
     ],
     "pe_pre": 73.68,
@@ -3559,14 +3457,6 @@
      [
       "Funding capital expenditure requirements for augmenting infrastructure development of the Company towards capacity expansion of the Ankleshwar Facility (Phase 3",
       75.95
-     ],
-     [
-      "Funding capital expenditure in relation to the setting up of a manufacturing facility for generation of steam at Dahej SEZ",
-      38.17
-     ],
-     [
-      "General Corporate Purposes",
-      23.13
      ]
     ],
     "pe_pre": 48.8,
@@ -3776,14 +3666,6 @@
      [
       "Repayment and/or pre-payment, in part or full, of certain borrowings availed by Company",
       15.0
-     ],
-     [
-      "General Corporate Purposes",
-      11.71
-     ],
-     [
-      "Offer Expense",
-      14.72
      ]
     ],
     "pe_pre": 18.22,
@@ -4109,10 +3991,6 @@
      [
       "Prepayment or repayment, in full or in part, of certain outstanding borrowings availed by the Company",
       16.0
-     ],
-     [
-      "General Corporate Purposes",
-      5.96
      ]
     ],
     "pe_pre": 19.63,
@@ -4221,10 +4099,6 @@
      [
       "Pre-payment or scheduled re-payment, in full or in part, of certain outstanding borrowings availed by the Company",
       55.0
-     ],
-     [
-      "General Corporate Purposes",
-      14.18
      ]
     ],
     "pe_pre": 34.05,
@@ -4328,14 +4202,6 @@
      [
       "Investment in the Subsidiary, Adroit Driveshafts Private Limited, in the form of debt or equity or a combination thereof, for funding capital expenditure towards procurement of; (i) machinery and equipment for enhancement of operations at Pithampur Facility; and (ii) transportation vehicle for local transportation of goods between the Manufacturing Facilities",
       43.96
-     ],
-     [
-      "Investment in the Subsidiary, Adroit Driveshafts Private Limited, in the form of debt or equity or a combination thereof, for re-payment or pre-payment, in full or in part, of certain borrowings availed by the Subsidiary",
-      24.12
-     ],
-     [
-      "General Corporate Purposes",
-      24.14
      ]
     ],
     "pe_pre": 17.89,
@@ -4442,10 +4308,6 @@
      [
       "Funding capital expenditure for purchase of machinery",
       167.0
-     ],
-     [
-      "General Corporate Purposes",
-      2.16
      ]
     ],
     "pe_pre": 15.02,
@@ -4554,10 +4416,6 @@
      [
       "Capital expenditure by Company for purchase of equipment and machinery, civil works and interior development of an existing manufacturing facility",
       15.01
-     ],
-     [
-      "General corporate purposes",
-      110.58
      ]
     ],
     "pe_pre": 12.48,
@@ -4666,22 +4524,6 @@
      [
       "purchase and installation of new roof-top solar panels at Manufacturing Facility 1",
       3.4
-     ],
-     [
-      "purchase and installation of new equipment / machinery along with civil work for such installation at Manufacturing Facility 2",
-      36.65
-     ],
-     [
-      "purchase and installation of new roof-top solar panels at Manufacturing Facility 2",
-      3.4
-     ],
-     [
-      "Repayment and/ or pre-payment, in full or part, of certain borrowings availed by the Company",
-      0.57
-     ],
-     [
-      "General Corporate Purposes",
-      19.06
      ]
     ],
     "pe_pre": 17.21,
@@ -5109,18 +4951,6 @@
      [
       "Investment in marketing initiatives primarily for the Emerging Business and for the Core Business",
       205.8
-     ],
-     [
-      "Investment in technology infrastructure and capabilities primarily for the Emerging Business and for the Core Business",
-      159.8
-     ],
-     [
-      "Repayment / prepayment, in full or in part, of certain borrowings availed of by the Company including payment of the interest accrued thereon",
-      210.0
-     ],
-     [
-      "Funding inorganic growth through unidentified acquisitions and general corporate purposes",
-      249.4
      ]
     ],
     "pe_pre": -77.6,
@@ -5220,14 +5050,6 @@
      [
       "Investment in certain of our Subsidiaries, namely, Dhoot Autocomponents Private Limited, Dhoot Electricals Systems Private Limited, Dhoot Automotive Systems Private Limited and Dhoot Transmission UK Limited, for repayment/prepayment, in full or part, of all or certain of the outstanding borrowings availed by these Subsidiaries.",
       301.77
-     ],
-     [
-      "Setting up of a new wiring harness manufacturing plant of the Company at (i) Sector 11, Jhajjar, Haryana, India; and (ii) Shoolagiri, Hosur, Tamil Nadu, India",
-      150.0
-     ],
-     [
-      "Funding inorganic growth through unidentified acquisitions and general corporate purposes(1)",
-      410.41
      ]
     ],
     "pe_pre": 41.36,
@@ -6027,14 +5849,6 @@
      [
       "Funding working capital requirements",
       74.92
-     ],
-     [
-      "General Corporate Purposes",
-      20.33
-     ],
-     [
-      "Issue Expense",
-      55.61
      ]
     ],
     "pe_pre": 19.24,
@@ -6153,14 +5967,6 @@
      [
       "Funding working capital requirements of the Company",
       89.5
-     ],
-     [
-      "General Corporate Purposes",
-      62.94
-     ],
-     [
-      "Issue Expense",
-      25.0
      ]
     ],
     "pe_pre": 25.0,
@@ -6328,10 +6134,6 @@
      [
       "Repayment and/or pre-payment, in full or part, of certain borrowings availed by the Company",
       30.0
-     ],
-     [
-      "General Corporate Purposes",
-      11.55
      ]
     ],
     "pe_pre": 13.36,
@@ -6449,10 +6251,6 @@
      [
       "Investment in the Material Subsidiaries namely Susneh Infrapark Pvt.Ltd. and Runwal Residency Pvt.Ltd. and Subsidiary namely Evie Real Estate Pvt.Ltd., for repayment/ pre-payment, in full or in part, of all or a portion of certain of their outstanding borrowings.",
       225.0
-     ],
-     [
-      "Funding acquisitions of future real estate projects and general corporate purposes.",
-      117.12
      ]
     ],
     "pe_pre": 21.57,
@@ -6557,10 +6355,6 @@
      [
       "Funding the technology infrastructure costs of the Marketplace business of Company",
       50.0
-     ],
-     [
-      "Funding inorganic growth through acquisitions and general corporate purpose",
-      70.92
      ]
     ],
     "pe_pre": -32.0,
@@ -6771,14 +6565,6 @@
      [
       "Funding working capital requirements",
       60.0
-     ],
-     [
-      "Prepayment or repayment of certain outstanding borrowings availed by the Company.",
-      6.5
-     ],
-     [
-      "General Corporate Purposes",
-      42.27
      ]
     ],
     "pe_pre": 19.57,
@@ -6996,10 +6782,6 @@
      [
       "Repayment and/ or prepayment, in full or in part, of certain outstanding borrowings and prepayment penalties, as applicable of availed by Company and certain of Subsidiaries, namely GHS Shoolini, GHS Sonipat, Souk HIS UAE and Souk NLCS UAE, through investment in such Subsidiaries",
       750.0
-     ],
-     [
-      "Funding inorganic growth through unidentified acquisitions, other strategic initiatives and general corporate purposes,",
-      129.61
      ]
     ],
     "pe_pre": 23.03,
@@ -7221,10 +7003,6 @@
      [
       "Funding of capital expenditure towards purchase of plant and machineries at the existing Manufacturing Facility situated at 18th K M Stone, Chittorgarh Road, Hamirgarh, Bhilwara- 311025 Rajasthan, India",
       50.61
-     ],
-     [
-      "General Corporate Purposes",
-      0.03
      ]
     ],
     "pe_pre": 12.38,
@@ -7428,10 +7206,6 @@
      [
       "Capital expenditure of Company through purchase of equipment for expansion in capacity of Gautam Buddha Nagar, Uttar Pradesh facility",
       200.0
-     ],
-     [
-      "Funding inorganic growth through unidentified acquisitions and other strategic initiatives and general corporate purposes(",
-      171.99
      ]
     ],
     "pe_pre": 77.78,
@@ -7975,10 +7749,6 @@
      [
       "Funding towards sales and marketing expenses to be incurred by the Company",
       138.9
-     ],
-     [
-      "General Corporate Purposes",
-      103.13
      ]
     ],
     "pe_pre": -13.75,
@@ -8199,10 +7969,6 @@
      [
       "Funding incremental working capital requirements of the Company.",
       130.0
-     ],
-     [
-      "General Corporate Purposes",
-      13.97
      ]
     ],
     "pe_pre": 25.27,
@@ -8531,9 +8297,7 @@
     "f8": "Anchor allocation exists; no auditor qualification (SEBI MONOMARK ENGINEERING INDIA LIM p.238). Confirm in RHP",
     "f4": "Final subscription 139.82x overall, QIB (ex-anchor) 133.27x, NII 270.71x, retail 87.35x (Chittorgarh ipo_subscription/monomark-engineering-ipo/2972, day 3, 4 Dec 2026)"
    },
-   "u_reasons": {
-    "f4": "Bidding closes 4 Dec 2026; final subscription not yet published (Day-3 morning figure only)"
-   },
+   "u_reasons": {},
    "stale": {
     "f5": "FY25",
     "f7": "FY25",
@@ -8546,6 +8310,7 @@
    "verdict": "Provisional",
    "m": {
     "price_band": "₹60 to ₹65",
+    "issue_price": 65.0,
     "lot": "225 Shares",
     "sale_type": "Fresh capital only",
     "dates": "2 to 4 Dec, 2026",
@@ -8615,7 +8380,7 @@
     "ocf_unit": "mn",
     "ocf_period": "FY25 DRHP"
    },
-   "f3_ind": "P",
+   "f3_ind": "F",
    "post_pe": 24.07
   },
   {
@@ -8761,9 +8526,7 @@
     "f8": "Anchor allocation exists; no auditor qualification (SEBI SWARA BABY PRODUCTS LIMITED -  p.45). Confirm in RHP",
     "f4": "Final subscription 0.70x overall, QIB (ex-anchor) 1.69x, retail 0.30x (Chittorgarh ipo_subscription/swara-baby-products-ipo/3186, day 3, 4 Dec 2026)"
    },
-   "u_reasons": {
-    "f4": "Bidding closes 4 Dec 2026; final subscription not yet published (Day-3 morning figure only)"
-   },
+   "u_reasons": {},
    "stale": {
     "f8": "FY26"
    },
@@ -8775,9 +8538,9 @@
     "sale_type": "Fresh capital cum OFS",
     "dates": "2 to 4 Dec, 2026",
     "listed_on": "Wed, Dec 9, 2026",
-    "issue_cr": 631.69,
-    "fresh_cr": 450.0,
-    "ofs_cr": 181.69,
+    "issue_cr": 631.71,
+    "fresh_cr": 450.05,
+    "ofs_cr": 181.66,
     "fresh_pct": 71.2,
     "objects": [
      [
@@ -8895,11 +8658,13 @@
    },
    "m": {
     "price_band": "₹625 to ₹657",
+    "issue_price": 657.0,
     "lot": "22 Shares",
     "sale_type": "OFS only",
     "dates": "3 to 7 Dec, 2026",
-    "issue_cr": 2830.79,
-    "ofs_cr": 2830.79,
+    "listed_on": "Thu, Dec 10, 2026",
+    "issue_cr": 2830.0,
+    "ofs_cr": 2830.0,
     "fresh_pct": 0.0,
     "pe_pre": 45.88,
     "pe_post": 35.75,
@@ -8991,9 +8756,7 @@
     "f8": "Anchor allocation exists; no auditor qualification (SEBI TRAVELSTACK TECH LIMITED p.34). Confirm in RHP",
     "f4": "Day-3 (closing day, 8 Dec) subscription 0.96x overall, QIB ex-anchor 1.42x, NII 0.12x, retail 0.81x (Chittorgarh https://www.chittorgarh.com/ipo_subscription/travelstack-tech-ipo/2811/); closing-day figure, may be revised"
    },
-   "u_reasons": {
-    "f6": "PAT negative in FY24 (-114.07) and FY25 (-6.27); first profit FY26 (43.16 cr), so PAT CAGR undefined; left U for review"
-   },
+   "u_reasons": {},
    "stale": {
     "f5": "FY25",
     "f7": "FY25",
@@ -9089,9 +8852,9 @@
    "new": true,
    "timing": "04-Dec",
    "status": "Closed, awaiting listing",
-   "passed": 5,
+   "passed": 6,
    "fails": 2,
-   "unknown": 1,
+   "unknown": 0,
    "verdict": "Provisional",
    "flag": "Fresh capital only, Rs 550 cr, band ₹611 to ₹642; fresh 100%; promoter 96.57% pre / 85.89% post; post P/E 51.98. Fails: P/E, D/E or cash flow. Added 1 Dec 2026.",
    "source_url": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/",
@@ -9103,7 +8866,7 @@
    "f5": "F",
    "f6": "P",
    "f7": "P",
-   "f8": "U",
+   "f8": "P",
    "post_pe": 51.98,
    "sources": {
     "f1": "Fresh Rs 550 cr of Rs 550 cr issue = 100% >= 90% (Chittorgarh https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/)",
@@ -9112,24 +8875,25 @@
     "f5": "Operating cash flow FY26 -98.19 mn (FY25 212.57, FY24 112.91) (p.91, SEBI DRHP Jul 08, 2026 (https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1783495804607_1303.pdf)); borrowings 117.42 / net worth 205.33 cr = D/E 0.57 (Chittorgarh)",
     "f6": "Revenue 248 cr (FY24) -> 419.65 cr (FY26): CAGR 30.1%; PAT 15.1 -> 95.71 cr: CAGR 151.8% (Chittorgarh restated, https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/)",
     "f7": "Post-issue promoter holding 85.89% (pre 96.57%) (Chittorgarh https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/); none of promoter or promoter group shares pledged or encumbered (p.121, SEBI DRHP Jul 08, 2026 (https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1783495804607_1303.pdf))",
-    "f4": "Day-3 (closing day, 8 Dec) subscription 3.5x overall, QIB ex-anchor 1.98x, NII 5.33x, retail 5.35x (Chittorgarh https://www.chittorgarh.com/ipo_subscription/tmc-transformers-india-ipo/3177/); closing-day figure, may be revised"
+    "f4": "Day-3 (closing day, 8 Dec) subscription 3.5x overall, QIB ex-anchor 1.98x, NII 5.33x, retail 5.35x (Chittorgarh https://www.chittorgarh.com/ipo_subscription/tmc-transformers-india-ipo/3177/); closing-day figure, may be revised",
+    "f8": "Anchor allocation exists; no auditor qualification (SEBI TMC Transformers India Limited p.13). Confirm in RHP"
    },
-   "u_reasons": {
-    "f8": "Not found in SEBI TMC Transformers India Limited (Jul 08, 2026); needs RHP"
+   "u_reasons": {},
+   "stale": {
+    "f8": "FY26"
    },
-   "stale": {},
    "m": {
     "price_band": "₹611 to ₹642",
     "lot": "23 Shares",
     "sale_type": "Fresh capital only",
     "dates": "4 to 8 Dec, 2026",
-    "issue_cr": 549.79,
-    "fresh_cr": 549.79,
+    "issue_cr": 550.0,
+    "fresh_cr": 550.0,
     "fresh_pct": 100.0,
     "objects": [
      [
       "Funding capital expenditure towards setting up the Proposed Facility",
-      244.4
+      243.4
      ],
      [
       "Part funding of the incremental working capital requirements of the Company",
@@ -9137,14 +8901,14 @@
      ],
      [
       "General corporate purposes",
-      null
+      102.05
      ]
     ],
     "pe_pre": 47.52,
     "eps_pre": 13.51,
     "mcap_pre": 4549.09,
     "mcap_post": 5099.09,
-    "promoter_pre": 96.57,
+    "promoter_pre": 93.94,
     "promoter_post": 83.8,
     "anchor_cr": 246.6,
     "sub_total": 3.5,
@@ -9252,10 +9016,6 @@
      [
       "Funding working capital requirements of the Company",
       115.0
-     ],
-     [
-      "General Corporate Purposes",
-      24.16
      ]
     ],
     "pe_pre": 14.33,
@@ -9308,7 +9068,7 @@
    "soft": {
     "f4": "total only"
    },
-   "f3_ind": "F"
+   "f3_ind": "P"
   },
   {
    "company": "Symbiotec Pharmalab",
@@ -9477,10 +9237,6 @@
      [
       "Funding working capital requirements of the Company",
       38.0
-     ],
-     [
-      "General Corporate Purposes",
-      54.94
      ]
     ],
     "pe_pre": 10.24,
@@ -9806,10 +9562,6 @@
      [
       "Investment in Material Subsidiaries namely Juniper Green Gamma One Pvt.Ltd., Juniper Green Three Pvt.Ltd., Juniper Green Field Pvt.Ltd., Juniper Green Beam Pvt.Ltd., and Subsidiaries namely Juniper Green Kite Pvt.Ltd. and Juniper Green Ray Two Pvt.Ltd. for repayment/ pre-payment, in full or in part, of all or a portion of certain of their outstanding borrowings",
       728.69
-     ],
-     [
-      "General Corporate Purposes",
-      295.52
      ]
     ],
     "pe_pre": 271.08,
@@ -9918,10 +9670,6 @@
      [
       "Acquisition of minority stake in the stepdown Subsidiary, Sahyadri Hospitals Private Limited",
       574.0
-     ],
-     [
-      "General corporate purposes",
-      1628.93
      ]
     ],
     "pe_pre": 75.93,
@@ -10008,7 +9756,7 @@
     "f6": "Total income 1,386.47 (FY25) -> 1,737.87 cr (FY26): +25.4%; PAT 117.84 -> 193.45 cr: +64.2%; only FY25-FY26 restated shown on Chittorgarh (Chittorgarh restated consolidated)"
    },
    "u_reasons": {
-    "f7": "Promoter pledge statement not located in DRHP text (only promoter-contribution lock-in, p.105); needs RHP"
+    "f7": "Promoter holding/pledge not found in DRHP text; needs RHP"
    },
    "stale": {
     "f8": "FY25"
@@ -10120,14 +9868,6 @@
      [
       "Capital expenditure by our Company for purchase and installation of systems and hardware",
       8.48
-     ],
-     [
-      "To meet working capital requirements",
-      102.0
-     ],
-     [
-      "General corporate purposes",
-      18.61
      ]
     ],
     "pe_pre": 12.21,
@@ -10237,10 +9977,6 @@
      [
       "Prepayment or repayment, in part or full of certain outstanding borrowings",
       52.2
-     ],
-     [
-      "General Corporate Purposes",
-      30.39
      ]
     ],
     "pe_pre": 12.68,
@@ -10344,10 +10080,6 @@
      [
       "Inter-Corporate deposits for funding working capital requirement of Falcon Yarns Private Limited",
       10.0
-     ],
-     [
-      "General Corporate Purpose",
-      40.47
      ]
     ],
     "pe_pre": 18.78,
@@ -10453,10 +10185,6 @@
      [
       "Prepayment or repayment of all or a portion of certain outstanding borrowings availed by Company",
       22.63
-     ],
-     [
-      "Achieving inorganic growth through unidentified acquisitions and other strategic initiatives and general corporate purposes",
-      50.16
      ]
     ],
     "pe_pre": 31.05,
@@ -10672,26 +10400,6 @@
      [
       "Salary expenditure towards the technology and product development teams of the Company",
       193.04
-     ],
-     [
-      "Expenditure towards marketing initiatives by the Company",
-      39.07
-     ],
-     [
-      "Expenditure towards lease payments for existing properties of the Company and wholly owned Subsidiary, TIB, breakup of which is as follows: Expense by the Company",
-      22.21
-     ],
-     [
-      "Expenditure towards lease payments for existing properties of thr Company and wholly owned Subsidiary, TIB, breakup of which is as follows:  Expense by wholly owned Subsidiary, TIB",
-      20.87
-     ],
-     [
-      "Investment in wholly owned Subsidiary, TIB, for funding its working capital requirements",
-      128.64
-     ],
-     [
-      "Funding inorganic growth through unidentified acquisitions and strategic initiatives and general corporate purposes",
-      151.24
      ]
     ],
     "pe_pre": -19.66,
@@ -10753,7 +10461,7 @@
    "group": "Upcoming",
    "new": true,
    "timing": "08-Dec",
-   "status": "Upcoming",
+   "status": "Open now",
    "flag": "Fresh-only Rs 153.50 cr (100% fresh), band 225-240; capex Rs 75 cr + working capital Rs 30 cr of Rs 105 cr net proceeds; post-issue P/E 33.43x; promoter 95.16% pre / 69.85% post; revenue CAGR FY24-26 29.9%, PAT CAGR 34.6%; D/E 0.62 (Mar 2026). Opens 8 Dec 2026. F4/F5 OCF/F7 pledge/F8 pending.",
    "source_url": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/",
    "source_label": "Chittorgarh",
@@ -10809,6 +10517,10 @@
     "promoter_pre": 95.16,
     "promoter_post": 69.85,
     "anchor_cr": 45.19,
+    "sub_total": 10.82,
+    "sub_qib": 1.6,
+    "sub_nii": 29.44,
+    "sub_retail": 8.54,
     "rev_cagr": 29.9,
     "pat_cagr": 34.6,
     "revenue": [
@@ -10862,7 +10574,7 @@
    "group": "Upcoming",
    "new": true,
    "timing": "09-Dec",
-   "status": "Upcoming",
+   "status": "Open now",
    "flag": "NBFC. Fresh Rs 900 cr + OFS Rs 283.57 cr (76.0% fresh), band 333-351; capital base for onward lending; post-issue P/E 13.17x; no identifiable promoter; D/E 2.36; income FY25-26 +18.7%, PAT +12.0%. Opens 9 Dec 2026.",
    "source_url": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/",
    "source_label": "Chittorgarh",
@@ -10883,8 +10595,7 @@
     "f7": "No identifiable promoter; promoter holding NA (Chittorgarh shareholding table)"
    },
    "u_reasons": {
-    "f4": "Issue opens 9 Dec 2026; subscription not available",
-    "f8": "Anchors not yet allotted; auditor opinion not read (RHP needed)"
+    "f8": "No offer document on SEBI site"
    },
    "stale": {},
    "soft": {},
@@ -10910,6 +10621,10 @@
     "mcap_pre": 4608.08,
     "mcap_post": 5508.08,
     "anchor_cr": 355.07,
+    "sub_total": 0.06,
+    "sub_qib": 0.13,
+    "sub_nii": 0.02,
+    "sub_retail": 0.04,
     "rev_cagr": 18.7,
     "pat_cagr": 12.0,
     "revenue": [
@@ -10960,7 +10675,7 @@
    "group": "Upcoming",
    "new": true,
    "timing": "09-Dec",
-   "status": "Upcoming",
+   "status": "Open now",
    "flag": "NBFC holding. Fresh Rs 750 cr + OFS Rs 744.05 cr (50.2% fresh), band 123-130; capital infusion into subsidiary for onward lending; post-issue P/E 14.77x; promoter 20.88% pre / 19.38% post; D/E 2.52; income CAGR FY24-26 40.9%, PAT CAGR 16.0%. Opens 9 Dec 2026.",
    "source_url": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
    "source_label": "Chittorgarh",
@@ -10981,8 +10696,7 @@
     "f7": "Post-issue promoter holding 19.38% < 50% (Chittorgarh promoter table)"
    },
    "u_reasons": {
-    "f4": "Issue opens 9 Dec 2026; subscription not available",
-    "f8": "Anchors not yet allotted; auditor opinion not read (RHP needed)"
+    "f8": "No offer document on SEBI site"
    },
    "stale": {},
    "soft": {},
@@ -11010,6 +10724,10 @@
     "promoter_pre": 20.88,
     "promoter_post": 19.38,
     "anchor_cr": 445.21,
+    "sub_total": 0.67,
+    "sub_qib": 2.18,
+    "sub_nii": 0.06,
+    "sub_retail": 0.08,
     "rev_cagr": 40.9,
     "pat_cagr": 16.0,
     "revenue": [
@@ -11060,7 +10778,7 @@
    "group": "Upcoming",
    "new": true,
    "timing": "08-Dec",
-   "status": "Upcoming",
+   "status": "Open now",
    "flag": "Gear/transmission components maker. Fresh Rs 800 cr + OFS Rs 175 cr (82.1% fresh), band 211-222; Rs 375 cr of Rs 692.91 cr objects repays borrowings; post-issue P/E 42.1x; promoter 100% pre / 59.94% post; D/E 3.17; income CAGR FY24-26 17.0%, PAT CAGR 123%. Opens 8 Dec 2026.",
    "source_url": "https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/",
    "source_label": "Chittorgarh",
@@ -11080,9 +10798,8 @@
     "f6": "Total income 535.99 (FY24) -> 734.14 cr (FY26): CAGR 17.0%; PAT 6.72 -> 33.51 cr: CAGR 123% (Chittorgarh restated consolidated)"
    },
    "u_reasons": {
-    "f4": "Issue opens 8 Dec 2026; subscription not available",
-    "f7": "Post-issue promoter 59.94% (Chittorgarh); pledge statement not read (RHP/DRHP needed)",
-    "f8": "Anchors not yet allotted; auditor opinion not read (RHP needed)"
+    "f7": "No offer document on SEBI site",
+    "f8": "No offer document on SEBI site"
    },
    "stale": {},
    "soft": {},
@@ -11118,6 +10835,10 @@
     "promoter_pre": 100.0,
     "promoter_post": 59.94,
     "anchor_cr": 292.5,
+    "sub_total": 0.3,
+    "sub_qib": 0.69,
+    "sub_nii": 0.07,
+    "sub_retail": 0.17,
     "rev_cagr": 17.0,
     "pat_cagr": 123.3,
     "revenue": [
@@ -11190,9 +10911,8 @@
     "f6": "Total income 5,541.59 (FY24) -> 9,697.93 cr (FY26): CAGR 32.3%; PAT 229.58 -> 994.18 cr: CAGR 108% (Chittorgarh restated)"
    },
    "u_reasons": {
-    "f4": "Issue opens 11 Dec 2026; subscription not available",
-    "f7": "Post-issue promoter holding not yet shown (pre 70.42%); pledge statement not read (RHP needed)",
-    "f8": "Anchors not yet allotted; auditor opinion not read (RHP needed)"
+    "f7": "No offer document on SEBI site",
+    "f8": "No offer document on SEBI site"
    },
    "stale": {},
    "soft": {},
@@ -11290,8 +11010,7 @@
     "f7": "Post-issue promoter holding 25.93% < 50% (pre 27.55%) (Chittorgarh promoter table)"
    },
    "u_reasons": {
-    "f4": "Issue opens 11 Dec 2026; subscription not available",
-    "f8": "Anchors not yet allotted; auditor opinion not read (RHP needed)"
+    "f8": "No offer document on SEBI site"
    },
    "stale": {},
    "soft": {},
@@ -11371,7 +11090,7 @@
    "group": "Upcoming",
    "new": true,
    "timing": "10-Dec",
-   "status": "Upcoming",
+   "status": "Open now",
    "flag": "Fresh Rs 680 cr + OFS Rs 287 cr (70.3% fresh), band 400-422; capex Rs 265.03 cr (Haldia) + repayment Rs 250 cr; pre-issue EPS 6.97 -> P/E about 60x; promoter 100% pre / 80.66% post; D/E 1.35 (Jun 2026); income CAGR FY24-26 35.2%, PAT CAGR 63.8%. Opens 10 Dec 2026. Added 9 Dec 2026.",
    "source_url": "https://www.chittorgarh.com/ipo/lalbaba-engineering-ipo/2660/",
    "source_label": "Chittorgarh",
@@ -11391,9 +11110,8 @@
     "f6": "Total income 600.44 (FY24) -> 1,097.95 cr (FY26): CAGR 35.2%; PAT 26.61 -> 71.36 cr: CAGR 63.8% (Chittorgarh restated)"
    },
    "u_reasons": {
-    "f4": "Issue opens 10 Dec 2026; subscription not available",
-    "f7": "Post-issue promoter 80.66% (Chittorgarh); pledge statement not read (RHP/DRHP needed)",
-    "f8": "Anchors not yet allotted; auditor opinion not read (RHP needed)"
+    "f7": "No offer document on SEBI site",
+    "f8": "No offer document on SEBI site"
    },
    "stale": {},
    "soft": {},
@@ -11427,6 +11145,11 @@
     "eps_pre": 6.97,
     "promoter_pre": 100.0,
     "promoter_post": 80.66,
+    "anchor_cr": 290.1,
+    "sub_total": 0.08,
+    "sub_qib": 0.0,
+    "sub_nii": 0.11,
+    "sub_retail": 0.14,
     "rev_cagr": 35.2,
     "pat_cagr": 63.8,
     "revenue": [
@@ -11475,7 +11198,7 @@
    "group": "Upcoming",
    "new": true,
    "timing": "10-Dec",
-   "status": "Upcoming",
+   "status": "Open now",
    "flag": "NBFC. Fresh Rs 750.42 cr + OFS Rs 668.39 cr (52.9% fresh), band 170-179; Rs 562.6 cr into subsidiary for onward lending; post-issue P/E 15.14x; D/E 1.69 (Sep 2026); income CAGR FY24-26 43.3%, PAT CAGR 59.5%. Opens 10 Dec 2026. Added 9 Dec 2026.",
    "source_url": "https://www.chittorgarh.com/ipo/social-worth-technologies-ipo/3164/",
    "source_label": "Chittorgarh",
@@ -11495,9 +11218,8 @@
     "f6": "Total income 780.09 (FY24) -> 1,601.47 cr (FY26): CAGR 43.3%; PAT 101.25 -> 257.47 cr: CAGR 59.5% (Chittorgarh restated)"
    },
    "u_reasons": {
-    "f4": "Issue opens 10 Dec 2026; subscription not available",
-    "f7": "Promoter pre/post holding not shown on Chittorgarh yet; pledge not read (RHP needed)",
-    "f8": "Anchors not yet allotted; auditor opinion not read (RHP needed)"
+    "f7": "No offer document on SEBI site",
+    "f8": "No offer document on SEBI site"
    },
    "stale": {},
    "soft": {},
@@ -11530,6 +11252,11 @@
     "eps_post": 11.82,
     "mcap_pre": 6050.41,
     "mcap_post": 6800.83,
+    "anchor_cr": 424.32,
+    "sub_total": 0.01,
+    "sub_qib": 0.0,
+    "sub_nii": 0.0,
+    "sub_retail": 0.01,
     "rev_cagr": 43.3,
     "pat_cagr": 59.5,
     "revenue": [
@@ -11594,10 +11321,8 @@
     "f6": "Total income 2,465.20 (FY24) -> 4,188.84 cr (FY26): CAGR 30.4%; PAT 345.14 -> 649.40 cr: CAGR 37.2% (Chittorgarh restated)"
    },
    "u_reasons": {
-    "f3": "Price band not announced; post-issue EPS/P-E not available",
-    "f4": "Issue dates not announced",
-    "f7": "Post-issue promoter holding not yet shown (pre 60.23%); pledge not read",
-    "f8": "Anchors not yet allotted; auditor opinion not read"
+    "f7": "No offer document on SEBI site",
+    "f8": "No offer document on SEBI site"
    },
    "stale": {},
    "soft": {},
@@ -11606,9 +11331,9 @@
    "unknown": 4,
    "verdict": "Rejected",
    "m": {
-    "price_band": "",
+    "price_band": "Not announced yet",
     "sale_type": "Fresh capital cum OFS",
-    "dates": "[.]",
+    "dates": "Not announced yet",
     "issue_cr": 3000.0,
     "fresh_cr": 1500.0,
     "ofs_cr": 1500.0,
