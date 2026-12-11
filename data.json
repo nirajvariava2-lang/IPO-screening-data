@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-10T11:48:14.044657+05:30",
- "as_of_label": "10 Dec 2026, 11:48 IST",
+ "as_of": "2026-12-11T10:26:17.538350+05:30",
+ "as_of_label": "11 Dec 2026, 10:26 IST",
  "rows": [
   {
    "company": "Gujarat Victory Forging",
@@ -594,10 +594,6 @@
      [
       "Certain of our Subsidiaries, namely, (i) Sharp Tanks and Structurals Private Limited; (ii) Terra91 International Private Limited; (iii) Smile Electronics Limited; (iv) Kryfs Power Components Limited; (v) Kryfs Transformers Private Limited; (vi) Unimacts Global LLC; (vii) Zetwerk Manufacturing SG Pte. Ltd.; (viii) Zap91 Solar India Private Limited; and (ix) Zet Town India Private Limited through investments in such Subsidiaries",
       860.0
-     ],
-     [
-      "Funding inorganic growth through unidentified acquisitions and other strategic acquisitions, and general corporate purposes",
-      533.84
      ]
     ],
     "pe_pre": -14.17,
@@ -607,10 +603,7 @@
     "promoter_pre": 21.08,
     "promoter_post": 15.71,
     "anchor_cr": 2251.23,
-    "sub_total": 3.1,
-    "sub_qib": 4.71,
-    "sub_nii": 1.45,
-    "sub_retail": 0.77,
+    "sub_total": 2.16,
     "rev_cagr": 13.4,
     "revenue": [
      4195.7,
@@ -8066,6 +8059,7 @@
     "lot": "31 Shares",
     "sale_type": "Fresh capital cum OFS",
     "dates": "4 to 8 Dec, 2026",
+    "listed_on": "Fri, Dec 11, 2026",
     "issue_cr": 1112.6,
     "fresh_cr": 600.0,
     "ofs_cr": 512.6,
@@ -8719,7 +8713,7 @@
     "ocf": 303.1,
     "ocf_unit": "cr"
    },
-   "f3_ind": "F",
+   "f3_ind": "P",
    "passed": 5,
    "fails": 3,
    "unknown": 0,
@@ -8767,6 +8761,7 @@
     "lot": "85 Shares",
     "sale_type": "Fresh capital cum OFS",
     "dates": "4 to 8 Dec, 2026",
+    "listed_on": "Fri, Dec 11, 2026",
     "issue_cr": 662.65,
     "fresh_cr": 200.0,
     "ofs_cr": 462.65,
@@ -8887,6 +8882,7 @@
     "lot": "23 Shares",
     "sale_type": "Fresh capital only",
     "dates": "4 to 8 Dec, 2026",
+    "listed_on": "Fri, Dec 11, 2026",
     "issue_cr": 550.0,
     "fresh_cr": 550.0,
     "fresh_pct": 100.0,
@@ -10517,10 +10513,10 @@
     "promoter_pre": 95.16,
     "promoter_post": 69.85,
     "anchor_cr": 45.19,
-    "sub_total": 10.82,
-    "sub_qib": 1.6,
-    "sub_nii": 29.44,
-    "sub_retail": 8.54,
+    "sub_total": 83.03,
+    "sub_qib": 65.14,
+    "sub_nii": 227.9,
+    "sub_retail": 35.41,
     "rev_cagr": 29.9,
     "pat_cagr": 34.6,
     "revenue": [
@@ -10621,10 +10617,10 @@
     "mcap_pre": 4608.08,
     "mcap_post": 5508.08,
     "anchor_cr": 355.07,
-    "sub_total": 0.06,
-    "sub_qib": 0.13,
-    "sub_nii": 0.02,
-    "sub_retail": 0.04,
+    "sub_total": 0.32,
+    "sub_qib": 1.0,
+    "sub_nii": 0.04,
+    "sub_retail": 0.06,
     "rev_cagr": 18.7,
     "pat_cagr": 12.0,
     "revenue": [
@@ -10724,10 +10720,10 @@
     "promoter_pre": 20.88,
     "promoter_post": 19.38,
     "anchor_cr": 445.21,
-    "sub_total": 0.67,
-    "sub_qib": 2.18,
-    "sub_nii": 0.06,
-    "sub_retail": 0.08,
+    "sub_total": 0.71,
+    "sub_qib": 2.19,
+    "sub_nii": 0.15,
+    "sub_retail": 0.13,
     "rev_cagr": 40.9,
     "pat_cagr": 16.0,
     "revenue": [
@@ -10835,10 +10831,10 @@
     "promoter_pre": 100.0,
     "promoter_post": 59.94,
     "anchor_cr": 292.5,
-    "sub_total": 0.3,
-    "sub_qib": 0.69,
-    "sub_nii": 0.07,
-    "sub_retail": 0.17,
+    "sub_total": 1.06,
+    "sub_qib": 2.87,
+    "sub_nii": 0.31,
+    "sub_retail": 0.34,
     "rev_cagr": 17.0,
     "pat_cagr": 123.3,
     "revenue": [
@@ -11146,10 +11142,10 @@
     "promoter_pre": 100.0,
     "promoter_post": 80.66,
     "anchor_cr": 290.1,
-    "sub_total": 0.08,
-    "sub_qib": 0.0,
-    "sub_nii": 0.11,
-    "sub_retail": 0.14,
+    "sub_total": 0.41,
+    "sub_qib": 0.06,
+    "sub_nii": 0.65,
+    "sub_retail": 0.51,
     "rev_cagr": 35.2,
     "pat_cagr": 63.8,
     "revenue": [
@@ -11232,8 +11228,8 @@
     "lot": "83 Shares",
     "sale_type": "Fresh capital cum OFS",
     "dates": "10 to 14 Dec, 2026",
-    "issue_cr": 1418.81,
-    "fresh_cr": 750.42,
+    "issue_cr": 1418.39,
+    "fresh_cr": 750.0,
     "ofs_cr": 668.39,
     "fresh_pct": 52.9,
     "objects": [
@@ -11253,10 +11249,10 @@
     "mcap_pre": 6050.41,
     "mcap_post": 6800.83,
     "anchor_cr": 424.32,
-    "sub_total": 0.01,
-    "sub_qib": 0.0,
-    "sub_nii": 0.0,
-    "sub_retail": 0.01,
+    "sub_total": 0.32,
+    "sub_qib": 1.05,
+    "sub_nii": 0.01,
+    "sub_retail": 0.04,
     "rev_cagr": 43.3,
     "pat_cagr": 59.5,
     "revenue": [
@@ -11331,13 +11327,14 @@
    "unknown": 4,
    "verdict": "Rejected",
    "m": {
-    "price_band": "Not announced yet",
+    "price_band": "₹104 to ₹110",
+    "lot": "136 Shares",
     "sale_type": "Fresh capital cum OFS",
-    "dates": "Not announced yet",
-    "issue_cr": 3000.0,
-    "fresh_cr": 1500.0,
-    "ofs_cr": 1500.0,
-    "fresh_pct": 50.0,
+    "dates": "16 to 18 Dec, 2026",
+    "issue_cr": 2116.21,
+    "fresh_cr": 1366.21,
+    "ofs_cr": 750.0,
+    "fresh_pct": 64.6,
     "objects": [
      [
       "Tier I capital base to meet the future capital requirements including onward lending, arising out of growth of the business and assets",
@@ -11346,36 +11343,42 @@
     ],
     "eps_pre": 8.09,
     "promoter_pre": 60.23,
+    "promoter_post": 52.32,
     "rev_cagr": 30.4,
     "pat_cagr": 37.2,
     "revenue": [
+     2808.25,
      4188.84,
      3494.01,
      2465.2
     ],
     "pat": [
+     695.31,
      649.4,
      445.38,
      345.14
     ],
     "periods": [
+     "30 Sep 2026",
      "31 Mar 2026",
      "31 Mar 2025",
      "31 Mar 2024"
     ],
     "borrowing": [
+     19122.32,
      18613.26,
      11988.37,
      12917.28
     ],
     "networth": [
+     3021.72,
      4738.01,
      3569.72,
      2369.81
     ],
-    "de_calc": 3.93,
+    "de_calc": 6.33,
     "ronw": "15.63%",
-    "de": 3.93,
+    "de": 6.33,
     "de_period": "latest restated period (borrowing / net worth)"
    },
    "f3_ind": "U"
