@@ -12,12 +12,16 @@ _pe_cache = {}
 
 
 def symbols(url):
-    s = BeautifulSoup(requests.get(url, headers=H, timeout=60).text, "html.parser")
+    html = requests.get(url, headers=H, timeout=60).text
+    s = BeautifulSoup(html, "html.parser")
     for tr in s.find_all("tr"):
         x = [t.get_text(" ", strip=True) for t in tr.find_all(["th", "td"])]
         if x and x[0].startswith("BSE Script Code") and len(x) > 1:
             return [p.strip() for p in x[1].split("/")][::-1]
-    return []
+    # newer page layout: codes are only in the embedded page data
+    nse = re.search(r'il_nse_script_symbol\\?":\\?"([A-Z0-9&-]+)', html)
+    bse = re.search(r'il_bse_script_code\\?":(\d+)', html)
+    return [m.group(1) for m in (nse, bse) if m]
 
 
 def industry_pes(path):
