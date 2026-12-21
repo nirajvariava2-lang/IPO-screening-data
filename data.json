@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-19T11:27:58.272700+05:30",
- "as_of_label": "19 Dec 2026, 11:27 IST",
+ "as_of": "2026-12-21T11:11:31.782691+05:30",
+ "as_of_label": "21 Dec 2026, 11:11 IST",
  "rows": [
   {
    "company": "Gujarat Victory Forging",
@@ -108,7 +108,7 @@
     "ind_name": "Aluminium, Copper & Zinc Products",
     "ind_pe": 13.0,
     "ind_n": 23,
-    "cur_pe": 24.3,
+    "cur_pe": 24.7,
     "rel": 1.42
    },
    "f3_ind": "F",
@@ -223,9 +223,9 @@
     "ocf": 256.0,
     "ocf_unit": "cr",
     "ind_name": "Pesticides & Agrochemicals",
-    "ind_pe": 16.8,
+    "ind_pe": 16.7,
     "ind_n": 23,
-    "cur_pe": 22.9,
+    "cur_pe": 22.3,
     "rel": 0.49
    },
    "f3_ind": "P",
@@ -511,7 +511,7 @@
     "ind_name": "Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)",
     "ind_pe": 18.3,
     "ind_n": 12,
-    "cur_pe": 21.8,
+    "cur_pe": 21.1,
     "rel": 1.02
    },
    "f3_ind": "F"
@@ -795,7 +795,7 @@
     "ind_name": "Industrial Products",
     "ind_pe": 30.5,
     "ind_n": 21,
-    "cur_pe": 52.0,
+    "cur_pe": 51.1,
     "rel": 1.22
    },
    "f3_ind": "F"
@@ -889,7 +889,7 @@
     "ind_name": "Medical Equipment & Supplies",
     "ind_pe": 36.6,
     "ind_n": 18,
-    "cur_pe": 75.1,
+    "cur_pe": 78.6,
     "rel": 1.58
    },
    "f3_ind": "F",
@@ -997,7 +997,7 @@
     "ind_name": "Telecom - Cellular & Fixed line services",
     "ind_pe": 40.1,
     "ind_n": 8,
-    "cur_pe": 40.9,
+    "cur_pe": 40.6,
     "rel": 0.83
    },
    "f3_ind": "P"
@@ -1099,7 +1099,7 @@
     "ind_name": "Hospital",
     "ind_pe": 50.6,
     "ind_n": 31,
-    "cur_pe": 139.0,
+    "cur_pe": 136.0,
     "rel": 0.75
    },
    "f3_ind": "P"
@@ -1195,7 +1195,7 @@
     "ind_name": "Civil Construction",
     "ind_pe": 13.8,
     "ind_n": 124,
-    "cur_pe": 12.2,
+    "cur_pe": 12.3,
     "rel": 1.69
    },
    "f3_ind": "F"
@@ -1292,7 +1292,7 @@
     "ind_name": "Gems, Jewellery And Watches",
     "ind_pe": 16.9,
     "ind_n": 58,
-    "cur_pe": 15.2,
+    "cur_pe": 15.0,
     "rel": 1.15
    },
    "f3_ind": "F"
@@ -1388,7 +1388,7 @@
     "ind_name": "IT Enabled Services",
     "ind_pe": 20.4,
     "ind_n": 70,
-    "cur_pe": 14.0,
+    "cur_pe": 13.8,
     "rel": 0.95
    },
    "f3_ind": "P"
@@ -1572,7 +1572,7 @@
     "ind_name": "Iron & Steel Products",
     "ind_pe": 20.1,
     "ind_n": 91,
-    "cur_pe": 10.0,
+    "cur_pe": 9.88,
     "rel": 0.65
    },
    "f3_ind": "P"
@@ -1668,7 +1668,7 @@
     "ind_name": "Residential, Commercial Projects",
     "ind_pe": 23.7,
     "ind_n": 95,
-    "cur_pe": 11.9,
+    "cur_pe": 11.7,
     "rel": 0.83
    },
    "f3_ind": "P"
@@ -1766,7 +1766,7 @@
     "ind_name": "Speciality Retail",
     "ind_pe": 26.7,
     "ind_n": 24,
-    "cur_pe": 62.2,
+    "cur_pe": 61.4,
     "rel": 1.99
    },
    "f3_ind": "F"
@@ -1893,7 +1893,7 @@
     "ind_name": "Heavy Electrical Equipment",
     "ind_pe": 30.0,
     "ind_n": 48,
-    "cur_pe": 43.9,
+    "cur_pe": 43.6,
     "rel": 1.29
    },
    "f3_ind": "F"
@@ -2032,7 +2032,7 @@
     "ind_name": "Financial Technology (Fintech)",
     "ind_pe": 28.6,
     "ind_n": 12,
-    "cur_pe": 16.4,
+    "cur_pe": 16.1,
     "rel": 0.3
    },
    "f3_ind": "P"
@@ -2131,7 +2131,7 @@
     "ind_name": "Stockbroking & Allied",
     "ind_pe": 16.8,
     "ind_n": 32,
-    "cur_pe": 23.5,
+    "cur_pe": 23.4,
     "rel": 1.6
    },
    "f3_ind": "F"
@@ -2238,7 +2238,7 @@
     "ind_name": "Gems, Jewellery And Watches",
     "ind_pe": 16.9,
     "ind_n": 58,
-    "cur_pe": 34.8,
+    "cur_pe": 34.9,
     "rel": 1.1
    },
    "f3_ind": "F"
@@ -2439,7 +2439,7 @@
     "ind_name": "Telecom - Equipment & Accessories",
     "ind_pe": 54.1,
     "ind_n": 11,
-    "cur_pe": 74.1,
+    "cur_pe": 73.4,
     "rel": 0.44
    },
    "f3_ind": "P"
@@ -2541,7 +2541,7 @@
     "ind_name": "Metals & Mining",
     "ind_pe": 19.2,
     "ind_n": 8,
-    "cur_pe": 16.1,
+    "cur_pe": 15.9,
     "rel": 1.03
    },
    "f3_ind": "F"
@@ -2644,7 +2644,7 @@
     "ind_name": "Non - Ferrous Metals",
     "ind_pe": 19.2,
     "ind_n": 24,
-    "cur_pe": 21.9,
+    "cur_pe": 21.6,
     "rel": 1.08
    },
    "f3_ind": "F"
@@ -2739,7 +2739,7 @@
     "ind_name": "E-Retail/ E-Commerce",
     "ind_pe": 53.8,
     "ind_n": 14,
-    "cur_pe": 82.2,
+    "cur_pe": 80.8,
     "rel": 0.76
    },
    "f3_ind": "P"
@@ -2836,7 +2836,7 @@
     "ind_name": "Heavy Electrical Equipment",
     "ind_pe": 30.0,
     "ind_n": 48,
-    "cur_pe": 45.4,
+    "cur_pe": 45.8,
     "rel": 1.19
    },
    "f3_ind": "F"
@@ -2935,7 +2935,7 @@
     "ind_name": "Civil Construction",
     "ind_pe": 13.8,
     "ind_n": 124,
-    "cur_pe": 12.1,
+    "cur_pe": 12.5,
     "rel": 1.07
    },
    "f3_ind": "F"
@@ -3035,7 +3035,7 @@
     "ind_name": "Medical Equipment & Supplies",
     "ind_pe": 36.6,
     "ind_n": 18,
-    "cur_pe": 225.0,
+    "cur_pe": 224.0,
     "rel": 1.55
    },
    "f3_ind": "F"
@@ -3136,7 +3136,7 @@
     "ind_name": "Gems, Jewellery And Watches",
     "ind_pe": 16.9,
     "ind_n": 58,
-    "cur_pe": 14.5,
+    "cur_pe": 14.4,
     "rel": 0.66
    },
    "f3_ind": "P"
@@ -3332,7 +3332,7 @@
     "ind_name": "Chemicals & Petrochemicals",
     "ind_pe": 35.4,
     "ind_n": 95,
-    "cur_pe": 97.5,
+    "cur_pe": 96.4,
     "rel": 1.63
    },
    "f3_ind": "F"
@@ -3434,7 +3434,7 @@
     "ind_name": "Gems, Jewellery And Watches",
     "ind_pe": 16.9,
     "ind_n": 58,
-    "cur_pe": 14.7,
+    "cur_pe": 14.5,
     "rel": 0.96
    },
    "f3_ind": "P"
@@ -3538,7 +3538,7 @@
     "ind_name": "Plastic Products - Industrial",
     "ind_pe": 19.1,
     "ind_n": 38,
-    "cur_pe": 19.2,
+    "cur_pe": 18.8,
     "rel": 0.5
    },
    "f3_ind": "P"
@@ -3641,7 +3641,7 @@
     "ind_name": "Water Supply & Management",
     "ind_pe": 16.5,
     "ind_n": 8,
-    "cur_pe": 48.1,
+    "cur_pe": 47.9,
     "rel": 1.17
    },
    "f3_ind": "F"
@@ -3741,7 +3741,7 @@
     "ind_name": "Iron & Steel Products",
     "ind_pe": 20.3,
     "ind_n": 91,
-    "cur_pe": 28.3,
+    "cur_pe": 28.4,
     "rel": 0.71
    },
    "f3_ind": "P"
@@ -3946,7 +3946,7 @@
     "ind_name": "Industrial Products",
     "ind_pe": 30.5,
     "ind_n": 138,
-    "cur_pe": 70.6,
+    "cur_pe": 71.6,
     "rel": 1.16
    },
    "f3_ind": "F"
@@ -4044,7 +4044,7 @@
     "ind_name": "Auto Components & Equipments",
     "ind_pe": 26.5,
     "ind_n": 130,
-    "cur_pe": 24.2,
+    "cur_pe": 24.1,
     "rel": 0.87
    },
    "f3_ind": "P"
@@ -4145,7 +4145,7 @@
     "ind_name": "Oil, Gas & Consumable Fuels",
     "ind_pe": 13.4,
     "ind_n": 8,
-    "cur_pe": 22.1,
+    "cur_pe": 21.7,
     "rel": 1.31
    },
    "f3_ind": "F"
@@ -4248,7 +4248,7 @@
     "ind_name": "Cables - Electricals",
     "ind_pe": 20.1,
     "ind_n": 21,
-    "cur_pe": 15.0,
+    "cur_pe": 14.9,
     "rel": 0.78
    },
    "f3_ind": "P"
@@ -4351,7 +4351,7 @@
     "ind_name": "Iron & Steel Products",
     "ind_pe": 20.3,
     "ind_n": 8,
-    "cur_pe": 23.7,
+    "cur_pe": 23.5,
     "rel": 0.92
    },
    "f3_ind": "P"
@@ -4444,7 +4444,7 @@
     "ind_name": "Film Production, Distribution & Exhibition",
     "ind_pe": 47.3,
     "ind_n": 14,
-    "cur_pe": 54.3,
+    "cur_pe": 53.8,
     "rel": 0.59
    },
    "f3_ind": "P"
@@ -4552,7 +4552,7 @@
     "ind_name": "Gems, Jewellery And Watches",
     "ind_pe": 16.9,
     "ind_n": 58,
-    "cur_pe": 22.3,
+    "cur_pe": 21.9,
     "rel": 0.82
    },
    "f3_ind": "P"
@@ -4660,7 +4660,7 @@
     "ind_name": "Packaging",
     "ind_pe": 16.7,
     "ind_n": 51,
-    "cur_pe": 24.2,
+    "cur_pe": 24.1,
     "rel": 1.34
    },
    "f3_ind": "F"
@@ -4851,7 +4851,7 @@
     "ind_name": "Auto Components & Equipments",
     "ind_pe": 26.5,
     "ind_n": 130,
-    "cur_pe": 238.0,
+    "cur_pe": 86.2,
     "rel": 1.69
    },
    "f3_ind": "F"
@@ -4953,7 +4953,7 @@
     "ind_name": "Industrial Products",
     "ind_pe": 30.5,
     "ind_n": 138,
-    "cur_pe": 127.0,
+    "cur_pe": 122.0,
     "rel": 1.47
    },
    "f3_ind": "F"
@@ -5035,7 +5035,7 @@
     "ind_name": "Asset Management Company",
     "ind_pe": 37.0,
     "ind_n": 11,
-    "cur_pe": 37.0,
+    "cur_pe": 35.9,
     "rel": 1.03
    },
    "f3_ind": "F"
@@ -5134,7 +5134,7 @@
     "ind_name": "Cables - Electricals",
     "ind_pe": 20.1,
     "ind_n": 21,
-    "cur_pe": 23.6,
+    "cur_pe": 22.9,
     "rel": 0.99
    },
    "f3_ind": "P"
@@ -5227,7 +5227,7 @@
     "ind_name": "Other Textile Products",
     "ind_pe": 15.5,
     "ind_n": 116,
-    "cur_pe": 44.4,
+    "cur_pe": 43.8,
     "rel": 2.89
    },
    "f3_ind": "F"
@@ -5325,7 +5325,7 @@
     "ind_name": "Aluminium, Copper & Zinc Products",
     "ind_pe": 14.3,
     "ind_n": 18,
-    "cur_pe": 18.2,
+    "cur_pe": 17.9,
     "rel": 1.36
    },
    "f3_ind": "F"
@@ -5421,7 +5421,7 @@
     "ind_name": "Packaged Foods",
     "ind_pe": 44.3,
     "ind_n": 29,
-    "cur_pe": 18.8,
+    "cur_pe": 18.6,
     "rel": 0.35
    },
    "f3_ind": "P"
@@ -5510,7 +5510,7 @@
     "ind_name": "Asset Management Company",
     "ind_pe": 37.0,
     "ind_n": 11,
-    "cur_pe": 41.4,
+    "cur_pe": 41.7,
     "rel": 0.9
    },
    "f1": "F",
@@ -5621,7 +5621,7 @@
     "ind_name": "Waste Management",
     "ind_pe": 21.0,
     "ind_n": 14,
-    "cur_pe": 29.2,
+    "cur_pe": 28.8,
     "rel": 25.76
    },
    "f1": "F",
@@ -5734,7 +5734,7 @@
     "ind_name": "Specialty Chemicals",
     "ind_pe": 35.7,
     "ind_n": 8,
-    "cur_pe": 62.4,
+    "cur_pe": 63.1,
     "rel": 0.64
    },
    "f1": "P",
@@ -5896,7 +5896,7 @@
     "ind_name": "Gems, Jewellery And Watches",
     "ind_pe": 16.9,
     "ind_n": 8,
-    "cur_pe": 15.7,
+    "cur_pe": 16.0,
     "rel": 0.95
    },
    "f3_ind": "P",
@@ -6001,7 +6001,7 @@
     "ind_name": "Residential, Commercial Projects",
     "ind_pe": 23.7,
     "ind_n": 8,
-    "cur_pe": 36.8,
+    "cur_pe": 36.4,
     "rel": 1.02
    },
    "f3_ind": "F"
@@ -6197,7 +6197,7 @@
     "ind_name": "Iron & Steel Products",
     "ind_pe": 20.3,
     "ind_n": 91,
-    "cur_pe": 36.4,
+    "cur_pe": 37.1,
     "rel": 1.21
    },
    "f3_ind": "F"
@@ -6301,7 +6301,7 @@
     "ind_name": "IT - Services",
     "ind_pe": 32.2,
     "ind_n": 70,
-    "cur_pe": 24.8,
+    "cur_pe": 23.6,
     "rel": 0.81
    },
    "f3_ind": "P"
@@ -6405,7 +6405,7 @@
     "ind_name": "Civil Construction",
     "ind_pe": 13.8,
     "ind_n": 8,
-    "cur_pe": 13.4,
+    "cur_pe": 13.2,
     "rel": 1.1
    },
    "f3_ind": "F"
@@ -6508,7 +6508,7 @@
     "ind_name": "Diversified Commercial Services",
     "ind_pe": 15.5,
     "ind_n": 61,
-    "cur_pe": 85.4,
+    "cur_pe": 84.8,
     "rel": 2.27
    },
    "f3_ind": "F"
@@ -6614,7 +6614,7 @@
     "ind_name": "Ceramics",
     "ind_pe": 24.3,
     "ind_n": 9,
-    "cur_pe": 34.9,
+    "cur_pe": 34.7,
     "rel": 2.5
    },
    "f3_ind": "F"
@@ -6721,7 +6721,7 @@
     "ind_name": "Other Textile Products",
     "ind_pe": 15.5,
     "ind_n": 116,
-    "cur_pe": 22.4,
+    "cur_pe": 21.9,
     "rel": 1.07
    },
    "f3_ind": "F"
@@ -6808,7 +6808,7 @@
     "ind_name": "Capital Markets",
     "ind_pe": 39.0,
     "ind_n": 25,
-    "cur_pe": 61.7,
+    "cur_pe": 60.1,
     "rel": 0.91
    },
    "f3_ind": "P"
@@ -6915,7 +6915,7 @@
     "ind_name": "Auto Components & Equipments",
     "ind_pe": 26.5,
     "ind_n": 130,
-    "cur_pe": 99.0,
+    "cur_pe": 95.9,
     "rel": 3.48
    },
    "f3_ind": "F"
@@ -7129,7 +7129,7 @@
     "ind_name": "Financial Technology (Fintech)",
     "ind_pe": 28.6,
     "ind_n": 12,
-    "cur_pe": 27.1,
+    "cur_pe": 26.9,
     "rel": 1.08
    },
    "f3_ind": "F"
@@ -7224,7 +7224,7 @@
     "ind_name": "Other Financial Services",
     "ind_pe": 19.1,
     "ind_n": 31,
-    "cur_pe": 9.87,
+    "cur_pe": 9.71,
     "rel": 0.58
    },
    "f3_ind": "P"
@@ -7331,7 +7331,7 @@
     "ind_name": "Specialty Chemicals",
     "ind_pe": 35.7,
     "ind_n": 95,
-    "cur_pe": 95.0,
+    "cur_pe": 94.9,
     "rel": 1.35
    },
    "f3_ind": "F"
@@ -7537,7 +7537,7 @@
     "ind_name": "Capital Markets",
     "ind_pe": 39.0,
     "ind_n": 11,
-    "cur_pe": 16.9,
+    "cur_pe": 16.7,
     "rel": 0.71
    }
   },
@@ -7644,7 +7644,7 @@
     "ind_name": "Logistics Solution Provider",
     "ind_pe": 21.3,
     "ind_n": 48,
-    "cur_pe": 30.8,
+    "cur_pe": 30.0,
     "rel": 1.48
    }
   },
@@ -7760,10 +7760,10 @@
     "ocf_unit": "mn",
     "ocf_period": "FY25 DRHP",
     "ind_name": "Medical Equipment & Supplies",
-    "ind_pe": 39.7,
-    "ind_n": 22,
-    "cur_pe": 41.7,
-    "rel": 0.82
+    "ind_pe": 37.6,
+    "ind_n": 23,
+    "cur_pe": 42.6,
+    "rel": 0.87
    },
    "f3_ind": "P",
    "post_pe": 32.6
@@ -7881,9 +7881,9 @@
     "ocf": 269.34,
     "ocf_unit": "mn",
     "ocf_period": "FY24 DRHP",
-    "ind_name": "Leisure Services",
-    "ind_pe": 39.3,
-    "ind_n": 24
+    "ind_name": "Restaurants",
+    "ind_pe": 67.1,
+    "ind_n": 13
    },
    "f3_ind": "F",
    "post_pe": null
@@ -7988,11 +7988,11 @@
     "ocf": -200.55,
     "ocf_unit": "mn",
     "ocf_period": "FY25 DRHP",
-    "ind_name": "Commercial Services & Supplies",
-    "ind_pe": 24.5,
+    "ind_name": "Diversified Commercial Services",
+    "ind_pe": 29.8,
     "ind_n": 23,
-    "cur_pe": 30.1,
-    "rel": 0.98
+    "cur_pe": 31.6,
+    "rel": 0.81
    },
    "f3_ind": "P",
    "post_pe": 24.07
@@ -8100,10 +8100,10 @@
     "ocf_unit": "mn",
     "ocf_period": "FY26 DRHP",
     "ind_name": "Tyres & Rubber Products",
-    "ind_pe": 24.1,
+    "ind_pe": 23.8,
     "ind_n": 17,
     "cur_pe": 19.2,
-    "rel": 0.8
+    "rel": 0.81
    },
    "f3_ind": "P"
   },
@@ -8213,11 +8213,11 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 18.48,
     "ocf_unit": "cr",
-    "ind_name": "Personal Products",
-    "ind_pe": 34.0,
+    "ind_name": "Personal Care",
+    "ind_pe": 33.5,
     "ind_n": 20,
     "cur_pe": 26.2,
-    "rel": 1.42
+    "rel": 1.44
    },
    "f3_ind": "F",
    "passed": 4,
@@ -8313,10 +8313,10 @@
     "ebitda_margin": "38.56%",
     "ocf": 303.1,
     "ocf_unit": "cr",
-    "ind_name": "Pharmaceuticals & Biotechnology",
-    "ind_pe": 42.8,
+    "ind_name": "Pharmaceuticals",
+    "ind_pe": 42.7,
     "ind_n": 24,
-    "cur_pe": 71.0,
+    "cur_pe": 70.5,
     "rel": 0.84
    },
    "f3_ind": "P",
@@ -8433,10 +8433,10 @@
     "ocf_unit": "mn",
     "ocf_period": "FY25 DRHP",
     "ind_name": "Tour, Travel Related Services",
-    "ind_pe": 25.2,
+    "ind_pe": 25.6,
     "ind_n": 20,
     "cur_pe": 60.5,
-    "rel": 9.26
+    "rel": 9.11
    },
    "soft": {
     "f4": "closing-day figure"
@@ -8546,7 +8546,7 @@
     "de": 0.63,
     "de_period": "latest restated period (borrowing / net worth)",
     "ind_name": "Heavy Electrical Equipment",
-    "ind_pe": 55.0,
+    "ind_pe": 54.6,
     "ind_n": 25
    },
    "soft": {
@@ -8649,15 +8649,15 @@
     "ocf": -35.0,
     "ocf_unit": "cr",
     "ind_name": "Civil Construction",
-    "ind_pe": 19.7,
+    "ind_pe": 19.6,
     "ind_n": 25,
-    "cur_pe": 11.1,
+    "cur_pe": 11.4,
     "rel": 1.0
    },
    "soft": {
     "f4": "total only"
    },
-   "f3_ind": "P"
+   "f3_ind": "F"
   },
   {
    "company": "Symbiotec Pharmalab",
@@ -8753,11 +8753,11 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 175.0,
     "ocf_unit": "cr",
-    "ind_name": "Pharmaceuticals & Biotechnology",
-    "ind_pe": 42.3,
+    "ind_name": "Pharmaceuticals",
+    "ind_pe": 42.7,
     "ind_n": 24,
-    "cur_pe": 76.1,
-    "rel": 1.37
+    "cur_pe": 74.6,
+    "rel": 1.35
    },
    "soft": {
     "f4": "total only"
@@ -8861,10 +8861,10 @@
     "ocf": null,
     "ocf_period": "Sep 2026\n            \n            (S)",
     "ind_name": "Gems, Jewellery And Watches",
-    "ind_pe": 19.9,
+    "ind_pe": 18.9,
     "ind_n": 24,
-    "cur_pe": 9.92,
-    "rel": 0.64
+    "cur_pe": 9.22,
+    "rel": 0.68
    },
    "soft": {
     "f4": "total only"
@@ -8961,7 +8961,7 @@
     "ocf": 464.0,
     "ocf_unit": "cr",
     "ind_name": "Residential, Commercial Projects",
-    "ind_pe": 31.7,
+    "ind_pe": 39.4,
     "ind_n": 21
    },
    "soft": {
@@ -9007,6 +9007,8 @@
     "f8": "FY25"
    },
    "m": {
+    "ocf": 268.0,
+    "ocf_unit": "cr",
     "objects": [
      [
       "Repayment / prepayment, in full or in part, of certain borrowings availed by the Company",
@@ -9062,8 +9064,6 @@
     "ebitda_margin": "50.69%",
     "de": 1.01,
     "de_period": "latest restated period (borrowing / net worth)",
-    "ocf": 268.0,
-    "ocf_unit": "cr",
     "ind_name": "Commercial Services & Supplies",
     "ind_pe": 24.5,
     "ind_n": 23,
@@ -9113,6 +9113,8 @@
     "f8": "FY25"
    },
    "m": {
+    "ocf": 470.0,
+    "ocf_unit": "cr",
     "objects": [
      [
       "Repayment/pre-payment, in full or part of certain borrowings availed by Company",
@@ -9165,8 +9167,6 @@
     "ebitda_margin": "85.99%",
     "de": 105.14,
     "de_period": "latest restated period (borrowing / net worth)",
-    "ocf": 470.0,
-    "ocf_unit": "cr",
     "ind_name": "Power",
     "ind_pe": 22.7,
     "ind_n": 22,
@@ -9273,10 +9273,10 @@
     "ocf": 2078.0,
     "ocf_unit": "cr",
     "ind_name": "Hospital",
-    "ind_pe": 54.0,
+    "ind_pe": 55.6,
     "ind_n": 25,
-    "cur_pe": 111.0,
-    "rel": 1.57
+    "cur_pe": 109.0,
+    "rel": 1.52
    },
    "soft": {
     "f4": "total only"
@@ -9356,10 +9356,10 @@
     "ocf": 325.0,
     "ocf_unit": "cr",
     "ind_name": "Industrial Products",
-    "ind_pe": 70.6,
+    "ind_pe": 71.5,
     "ind_n": 23,
-    "cur_pe": 23.2,
-    "rel": 0.33
+    "cur_pe": 23.1,
+    "rel": 0.32
    },
    "soft": {
     "f4": "total only",
@@ -9463,7 +9463,7 @@
     "ocf": 28.0,
     "ocf_unit": "cr",
     "ind_name": "IT Enabled Services",
-    "ind_pe": 39.4,
+    "ind_pe": 40.1,
     "ind_n": 25,
     "cur_pe": 23.3,
     "rel": 0.41
@@ -9562,10 +9562,10 @@
     "ocf": 34.0,
     "ocf_unit": "cr",
     "ind_name": "Other Textile Products",
-    "ind_pe": 27.8,
+    "ind_pe": 29.8,
     "ind_n": 24,
-    "cur_pe": 6.71,
-    "rel": 0.67
+    "cur_pe": 6.58,
+    "rel": 0.62
    },
    "soft": {
     "f4": "total only"
@@ -9662,9 +9662,9 @@
     "ocf": 5.0,
     "ocf_unit": "cr",
     "ind_name": "Other Textile Products",
-    "ind_pe": 27.8,
+    "ind_pe": 29.8,
     "ind_n": 24,
-    "rel": 0.92
+    "rel": 0.86
    },
    "soft": {
     "f4": "total only"
@@ -9762,11 +9762,11 @@
     "ebitda_margin": "18.16%",
     "ocf": -6.0,
     "ocf_unit": "cr",
-    "ind_name": "IT - Software",
-    "ind_pe": 20.3,
+    "ind_name": "Computers - Software & Consulting",
+    "ind_pe": 19.7,
     "ind_n": 24,
-    "cur_pe": 294.0,
-    "rel": 1.47
+    "cur_pe": 290.0,
+    "rel": 1.51
    },
    "soft": {
     "f4": "total only"
@@ -9868,10 +9868,10 @@
     "ocf": -96.0,
     "ocf_unit": "cr",
     "ind_name": "Tour, Travel Related Services",
-    "ind_pe": 25.2,
+    "ind_pe": 25.6,
     "ind_n": 20,
-    "cur_pe": 87.4,
-    "rel": 4.45
+    "cur_pe": 89.3,
+    "rel": 4.38
    },
    "soft": {
     "f4": "total only"
@@ -9974,7 +9974,7 @@
     "ocf": -182.0,
     "ocf_unit": "cr",
     "ind_name": "Financial Technology (Fintech)",
-    "ind_pe": 23.1,
+    "ind_pe": 23.0,
     "ind_n": 12
    },
    "soft": {
@@ -10086,9 +10086,9 @@
     "ocf_unit": "mn",
     "ocf_period": "FY25 DRHP",
     "ind_name": "Industrial Products",
-    "ind_pe": 70.6,
+    "ind_pe": 71.5,
     "ind_n": 23,
-    "cur_pe": 48.6,
+    "cur_pe": 46.5,
     "rel": 0.47
    },
    "post_pe": 33.43,
@@ -10404,11 +10404,11 @@
     "ocf": 86.46,
     "ocf_unit": "mn",
     "ocf_period": "FY25 DRHP",
-    "ind_name": "Auto Components",
-    "ind_pe": 45.0,
+    "ind_name": "Auto Components & Equipments",
+    "ind_pe": 49.9,
     "ind_n": 25,
-    "cur_pe": 70.3,
-    "rel": 0.94
+    "cur_pe": 70.4,
+    "rel": 0.84
    },
    "f3_ind": "P",
    "passed": 3,
@@ -10518,10 +10518,10 @@
     "ocf_unit": "mn",
     "ocf_period": "FY25 DRHP",
     "ind_name": "Tour, Travel Related Services",
-    "ind_pe": 25.2,
+    "ind_pe": 25.6,
     "ind_n": 20,
-    "cur_pe": 25.1,
-    "rel": 0.64
+    "cur_pe": 25.9,
+    "rel": 0.63
    },
    "f3_ind": "P"
   },
@@ -10622,7 +10622,10 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -2189.83,
     "ocf_unit": "mn",
-    "ocf_period": "FY26 DRHP"
+    "ocf_period": "FY26 DRHP",
+    "ind_name": "Household Appliances",
+    "ind_pe": 38.0,
+    "ind_n": 21
    },
    "f3_ind": "F"
   },
@@ -10735,7 +10738,12 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 136.72,
     "ocf_unit": "mn",
-    "ocf_period": "FY25 DRHP"
+    "ocf_period": "FY25 DRHP",
+    "ind_name": "Other Industrial Products",
+    "ind_pe": 31.9,
+    "ind_n": 23,
+    "cur_pe": 100.0,
+    "rel": 2.67
    },
    "f3_ind": "F"
   },
@@ -10837,11 +10845,11 @@
     "ocf": -17189.78,
     "ocf_unit": "mn",
     "ocf_period": "FY26 DRHP",
-    "ind_name": "Finance",
-    "ind_pe": 20.2,
-    "ind_n": 25,
-    "cur_pe": 19.7,
-    "rel": 0.75
+    "ind_name": "Other Financial Services",
+    "ind_pe": 23.6,
+    "ind_n": 17,
+    "cur_pe": 20.2,
+    "rel": 0.64
    },
    "f3_ind": "P"
   },
@@ -11922,7 +11930,7 @@
    "new": true,
    "timing": "28-Dec",
    "status": "Upcoming",
-   "flag": "Offer for sale only (no fresh issue); promoter 70.81% pre / 52.81% post; FY26 operating cash flow negative; price band not yet announced; listed as opening 28 Dec. Added 18 Dec 2026.",
+   "flag": "Offer for sale only (no fresh issue); promoter 70.81% pre / 52.81% post; FY26 operating cash flow negative; listed as opening 28 Dec. Added 18 Dec 2026. Price band Rs 252-265 announced; 28-30 Dec (21 Dec 2026).",
    "source_url": "https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/",
    "source_label": "Chittorgarh",
    "sources": {
@@ -11930,26 +11938,30 @@
     "f2": "Offer for sale only: no proceeds to the company (RHP dated 17 Dec 2026 https://translineindia.com/documents/ipo-documents/rhp.pdf p.1)",
     "f5": "Operating cash flow FY26 -75.64 mn (FY25 -802.17; Jun 2026 quarter +1.65) (RHP dated 17 Dec 2026 https://translineindia.com/documents/ipo-documents/rhp.pdf p.31); D/E 0.44 at Mar 2026 (Chittorgarh restated)",
     "f6": "Total income 226.34 (FY24) -> 489.80 cr (FY26): CAGR 47.1%; PAT 35.47 -> 70.28 cr: CAGR 40.8% (Chittorgarh restated)",
-    "f7": "Post-issue promoter holding 52.81% (Chittorgarh); no promoter shares pledged (RHP dated 17 Dec 2026 https://translineindia.com/documents/ipo-documents/rhp.pdf p.115)"
+    "f7": "Post-issue promoter holding 52.81% (Chittorgarh); no promoter shares pledged (RHP dated 17 Dec 2026 https://translineindia.com/documents/ipo-documents/rhp.pdf p.115)",
+    "f3": "Price band Rs 252-265; P/E 33.8x at upper band (EPS Rs 7.84, pure OFS so pre = post) > 25x (Chittorgarh IPO page https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/, 21 Dec 2026)"
    },
    "u_reasons": {
     "f8": "Anchor allocation not yet made; no auditor qualification found (RHP dated 17 Dec 2026 https://translineindia.com/documents/ipo-documents/rhp.pdf p.346)",
-    "f4": "Bidding not yet open",
-    "f3": "Price band not yet announced"
+    "f4": "Bidding not yet open"
    },
    "stale": {},
    "soft": {},
    "f1": "F",
    "f2": "F",
-   "f3": "U",
+   "f3": "F",
    "f4": "U",
    "f5": "F",
    "f6": "P",
    "f7": "P",
    "f8": "U",
    "m": {
+    "pe_pre": 33.8,
+    "pe_post": 33.8,
     "eps_pre": 7.84,
     "eps_post": 7.84,
+    "mcap_pre": 2376.39,
+    "mcap_post": 2376.39,
     "promoter_pre": 70.81,
     "promoter_post": 52.81,
     "rev_cagr": 47.1,
@@ -11988,10 +12000,10 @@
     "de": 0.44,
     "de_period": "latest restated period (borrowing / net worth)"
    },
-   "f3_ind": "U",
+   "f3_ind": "F",
    "passed": 2,
-   "fails": 3,
-   "unknown": 3,
+   "fails": 4,
+   "unknown": 2,
    "verdict": "Rejected"
   }
  ],
