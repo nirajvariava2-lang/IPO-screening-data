@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-21T11:11:31.782691+05:30",
- "as_of_label": "21 Dec 2026, 11:11 IST",
+ "as_of": "2026-12-22T11:42:39.900009+05:30",
+ "as_of_label": "22 Dec 2026, 11:42 IST",
  "rows": [
   {
    "company": "Gujarat Victory Forging",
@@ -104,12 +104,7 @@
     "de": 0.26,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 308.78,
-    "ocf_unit": "mn",
-    "ind_name": "Aluminium, Copper & Zinc Products",
-    "ind_pe": 13.0,
-    "ind_n": 23,
-    "cur_pe": 24.7,
-    "rel": 1.42
+    "ocf_unit": "mn"
    },
    "f3_ind": "F",
    "passed": 5,
@@ -164,10 +159,6 @@
      [
       "Investment in Material Subsidiary namely Saffire Crop Science Private Limited for repayment/ pre-payment, in full or in part, of all or a portion of certain of its outstanding borrowings",
       22.06
-     ],
-     [
-      "Funding inorganic growth through unidentified acquisitions and strategic initiatives and general corporate purposes",
-      51.14
      ]
     ],
     "pe_pre": 28.19,
@@ -179,10 +170,7 @@
     "promoter_pre": 84.92,
     "promoter_post": 75.84,
     "anchor_cr": 135.96,
-    "sub_total": 17.68,
-    "sub_qib": 15.81,
-    "sub_nii": 39.16,
-    "sub_retail": 9.71,
+    "sub_total": 12.66,
     "rev_cagr": 18.3,
     "pat_cagr": 28.9,
     "revenue": [
@@ -221,12 +209,7 @@
     "pat_margin": "11.23%",
     "ebitda_margin": "20.20%",
     "ocf": 256.0,
-    "ocf_unit": "cr",
-    "ind_name": "Pesticides & Agrochemicals",
-    "ind_pe": 16.7,
-    "ind_n": 23,
-    "cur_pe": 22.3,
-    "rel": 0.49
+    "ocf_unit": "cr"
    },
    "f3_ind": "P",
    "soft": {}
@@ -402,11 +385,7 @@
     "pat_margin": "20.92%",
     "ebitda_margin": "27.26%",
     "ocf": 92.0,
-    "ocf_unit": "cr",
-    "ind_name": "Industrial Products",
-    "ind_pe": 30.5,
-    "ind_n": 138,
-    "rel": 1.63
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -507,12 +486,7 @@
     "de": 0.39,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 1012.46,
-    "ocf_unit": "mn",
-    "ind_name": "Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)",
-    "ind_pe": 18.3,
-    "ind_n": 12,
-    "cur_pe": 21.1,
-    "rel": 1.02
+    "ocf_unit": "mn"
    },
    "f3_ind": "F"
   },
@@ -606,10 +580,7 @@
     "de_calc": 0.47,
     "ronw": "-1.74%",
     "de": 0.47,
-    "de_period": "latest restated period (borrowing / net worth)",
-    "ind_name": "Industrial Products",
-    "ind_pe": 30.5,
-    "ind_n": 138
+    "de_period": "latest restated period (borrowing / net worth)"
    },
    "f3_ind": "F",
    "soft": {
@@ -699,10 +670,7 @@
     "de": 0.24,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -63.0,
-    "ocf_unit": "cr",
-    "ind_name": "Aerospace & Defense",
-    "ind_pe": 70.4,
-    "ind_n": 34
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -791,12 +759,7 @@
     "de": 0.0,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 188.0,
-    "ocf_unit": "cr",
-    "ind_name": "Industrial Products",
-    "ind_pe": 30.5,
-    "ind_n": 21,
-    "cur_pe": 51.1,
-    "rel": 1.22
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -885,12 +848,7 @@
     "de": 0.51,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 105.0,
-    "ocf_unit": "cr",
-    "ind_name": "Medical Equipment & Supplies",
-    "ind_pe": 36.6,
-    "ind_n": 18,
-    "cur_pe": 78.6,
-    "rel": 1.58
+    "ocf_unit": "cr"
    },
    "f3_ind": "F",
    "soft": {
@@ -993,12 +951,7 @@
     "de": 0.18,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 77556.3,
-    "ocf_unit": "cr",
-    "ind_name": "Telecom - Cellular & Fixed line services",
-    "ind_pe": 40.1,
-    "ind_n": 8,
-    "cur_pe": 40.6,
-    "rel": 0.83
+    "ocf_unit": "cr"
    },
    "f3_ind": "P"
   },
@@ -1095,12 +1048,7 @@
     "pat_margin": "10.38%",
     "ebitda_margin": "23.70%",
     "de": 3.21,
-    "de_period": "latest restated period (borrowing / net worth)",
-    "ind_name": "Hospital",
-    "ind_pe": 50.6,
-    "ind_n": 31,
-    "cur_pe": 136.0,
-    "rel": 0.75
+    "de_period": "latest restated period (borrowing / net worth)"
    },
    "f3_ind": "P"
   },
@@ -1191,12 +1139,7 @@
     "de": 1.01,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -14.0,
-    "ocf_unit": "mn",
-    "ind_name": "Civil Construction",
-    "ind_pe": 13.8,
-    "ind_n": 124,
-    "cur_pe": 12.3,
-    "rel": 1.69
+    "ocf_unit": "mn"
    },
    "f3_ind": "F"
   },
@@ -1288,12 +1231,7 @@
     "de": 0.11,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -15.0,
-    "ocf_unit": "cr",
-    "ind_name": "Gems, Jewellery And Watches",
-    "ind_pe": 16.9,
-    "ind_n": 58,
-    "cur_pe": 15.0,
-    "rel": 1.15
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -1384,12 +1322,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -175.17,
     "ocf_unit": "mn",
-    "ocf_period": "FY25 DRHP",
-    "ind_name": "IT Enabled Services",
-    "ind_pe": 20.4,
-    "ind_n": 70,
-    "cur_pe": 13.8,
-    "rel": 0.95
+    "ocf_period": "FY25 DRHP"
    },
    "f3_ind": "P"
   },
@@ -1472,12 +1405,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -31.91,
     "ocf_unit": "mn",
-    "ocf_period": "FY25 DRHP",
-    "ind_name": "Hospital",
-    "ind_pe": 50.6,
-    "ind_n": 31,
-    "cur_pe": 98.2,
-    "rel": 1.99
+    "ocf_period": "FY25 DRHP"
    },
    "f3_ind": "F"
   },
@@ -1568,12 +1496,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 4492.46,
     "ocf_unit": "mn",
-    "ocf_period": "FY24 DRHP",
-    "ind_name": "Iron & Steel Products",
-    "ind_pe": 20.1,
-    "ind_n": 91,
-    "cur_pe": 9.88,
-    "rel": 0.65
+    "ocf_period": "FY24 DRHP"
    },
    "f3_ind": "P"
   },
@@ -1664,12 +1587,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -607.75,
     "ocf_unit": "mn",
-    "ocf_period": "FY24 DRHP",
-    "ind_name": "Residential, Commercial Projects",
-    "ind_pe": 23.7,
-    "ind_n": 95,
-    "cur_pe": 11.7,
-    "rel": 0.83
+    "ocf_period": "FY24 DRHP"
    },
    "f3_ind": "P"
   },
@@ -1762,12 +1680,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 3.0,
     "ocf_unit": "mn",
-    "ocf_period": "FY25 DRHP",
-    "ind_name": "Speciality Retail",
-    "ind_pe": 26.7,
-    "ind_n": 24,
-    "cur_pe": 61.4,
-    "rel": 1.99
+    "ocf_period": "FY25 DRHP"
    },
    "f3_ind": "F"
   },
@@ -1889,12 +1802,7 @@
     "pat_margin": "19.57%",
     "ebitda_margin": "27.59%",
     "de": 0.1,
-    "de_period": "latest restated period (borrowing / net worth)",
-    "ind_name": "Heavy Electrical Equipment",
-    "ind_pe": 30.0,
-    "ind_n": 48,
-    "cur_pe": 43.6,
-    "rel": 1.29
+    "de_period": "latest restated period (borrowing / net worth)"
    },
    "f3_ind": "F"
   },
@@ -2028,12 +1936,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -11453.83,
     "ocf_unit": "mn",
-    "ocf_period": "FY25 DRHP",
-    "ind_name": "Financial Technology (Fintech)",
-    "ind_pe": 28.6,
-    "ind_n": 12,
-    "cur_pe": 16.1,
-    "rel": 0.3
+    "ocf_period": "FY25 DRHP"
    },
    "f3_ind": "P"
   },
@@ -2127,12 +2030,7 @@
     "de": 0.1,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -3186.22,
-    "ocf_unit": "mn",
-    "ind_name": "Stockbroking & Allied",
-    "ind_pe": 16.8,
-    "ind_n": 32,
-    "cur_pe": 23.4,
-    "rel": 1.6
+    "ocf_unit": "mn"
    },
    "f3_ind": "F"
   },
@@ -2234,12 +2132,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -3697.69,
     "ocf_unit": "mn",
-    "ocf_period": "FY25 DRHP",
-    "ind_name": "Gems, Jewellery And Watches",
-    "ind_pe": 16.9,
-    "ind_n": 58,
-    "cur_pe": 34.9,
-    "rel": 1.1
+    "ocf_period": "FY25 DRHP"
    },
    "f3_ind": "F"
   },
@@ -2333,10 +2226,7 @@
     "de": 0.8,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -90.42,
-    "ocf_unit": "mn",
-    "ind_name": "Industrial Products",
-    "ind_pe": 30.5,
-    "ind_n": 21
+    "ocf_unit": "mn"
    },
    "f3_ind": "F"
   },
@@ -2435,12 +2325,7 @@
     "de": 0.96,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -97.85,
-    "ocf_unit": "mn",
-    "ind_name": "Telecom - Equipment & Accessories",
-    "ind_pe": 54.1,
-    "ind_n": 11,
-    "cur_pe": 73.4,
-    "rel": 0.44
+    "ocf_unit": "mn"
    },
    "f3_ind": "P"
   },
@@ -2537,12 +2422,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 78.4,
     "ocf_unit": "mn",
-    "ocf_period": "FY25 DRHP",
-    "ind_name": "Metals & Mining",
-    "ind_pe": 19.2,
-    "ind_n": 8,
-    "cur_pe": 15.9,
-    "rel": 1.03
+    "ocf_period": "FY25 DRHP"
    },
    "f3_ind": "F"
   },
@@ -2640,12 +2520,7 @@
     "de": 0.01,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 216.25,
-    "ocf_unit": "mn",
-    "ind_name": "Non - Ferrous Metals",
-    "ind_pe": 19.2,
-    "ind_n": 24,
-    "cur_pe": 21.6,
-    "rel": 1.08
+    "ocf_unit": "mn"
    },
    "f3_ind": "F"
   },
@@ -2735,12 +2610,7 @@
     "de": 0.63,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 173.0,
-    "ocf_unit": "cr",
-    "ind_name": "E-Retail/ E-Commerce",
-    "ind_pe": 53.8,
-    "ind_n": 14,
-    "cur_pe": 80.8,
-    "rel": 0.76
+    "ocf_unit": "cr"
    },
    "f3_ind": "P"
   },
@@ -2832,12 +2702,7 @@
     "de": 0.84,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 675.0,
-    "ocf_unit": "cr",
-    "ind_name": "Heavy Electrical Equipment",
-    "ind_pe": 30.0,
-    "ind_n": 48,
-    "cur_pe": 45.8,
-    "rel": 1.19
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -2931,12 +2796,7 @@
     "de": 0.97,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -1772.65,
-    "ocf_unit": "mn",
-    "ind_name": "Civil Construction",
-    "ind_pe": 13.8,
-    "ind_n": 124,
-    "cur_pe": 12.5,
-    "rel": 1.07
+    "ocf_unit": "mn"
    },
    "f3_ind": "F"
   },
@@ -3031,12 +2891,7 @@
     "de": 0.36,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 50.0,
-    "ocf_unit": "cr",
-    "ind_name": "Medical Equipment & Supplies",
-    "ind_pe": 36.6,
-    "ind_n": 18,
-    "cur_pe": 224.0,
-    "rel": 1.55
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -3132,12 +2987,7 @@
     "de": 0.53,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -398.0,
-    "ocf_unit": "cr",
-    "ind_name": "Gems, Jewellery And Watches",
-    "ind_pe": 16.9,
-    "ind_n": 58,
-    "cur_pe": 14.4,
-    "rel": 0.66
+    "ocf_unit": "cr"
    },
    "f3_ind": "P"
   },
@@ -3233,12 +3083,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 3148.57,
     "ocf_unit": "mn",
-    "ocf_period": "FY25 DRHP",
-    "ind_name": "Dairy Products",
-    "ind_pe": 31.9,
-    "ind_n": 11,
-    "cur_pe": 136.0,
-    "rel": 2.66
+    "ocf_period": "FY25 DRHP"
    },
    "f3_ind": "F"
   },
@@ -3328,12 +3173,7 @@
     "pat_margin": "7.81%",
     "ebitda_margin": "16.99%",
     "de": 1.72,
-    "de_period": "latest restated period (borrowing / net worth)",
-    "ind_name": "Chemicals & Petrochemicals",
-    "ind_pe": 35.4,
-    "ind_n": 95,
-    "cur_pe": 96.4,
-    "rel": 1.63
+    "de_period": "latest restated period (borrowing / net worth)"
    },
    "f3_ind": "F"
   },
@@ -3430,12 +3270,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -142.6,
     "ocf_unit": "mn",
-    "ocf_period": "FY26 DRHP",
-    "ind_name": "Gems, Jewellery And Watches",
-    "ind_pe": 16.9,
-    "ind_n": 58,
-    "cur_pe": 14.5,
-    "rel": 0.96
+    "ocf_period": "FY26 DRHP"
    },
    "f3_ind": "P"
   },
@@ -3534,12 +3369,7 @@
     "de": 0.59,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 245.91,
-    "ocf_unit": "mn",
-    "ind_name": "Plastic Products - Industrial",
-    "ind_pe": 19.1,
-    "ind_n": 38,
-    "cur_pe": 18.8,
-    "rel": 0.5
+    "ocf_unit": "mn"
    },
    "f3_ind": "P"
   },
@@ -3637,12 +3467,7 @@
     "de": 0.55,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 216.84,
-    "ocf_unit": "mn",
-    "ind_name": "Water Supply & Management",
-    "ind_pe": 16.5,
-    "ind_n": 8,
-    "cur_pe": 47.9,
-    "rel": 1.17
+    "ocf_unit": "mn"
    },
    "f3_ind": "F"
   },
@@ -3737,12 +3562,7 @@
     "pat_margin": "4.33%",
     "ebitda_margin": "7.20%",
     "de": 0.88,
-    "de_period": "latest restated period (borrowing / net worth)",
-    "ind_name": "Iron & Steel Products",
-    "ind_pe": 20.3,
-    "ind_n": 91,
-    "cur_pe": 28.4,
-    "rel": 0.71
+    "de_period": "latest restated period (borrowing / net worth)"
    },
    "f3_ind": "P"
   },
@@ -3839,12 +3659,7 @@
     "de": 0.24,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 30.0,
-    "ocf_unit": "cr",
-    "ind_name": "Other Industrial Products",
-    "ind_pe": 24.4,
-    "ind_n": 33,
-    "cur_pe": 32.9,
-    "rel": 0.91
+    "ocf_unit": "cr"
    },
    "f3_ind": "P"
   },
@@ -3942,12 +3757,7 @@
     "de": 0.16,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 541.5,
-    "ocf_unit": "mn",
-    "ind_name": "Industrial Products",
-    "ind_pe": 30.5,
-    "ind_n": 138,
-    "cur_pe": 71.6,
-    "rel": 1.16
+    "ocf_unit": "mn"
    },
    "f3_ind": "F"
   },
@@ -4040,12 +3850,7 @@
     "de": 0.41,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 29.0,
-    "ocf_unit": "cr",
-    "ind_name": "Auto Components & Equipments",
-    "ind_pe": 26.5,
-    "ind_n": 130,
-    "cur_pe": 24.1,
-    "rel": 0.87
+    "ocf_unit": "cr"
    },
    "f3_ind": "P"
   },
@@ -4141,12 +3946,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 9661.36,
     "ocf_unit": "mn",
-    "ocf_period": "FY25 DRHP",
-    "ind_name": "Oil, Gas & Consumable Fuels",
-    "ind_pe": 13.4,
-    "ind_n": 8,
-    "cur_pe": 21.7,
-    "rel": 1.31
+    "ocf_period": "FY25 DRHP"
    },
    "f3_ind": "F"
   },
@@ -4244,12 +4044,7 @@
     "de": 0.53,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -2985.14,
-    "ocf_unit": "mn",
-    "ind_name": "Cables - Electricals",
-    "ind_pe": 20.1,
-    "ind_n": 21,
-    "cur_pe": 14.9,
-    "rel": 0.78
+    "ocf_unit": "mn"
    },
    "f3_ind": "P"
   },
@@ -4347,12 +4142,7 @@
     "de": 0.06,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 618.86,
-    "ocf_unit": "mn",
-    "ind_name": "Iron & Steel Products",
-    "ind_pe": 20.3,
-    "ind_n": 8,
-    "cur_pe": 23.5,
-    "rel": 0.92
+    "ocf_unit": "mn"
    },
    "f3_ind": "P"
   },
@@ -4440,12 +4230,7 @@
     "de": 0.06,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 1671.26,
-    "ocf_unit": "mn",
-    "ind_name": "Film Production, Distribution & Exhibition",
-    "ind_pe": 47.3,
-    "ind_n": 14,
-    "cur_pe": 53.8,
-    "rel": 0.59
+    "ocf_unit": "mn"
    },
    "f3_ind": "P"
   },
@@ -4548,12 +4333,7 @@
     "de": 0.76,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 93.6,
-    "ocf_unit": "mn",
-    "ind_name": "Gems, Jewellery And Watches",
-    "ind_pe": 16.9,
-    "ind_n": 58,
-    "cur_pe": 21.9,
-    "rel": 0.82
+    "ocf_unit": "mn"
    },
    "f3_ind": "P"
   },
@@ -4656,12 +4436,7 @@
     "de": 0.62,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 931.71,
-    "ocf_unit": "mn",
-    "ind_name": "Packaging",
-    "ind_pe": 16.7,
-    "ind_n": 51,
-    "cur_pe": 24.1,
-    "rel": 1.34
+    "ocf_unit": "mn"
    },
    "f3_ind": "F"
   },
@@ -4747,10 +4522,7 @@
     "de": 0.16,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 53.0,
-    "ocf_unit": "cr",
-    "ind_name": "E-Retail/ E-Commerce",
-    "ind_pe": 53.7,
-    "ind_n": 14
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -4847,12 +4619,7 @@
     "de": 0.35,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 348.0,
-    "ocf_unit": "cr",
-    "ind_name": "Auto Components & Equipments",
-    "ind_pe": 26.5,
-    "ind_n": 130,
-    "cur_pe": 86.2,
-    "rel": 1.69
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -4949,12 +4716,7 @@
     "de": 0.39,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 1077.0,
-    "ocf_unit": "cr",
-    "ind_name": "Industrial Products",
-    "ind_pe": 30.5,
-    "ind_n": 138,
-    "cur_pe": 122.0,
-    "rel": 1.47
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -5031,12 +4793,7 @@
     "ronw": "43.02%",
     "ebitda_margin": "92.46%",
     "ocf": 2488.0,
-    "ocf_unit": "cr",
-    "ind_name": "Asset Management Company",
-    "ind_pe": 37.0,
-    "ind_n": 11,
-    "cur_pe": 35.9,
-    "rel": 1.03
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -5130,12 +4887,7 @@
     "pat_margin": "6.46%",
     "ebitda_margin": "12.96%",
     "de": 1.14,
-    "de_period": "latest restated period (borrowing / net worth)",
-    "ind_name": "Cables - Electricals",
-    "ind_pe": 20.1,
-    "ind_n": 21,
-    "cur_pe": 22.9,
-    "rel": 0.99
+    "de_period": "latest restated period (borrowing / net worth)"
    },
    "f3_ind": "P"
   },
@@ -5223,12 +4975,7 @@
     "de": 0.44,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -1549.77,
-    "ocf_unit": "mn",
-    "ind_name": "Other Textile Products",
-    "ind_pe": 15.5,
-    "ind_n": 116,
-    "cur_pe": 43.8,
-    "rel": 2.89
+    "ocf_unit": "mn"
    },
    "f3_ind": "F"
   },
@@ -5321,12 +5068,7 @@
     "de": 2.19,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -920.03,
-    "ocf_unit": "mn",
-    "ind_name": "Aluminium, Copper & Zinc Products",
-    "ind_pe": 14.3,
-    "ind_n": 18,
-    "cur_pe": 17.9,
-    "rel": 1.36
+    "ocf_unit": "mn"
    },
    "f3_ind": "F"
   },
@@ -5417,12 +5159,7 @@
     "de": 0.18,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 377.94,
-    "ocf_unit": "mn",
-    "ind_name": "Packaged Foods",
-    "ind_pe": 44.3,
-    "ind_n": 29,
-    "cur_pe": 18.6,
-    "rel": 0.35
+    "ocf_unit": "mn"
    },
    "f3_ind": "P"
   },
@@ -5506,12 +5243,7 @@
     "de": 0.34,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 1627.43,
-    "ocf_unit": "mn",
-    "ind_name": "Asset Management Company",
-    "ind_pe": 37.0,
-    "ind_n": 11,
-    "cur_pe": 41.7,
-    "rel": 0.9
+    "ocf_unit": "mn"
    },
    "f1": "F",
    "f2": "F",
@@ -5617,12 +5349,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 655.09,
     "ocf_unit": "mn",
-    "ocf_period": "FY25 DRHP",
-    "ind_name": "Waste Management",
-    "ind_pe": 21.0,
-    "ind_n": 14,
-    "cur_pe": 28.8,
-    "rel": 25.76
+    "ocf_period": "FY25 DRHP"
    },
    "f1": "F",
    "f2": "F",
@@ -5730,12 +5457,7 @@
     "de": 0.6,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 2485.26,
-    "ocf_unit": "mn",
-    "ind_name": "Specialty Chemicals",
-    "ind_pe": 35.7,
-    "ind_n": 8,
-    "cur_pe": 63.1,
-    "rel": 0.64
+    "ocf_unit": "mn"
    },
    "f1": "P",
    "f2": "P",
@@ -5892,12 +5614,7 @@
     "de": 0.39,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 15.0,
-    "ocf_unit": "cr",
-    "ind_name": "Gems, Jewellery And Watches",
-    "ind_pe": 16.9,
-    "ind_n": 8,
-    "cur_pe": 16.0,
-    "rel": 0.95
+    "ocf_unit": "cr"
    },
    "f3_ind": "P",
    "listed_on": "2026-11-04",
@@ -5997,12 +5714,7 @@
     "de": 3.79,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -181.0,
-    "ocf_unit": "cr",
-    "ind_name": "Residential, Commercial Projects",
-    "ind_pe": 23.7,
-    "ind_n": 8,
-    "cur_pe": 36.4,
-    "rel": 1.02
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -6092,10 +5804,7 @@
     "de": 0.0,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -2.0,
-    "ocf_unit": "cr",
-    "ind_name": "Retailing",
-    "ind_pe": 48.6,
-    "ind_n": 8
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -6193,12 +5902,7 @@
     "de": 1.23,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 63.0,
-    "ocf_unit": "cr",
-    "ind_name": "Iron & Steel Products",
-    "ind_pe": 20.3,
-    "ind_n": 91,
-    "cur_pe": 37.1,
-    "rel": 1.21
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -6297,12 +6001,7 @@
     "de": 0.96,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 12.0,
-    "ocf_unit": "cr",
-    "ind_name": "IT - Services",
-    "ind_pe": 32.2,
-    "ind_n": 70,
-    "cur_pe": 23.6,
-    "rel": 0.81
+    "ocf_unit": "cr"
    },
    "f3_ind": "P"
   },
@@ -6401,12 +6100,7 @@
     "de": 0.73,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -10.0,
-    "ocf_unit": "cr",
-    "ind_name": "Civil Construction",
-    "ind_pe": 13.8,
-    "ind_n": 8,
-    "cur_pe": 13.2,
-    "rel": 1.1
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -6504,12 +6198,7 @@
     "de": 4.31,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 297.0,
-    "ocf_unit": "cr",
-    "ind_name": "Diversified Commercial Services",
-    "ind_pe": 15.5,
-    "ind_n": 61,
-    "cur_pe": 84.8,
-    "rel": 2.27
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -6610,12 +6299,7 @@
     "de": 0.45,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 234.0,
-    "ocf_unit": "cr",
-    "ind_name": "Ceramics",
-    "ind_pe": 24.3,
-    "ind_n": 9,
-    "cur_pe": 34.7,
-    "rel": 2.5
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -6717,12 +6401,7 @@
     "de": 2.48,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -11.0,
-    "ocf_unit": "cr",
-    "ind_name": "Other Textile Products",
-    "ind_pe": 15.5,
-    "ind_n": 116,
-    "cur_pe": 21.9,
-    "rel": 1.07
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -6804,12 +6483,7 @@
     "ronw": "33.21%",
     "pat_margin": "58.78%",
     "ocf": 23836.0,
-    "ocf_unit": "cr",
-    "ind_name": "Capital Markets",
-    "ind_pe": 39.0,
-    "ind_n": 25,
-    "cur_pe": 60.1,
-    "rel": 0.91
+    "ocf_unit": "cr"
    },
    "f3_ind": "P"
   },
@@ -6911,12 +6585,7 @@
     "de": 0.83,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 144.0,
-    "ocf_unit": "cr",
-    "ind_name": "Auto Components & Equipments",
-    "ind_pe": 26.5,
-    "ind_n": 130,
-    "cur_pe": 95.9,
-    "rel": 3.48
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -7018,12 +6687,7 @@
     "de": 0.32,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -74.0,
-    "ocf_unit": "cr",
-    "ind_name": "Residential, Commercial Projects",
-    "ind_pe": 23.7,
-    "ind_n": 95,
-    "cur_pe": 26.2,
-    "rel": 1.08
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -7125,12 +6789,7 @@
     "de": 0.0,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 208.0,
-    "ocf_unit": "cr",
-    "ind_name": "Financial Technology (Fintech)",
-    "ind_pe": 28.6,
-    "ind_n": 12,
-    "cur_pe": 26.9,
-    "rel": 1.08
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -7220,12 +6879,7 @@
     "de": 0.41,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 194.0,
-    "ocf_unit": "cr",
-    "ind_name": "Other Financial Services",
-    "ind_pe": 19.1,
-    "ind_n": 31,
-    "cur_pe": 9.71,
-    "rel": 0.58
+    "ocf_unit": "cr"
    },
    "f3_ind": "P"
   },
@@ -7327,12 +6981,7 @@
     "de": 0.25,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 22.0,
-    "ocf_unit": "cr",
-    "ind_name": "Specialty Chemicals",
-    "ind_pe": 35.7,
-    "ind_n": 95,
-    "cur_pe": 94.9,
-    "rel": 1.35
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -7428,10 +7077,7 @@
     "de": -7.1,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -35.0,
-    "ocf_unit": "cr",
-    "ind_name": "Speciality Retail",
-    "ind_pe": 26.7,
-    "ind_n": 24
+    "ocf_unit": "cr"
    },
    "f3_ind": "F"
   },
@@ -7533,12 +7179,7 @@
     "de": 0.07,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -15.0,
-    "ocf_unit": "cr",
-    "ind_name": "Capital Markets",
-    "ind_pe": 39.0,
-    "ind_n": 11,
-    "cur_pe": 16.7,
-    "rel": 0.71
+    "ocf_unit": "cr"
    }
   },
   {
@@ -7640,12 +7281,7 @@
     "de": 1.88,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 114.0,
-    "ocf_unit": "cr",
-    "ind_name": "Logistics Solution Provider",
-    "ind_pe": 21.3,
-    "ind_n": 48,
-    "cur_pe": 30.0,
-    "rel": 1.48
+    "ocf_unit": "cr"
    }
   },
   {
@@ -7758,12 +7394,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 519.15,
     "ocf_unit": "mn",
-    "ocf_period": "FY25 DRHP",
-    "ind_name": "Medical Equipment & Supplies",
-    "ind_pe": 37.6,
-    "ind_n": 23,
-    "cur_pe": 42.6,
-    "rel": 0.87
+    "ocf_period": "FY25 DRHP"
    },
    "f3_ind": "P",
    "post_pe": 32.6
@@ -7880,10 +7511,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 269.34,
     "ocf_unit": "mn",
-    "ocf_period": "FY24 DRHP",
-    "ind_name": "Restaurants",
-    "ind_pe": 67.1,
-    "ind_n": 13
+    "ocf_period": "FY24 DRHP"
    },
    "f3_ind": "F",
    "post_pe": null
@@ -7987,14 +7615,9 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -200.55,
     "ocf_unit": "mn",
-    "ocf_period": "FY25 DRHP",
-    "ind_name": "Diversified Commercial Services",
-    "ind_pe": 29.8,
-    "ind_n": 23,
-    "cur_pe": 31.6,
-    "rel": 0.81
+    "ocf_period": "FY25 DRHP"
    },
-   "f3_ind": "P",
+   "f3_ind": "F",
    "post_pe": 24.07
   },
   {
@@ -8098,12 +7721,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 271.01,
     "ocf_unit": "mn",
-    "ocf_period": "FY26 DRHP",
-    "ind_name": "Tyres & Rubber Products",
-    "ind_pe": 23.8,
-    "ind_n": 17,
-    "cur_pe": 19.2,
-    "rel": 0.81
+    "ocf_period": "FY26 DRHP"
    },
    "f3_ind": "P"
   },
@@ -8212,12 +7830,7 @@
     "de": 0.78,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 18.48,
-    "ocf_unit": "cr",
-    "ind_name": "Personal Care",
-    "ind_pe": 33.5,
-    "ind_n": 20,
-    "cur_pe": 26.2,
-    "rel": 1.44
+    "ocf_unit": "cr"
    },
    "f3_ind": "F",
    "passed": 4,
@@ -8312,12 +7925,7 @@
     "pat_margin": "26.33%",
     "ebitda_margin": "38.56%",
     "ocf": 303.1,
-    "ocf_unit": "cr",
-    "ind_name": "Pharmaceuticals",
-    "ind_pe": 42.7,
-    "ind_n": 24,
-    "cur_pe": 70.5,
-    "rel": 0.84
+    "ocf_unit": "cr"
    },
    "f3_ind": "P",
    "passed": 5,
@@ -8431,12 +8039,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -112.97,
     "ocf_unit": "mn",
-    "ocf_period": "FY25 DRHP",
-    "ind_name": "Tour, Travel Related Services",
-    "ind_pe": 25.6,
-    "ind_n": 20,
-    "cur_pe": 60.5,
-    "rel": 9.11
+    "ocf_period": "FY25 DRHP"
    },
    "soft": {
     "f4": "closing-day figure"
@@ -8544,10 +8147,7 @@
     "pat_margin": "-4.22%",
     "ebitda_margin": "31.67%",
     "de": 0.63,
-    "de_period": "latest restated period (borrowing / net worth)",
-    "ind_name": "Heavy Electrical Equipment",
-    "ind_pe": 54.6,
-    "ind_n": 25
+    "de_period": "latest restated period (borrowing / net worth)"
    },
    "soft": {
     "f4": "closing-day figure"
@@ -8647,12 +8247,7 @@
     "de": 0.34,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -35.0,
-    "ocf_unit": "cr",
-    "ind_name": "Civil Construction",
-    "ind_pe": 19.6,
-    "ind_n": 25,
-    "cur_pe": 11.4,
-    "rel": 1.0
+    "ocf_unit": "cr"
    },
    "soft": {
     "f4": "total only"
@@ -8752,12 +8347,7 @@
     "de": 0.33,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 175.0,
-    "ocf_unit": "cr",
-    "ind_name": "Pharmaceuticals",
-    "ind_pe": 42.7,
-    "ind_n": 24,
-    "cur_pe": 74.6,
-    "rel": 1.35
+    "ocf_unit": "cr"
    },
    "soft": {
     "f4": "total only"
@@ -8859,12 +8449,7 @@
     "de": 0.12,
     "de_period": "Sep 2026\n            \n            (S)",
     "ocf": null,
-    "ocf_period": "Sep 2026\n            \n            (S)",
-    "ind_name": "Gems, Jewellery And Watches",
-    "ind_pe": 18.9,
-    "ind_n": 24,
-    "cur_pe": 9.22,
-    "rel": 0.68
+    "ocf_period": "Sep 2026\n            \n            (S)"
    },
    "soft": {
     "f4": "total only"
@@ -8959,10 +8544,7 @@
     "de": 1.47,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 464.0,
-    "ocf_unit": "cr",
-    "ind_name": "Residential, Commercial Projects",
-    "ind_pe": 39.4,
-    "ind_n": 21
+    "ocf_unit": "cr"
    },
    "soft": {
     "f4": "total only"
@@ -9007,8 +8589,6 @@
     "f8": "FY25"
    },
    "m": {
-    "ocf": 268.0,
-    "ocf_unit": "cr",
     "objects": [
      [
       "Repayment / prepayment, in full or in part, of certain borrowings availed by the Company",
@@ -9064,11 +8644,8 @@
     "ebitda_margin": "50.69%",
     "de": 1.01,
     "de_period": "latest restated period (borrowing / net worth)",
-    "ind_name": "Commercial Services & Supplies",
-    "ind_pe": 24.5,
-    "ind_n": 23,
-    "cur_pe": 95.1,
-    "rel": 4.57
+    "ocf": 268.0,
+    "ocf_unit": "cr"
    },
    "soft": {
     "f4": "total only"
@@ -9113,8 +8690,6 @@
     "f8": "FY25"
    },
    "m": {
-    "ocf": 470.0,
-    "ocf_unit": "cr",
     "objects": [
      [
       "Repayment/pre-payment, in full or part of certain borrowings availed by Company",
@@ -9167,11 +8742,8 @@
     "ebitda_margin": "85.99%",
     "de": 105.14,
     "de_period": "latest restated period (borrowing / net worth)",
-    "ind_name": "Power",
-    "ind_pe": 22.7,
-    "ind_n": 22,
-    "cur_pe": 179.0,
-    "rel": 13.96
+    "ocf": 470.0,
+    "ocf_unit": "cr"
    },
    "soft": {
     "f4": "total only"
@@ -9271,12 +8843,7 @@
     "de": 1.25,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 2078.0,
-    "ocf_unit": "cr",
-    "ind_name": "Hospital",
-    "ind_pe": 55.6,
-    "ind_n": 25,
-    "cur_pe": 109.0,
-    "rel": 1.52
+    "ocf_unit": "cr"
    },
    "soft": {
     "f4": "total only"
@@ -9354,12 +8921,7 @@
     "pat_margin": "8.50%",
     "ebitda_margin": "16.49%",
     "ocf": 325.0,
-    "ocf_unit": "cr",
-    "ind_name": "Industrial Products",
-    "ind_pe": 71.5,
-    "ind_n": 23,
-    "cur_pe": 23.1,
-    "rel": 0.32
+    "ocf_unit": "cr"
    },
    "soft": {
     "f4": "total only",
@@ -9461,12 +9023,7 @@
     "de": 0.63,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 28.0,
-    "ocf_unit": "cr",
-    "ind_name": "IT Enabled Services",
-    "ind_pe": 40.1,
-    "ind_n": 25,
-    "cur_pe": 23.3,
-    "rel": 0.41
+    "ocf_unit": "cr"
    },
    "soft": {
     "f4": "total only"
@@ -9560,12 +9117,7 @@
     "de": 1.8,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 34.0,
-    "ocf_unit": "cr",
-    "ind_name": "Other Textile Products",
-    "ind_pe": 29.8,
-    "ind_n": 24,
-    "cur_pe": 6.58,
-    "rel": 0.62
+    "ocf_unit": "cr"
    },
    "soft": {
     "f4": "total only"
@@ -9660,11 +9212,7 @@
     "pat_margin": "5.60%",
     "ebitda_margin": "11.25%",
     "ocf": 5.0,
-    "ocf_unit": "cr",
-    "ind_name": "Other Textile Products",
-    "ind_pe": 29.8,
-    "ind_n": 24,
-    "rel": 0.86
+    "ocf_unit": "cr"
    },
    "soft": {
     "f4": "total only"
@@ -9761,12 +9309,7 @@
     "pat_margin": "8.80%",
     "ebitda_margin": "18.16%",
     "ocf": -6.0,
-    "ocf_unit": "cr",
-    "ind_name": "Computers - Software & Consulting",
-    "ind_pe": 19.7,
-    "ind_n": 24,
-    "cur_pe": 290.0,
-    "rel": 1.51
+    "ocf_unit": "cr"
    },
    "soft": {
     "f4": "total only"
@@ -9866,12 +9409,7 @@
     "de": 1.27,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -96.0,
-    "ocf_unit": "cr",
-    "ind_name": "Tour, Travel Related Services",
-    "ind_pe": 25.6,
-    "ind_n": 20,
-    "cur_pe": 89.3,
-    "rel": 4.38
+    "ocf_unit": "cr"
    },
    "soft": {
     "f4": "total only"
@@ -9972,10 +9510,7 @@
     "de": 0.0,
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -182.0,
-    "ocf_unit": "cr",
-    "ind_name": "Financial Technology (Fintech)",
-    "ind_pe": 23.0,
-    "ind_n": 12
+    "ocf_unit": "cr"
    },
    "soft": {
     "f4": "total only"
@@ -10084,12 +9619,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -44.4,
     "ocf_unit": "mn",
-    "ocf_period": "FY25 DRHP",
-    "ind_name": "Industrial Products",
-    "ind_pe": 71.5,
-    "ind_n": 23,
-    "cur_pe": 46.5,
-    "rel": 0.47
+    "ocf_period": "FY25 DRHP"
    },
    "post_pe": 33.43,
    "passed": 7,
@@ -10403,12 +9933,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 86.46,
     "ocf_unit": "mn",
-    "ocf_period": "FY25 DRHP",
-    "ind_name": "Auto Components & Equipments",
-    "ind_pe": 49.9,
-    "ind_n": 25,
-    "cur_pe": 70.4,
-    "rel": 0.84
+    "ocf_period": "FY25 DRHP"
    },
    "f3_ind": "P",
    "passed": 3,
@@ -10516,12 +10041,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 15937.68,
     "ocf_unit": "mn",
-    "ocf_period": "FY25 DRHP",
-    "ind_name": "Tour, Travel Related Services",
-    "ind_pe": 25.6,
-    "ind_n": 20,
-    "cur_pe": 25.9,
-    "rel": 0.63
+    "ocf_period": "FY25 DRHP"
    },
    "f3_ind": "P"
   },
@@ -10622,10 +10142,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -2189.83,
     "ocf_unit": "mn",
-    "ocf_period": "FY26 DRHP",
-    "ind_name": "Household Appliances",
-    "ind_pe": 38.0,
-    "ind_n": 21
+    "ocf_period": "FY26 DRHP"
    },
    "f3_ind": "F"
   },
@@ -10738,12 +10255,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": 136.72,
     "ocf_unit": "mn",
-    "ocf_period": "FY25 DRHP",
-    "ind_name": "Other Industrial Products",
-    "ind_pe": 31.9,
-    "ind_n": 23,
-    "cur_pe": 100.0,
-    "rel": 2.67
+    "ocf_period": "FY25 DRHP"
    },
    "f3_ind": "F"
   },
@@ -10844,12 +10356,7 @@
     "de_period": "latest restated period (borrowing / net worth)",
     "ocf": -17189.78,
     "ocf_unit": "mn",
-    "ocf_period": "FY26 DRHP",
-    "ind_name": "Other Financial Services",
-    "ind_pe": 23.6,
-    "ind_n": 17,
-    "cur_pe": 20.2,
-    "rel": 0.64
+    "ocf_period": "FY26 DRHP"
    },
    "f3_ind": "P"
   },
@@ -10893,7 +10400,7 @@
     "objects": [
      [
       "Tier I capital base to meet the future capital requirements including onward lending, arising out of growth of the business and assets",
-      null
+      1299.61
      ]
     ],
     "pe_pre": 13.6,
@@ -10902,7 +10409,7 @@
     "eps_post": 15.0,
     "mcap_pre": 8833.84,
     "mcap_post": 10200.05,
-    "promoter_pre": 60.23,
+    "promoter_pre": 60.41,
     "promoter_post": 52.32,
     "anchor_cr": 630.87,
     "sub_total": 2.45,
@@ -11076,11 +10583,11 @@
    "group": "Upcoming",
    "new": true,
    "timing": "17-Dec",
-   "status": "Open now",
+   "status": "Closed, awaiting listing",
    "flag": "Container maker. Rs 306.72 cr issue (32.8% fresh), band Rs 774-819; post-issue P/E 92x; promoter 96.12% pre / 71.40% post; revenue fell from Rs 328.94 cr (FY25) to Rs 121.23 cr (FY26). Added 15 Dec 2026.",
    "source_url": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
    "source_label": "Chittorgarh",
-   "f4": "U",
+   "f4": "P",
    "f8": "P",
    "sources": {
     "f1": "Fresh Rs 100.74 cr of Rs 306.72 cr = 32.8% < 90% (Chittorgarh)",
@@ -11089,7 +10596,8 @@
     "f5": "D/E 0.26 at Mar 2026 (Chittorgarh); operating cash flow FY26 +1,431.96 lakh (RHP https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796980920845.pdf p.463)",
     "f6": "Total income 244.77 -> 121.23 cr (FY24-26), a decline; PAT 26.19 -> 15.74 cr (Chittorgarh restated)",
     "f7": "Post-issue promoter holding 71.4% (Chittorgarh); no promoter shares pledged (RHP https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796980920845.pdf p.119)",
-    "f8": "Anchor allocation exists; no auditor qualification (SEBI APPL Containers Limited - DRHP p.33). Confirm in RHP"
+    "f8": "Anchor allocation exists; no auditor qualification (SEBI APPL Containers Limited - DRHP p.33). Confirm in RHP",
+    "f4": "Final subscription at close 21 Dec 2026: QIB (ex-anchor) 12.43x, NII 11.86x, retail 4.91x, total 8.55x (Chittorgarh https://www.chittorgarh.com/ipo_subscription/appl-containers-ipo/2643/)"
    },
    "u_reasons": {},
    "stale": {
@@ -11102,10 +10610,10 @@
    "f5": "P",
    "f6": "F",
    "f7": "P",
-   "passed": 4,
+   "passed": 5,
    "fails": 3,
-   "unknown": 1,
-   "verdict": "Review",
+   "unknown": 0,
+   "verdict": "Provisional",
    "m": {
     "objects": [
      [
@@ -11130,10 +10638,10 @@
     "promoter_pre": 96.12,
     "promoter_post": 71.4,
     "anchor_cr": 92.01,
-    "sub_total": 3.73,
-    "sub_qib": 10.71,
-    "sub_nii": 0.71,
-    "sub_retail": 1.04,
+    "sub_total": 8.55,
+    "sub_qib": 12.43,
+    "sub_nii": 11.86,
+    "sub_retail": 4.91,
     "rev_cagr": -29.6,
     "pat_cagr": -22.5,
     "revenue": [
@@ -11185,11 +10693,11 @@
    "group": "Upcoming",
    "new": true,
    "timing": "17-Dec",
-   "status": "Open now",
+   "status": "Closed, awaiting listing",
    "flag": "North-east hotel operator. Rs 418 cr issue (59.8% fresh), band Rs 255-268; post-issue P/E 47x; promoter 100% pre / 76.79% post; D/E 0.55. Added 15 Dec 2026.",
    "source_url": "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/",
    "source_label": "Chittorgarh",
-   "f4": "U",
+   "f4": "F",
    "f8": "P",
    "sources": {
     "f1": "Fresh Rs 250 cr of Rs 418 cr = 59.8% < 90% (Chittorgarh)",
@@ -11198,7 +10706,8 @@
     "f5": "D/E 0.55 at Mar 2026 (Chittorgarh); operating cash flow FY26 +294.00 mn (RHP https://cdn1.simplotel.com/generic_uploads/production/BXjNO7Xz/hotel_polo_towers_limited_red_herring_prospectus.pdf p.477)",
     "f6": "Total income 96.77 -> 137.14 cr (FY24-26): CAGR 19.0%; PAT 12.00 -> 21.67 cr: CAGR 34.4% (Chittorgarh restated)",
     "f7": "Post-issue promoter holding 76.79% (Chittorgarh); no promoter shares pledged (RHP https://cdn1.simplotel.com/generic_uploads/production/BXjNO7Xz/hotel_polo_towers_limited_red_herring_prospectus.pdf p.126)",
-    "f8": "Anchor allocation exists; no auditor qualification (SEBI Hotel Polo Towers Limited DRHP p.29). Confirm in RHP"
+    "f8": "Anchor allocation exists; no auditor qualification (SEBI Hotel Polo Towers Limited DRHP p.29). Confirm in RHP",
+    "f4": "Final subscription at close 21 Dec 2026: QIB (ex-anchor) 2.14x, NII 1.53x, retail 0.36x, total 1.12x (<3x) (Chittorgarh https://www.chittorgarh.com/ipo_subscription/hotel-polo-towers-ipo/2649/)"
    },
    "u_reasons": {},
    "stale": {
@@ -11212,8 +10721,8 @@
    "f6": "P",
    "f7": "P",
    "passed": 5,
-   "fails": 2,
-   "unknown": 1,
+   "fails": 3,
+   "unknown": 0,
    "verdict": "Provisional",
    "m": {
     "objects": [
@@ -11251,10 +10760,10 @@
     "promoter_pre": 100.0,
     "promoter_post": 76.79,
     "anchor_cr": 125.4,
-    "sub_total": 0.09,
-    "sub_qib": 0.0,
-    "sub_nii": 0.25,
-    "sub_retail": 0.07,
+    "sub_total": 1.12,
+    "sub_qib": 2.14,
+    "sub_nii": 1.53,
+    "sub_retail": 0.36,
     "rev_cagr": 19.0,
     "pat_cagr": 34.4,
     "revenue": [
@@ -11302,11 +10811,11 @@
    "group": "Upcoming",
    "new": true,
    "timing": "17-Dec",
-   "status": "Open now",
+   "status": "Closed, awaiting listing",
    "flag": "Rs 293.02 cr issue (62% fresh), band Rs 145-153; proceeds mainly buy into associates Altra Agro-Chem and Altra Pharma-Chem; low margin (PAT 2%); D/E 1.63; operating cash flow negative in FY26. Added 15 Dec 2026.",
    "source_url": "https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/",
    "source_label": "Chittorgarh",
-   "f4": "U",
+   "f4": "P",
    "f8": "P",
    "sources": {
     "f1": "Fresh Rs 181.60 cr of Rs 293.02 cr = 62.0% < 90% (Chittorgarh)",
@@ -11315,7 +10824,8 @@
     "f5": "D/E 1.63 at Mar 2026 > 1 (Chittorgarh); operating cash flow FY26 -251.53 mn (RHP https://www.smccapitals.com/uploads/compliancedocuments/7c299ef241434c41-uijnpharmarhp.pdf p.44)",
     "f6": "Total income 1,497.33 -> 2,211.26 cr (FY24-26): CAGR 21.5%; PAT 16.01 -> 45.16 cr: CAGR 67.9% (Chittorgarh restated)",
     "f7": "Post-issue promoter holding 70.13% (Chittorgarh); no promoter shares pledged (RHP https://www.smccapitals.com/uploads/compliancedocuments/7c299ef241434c41-uijnpharmarhp.pdf p.173)",
-    "f8": "Anchor allocation exists; no auditor qualification (SEBI Ujin Pharma Ltd. - DRHP Ujin P p.329). Confirm in RHP"
+    "f8": "Anchor allocation exists; no auditor qualification (SEBI Ujin Pharma Ltd. - DRHP Ujin P p.329). Confirm in RHP",
+    "f4": "Final subscription at close 21 Dec 2026: QIB (ex-anchor) 14.38x, NII 16.35x, retail 4.15x, total 9.69x (Chittorgarh https://www.chittorgarh.com/ipo_subscription/ujin-pharma-ipo/3154/)"
    },
    "u_reasons": {},
    "stale": {
@@ -11328,9 +10838,9 @@
    "f5": "F",
    "f6": "P",
    "f7": "P",
-   "passed": 5,
+   "passed": 6,
    "fails": 2,
-   "unknown": 1,
+   "unknown": 0,
    "verdict": "Provisional",
    "m": {
     "objects": [
@@ -11360,10 +10870,10 @@
     "promoter_pre": 98.5,
     "promoter_post": 61.24,
     "anchor_cr": 87.9,
-    "sub_total": 1.42,
-    "sub_qib": 2.76,
-    "sub_nii": 1.86,
-    "sub_retail": 0.46,
+    "sub_total": 9.69,
+    "sub_qib": 14.38,
+    "sub_nii": 16.35,
+    "sub_retail": 4.15,
     "rev_cagr": 21.5,
     "pat_cagr": 68.0,
     "revenue": [
@@ -11415,11 +10925,11 @@
    "group": "Upcoming",
    "new": true,
    "timing": "17-Dec",
-   "status": "Open now",
+   "status": "Closed, awaiting listing",
    "flag": "Brewer. Offer for sale only, Rs 3,672.80 cr, band Rs 404-425; post-issue P/E 39.9x; promoter 100% pre / 85% post; almost debt-free; revenue growth below 5% a year. Added 15 Dec 2026.",
    "source_url": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/",
    "source_label": "Chittorgarh",
-   "f4": "U",
+   "f4": "P",
    "f8": "P",
    "sources": {
     "f1": "Offer for sale only: fresh 0% (Chittorgarh)",
@@ -11428,7 +10938,8 @@
     "f5": "D/E 0.01 at Mar 2026 (Chittorgarh); operating cash flow FY26 +3,011.53 mn (RHP https://investmentbank.kotak.com//kib-cms/sites/default/files/offer-documets/Carlsberg%20India%20Limited%20-%20RHP.pdf p.94)",
     "f6": "Total income 8,022.54 -> 8,814.96 cr (FY24-26): CAGR 4.8% < 15% (PAT CAGR 29.0%) (Chittorgarh restated)",
     "f7": "Post-issue promoter holding 85% (Chittorgarh); shareholding pattern shows no pledged or encumbered promoter shares (RHP https://investmentbank.kotak.com//kib-cms/sites/default/files/offer-documets/Carlsberg%20India%20Limited%20-%20RHP.pdf p.120)",
-    "f8": "Anchor allocation exists; no auditor qualification (SEBI Carlsberg India Limited- UDRHP p.271). Confirm in RHP"
+    "f8": "Anchor allocation exists; no auditor qualification (SEBI Carlsberg India Limited- UDRHP p.271). Confirm in RHP",
+    "f4": "Final subscription at close 21 Dec 2026: QIB (ex-anchor) 178.00x, NII 46.57x, retail 7.84x, total 64.75x (Chittorgarh https://www.chittorgarh.com/ipo_subscription/carlsberg-india-ipo/3190/)"
    },
    "u_reasons": {},
    "stale": {
@@ -11441,9 +10952,9 @@
    "f5": "P",
    "f6": "F",
    "f7": "P",
-   "passed": 3,
+   "passed": 4,
    "fails": 4,
-   "unknown": 1,
+   "unknown": 0,
    "verdict": "Review",
    "m": {
     "pe_pre": 45.8,
@@ -11455,10 +10966,10 @@
     "promoter_pre": 100.0,
     "promoter_post": 85.0,
     "anchor_cr": 1101.84,
-    "sub_total": 2.32,
-    "sub_qib": 0.28,
-    "sub_nii": 5.44,
-    "sub_retail": 2.15,
+    "sub_total": 64.75,
+    "sub_qib": 178.0,
+    "sub_nii": 46.57,
+    "sub_retail": 7.84,
     "rev_cagr": 4.8,
     "pat_cagr": 29.0,
     "revenue": [
@@ -11568,10 +11079,10 @@
     "promoter_pre": 99.53,
     "promoter_post": 87.37,
     "anchor_cr": 330.0,
-    "sub_total": 3.09,
-    "sub_qib": 0.01,
-    "sub_nii": 7.12,
-    "sub_retail": 3.12,
+    "sub_total": 17.76,
+    "sub_qib": 0.24,
+    "sub_nii": 52.52,
+    "sub_retail": 12.88,
     "rev_cagr": 65.5,
     "pat_cagr": 49.4,
     "revenue": [
@@ -11623,7 +11134,7 @@
    "group": "Upcoming",
    "new": true,
    "timing": "22-Dec",
-   "status": "Upcoming",
+   "status": "Open now",
    "flag": "Unmanned maritime/aerial systems maker. Rs 3,409 cr issue (35.2% fresh), band Rs 93-98. Added 18 Dec 2026.",
    "source_url": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/",
    "source_label": "Chittorgarh",
@@ -11676,6 +11187,11 @@
     "mcap_post": 21630.37,
     "promoter_pre": 62.27,
     "promoter_post": 36.16,
+    "anchor_cr": 1508.27,
+    "sub_total": 0.04,
+    "sub_qib": 0.0,
+    "sub_nii": 0.03,
+    "sub_retail": 0.16,
     "rev_cagr": 157.1,
     "revenue": [
      231.26,
@@ -11727,7 +11243,7 @@
    "group": "Upcoming",
    "new": true,
    "timing": "22-Dec",
-   "status": "Upcoming",
+   "status": "Open now",
    "flag": "Chemicals maker. Rs 400 cr issue (100% fresh), band Rs 134-142. Added 18 Dec 2026.",
    "source_url": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/",
    "source_label": "Chittorgarh",
@@ -11776,6 +11292,11 @@
     "mcap_post": 1400.97,
     "promoter_pre": 73.22,
     "promoter_post": 52.32,
+    "anchor_cr": 120.0,
+    "sub_total": 0.09,
+    "sub_qib": 0.0,
+    "sub_nii": 0.13,
+    "sub_retail": 0.13,
     "rev_cagr": 30.8,
     "pat_cagr": 50.8,
     "revenue": [
@@ -11828,7 +11349,7 @@
    "group": "Upcoming",
    "new": true,
    "timing": "22-Dec",
-   "status": "Upcoming",
+   "status": "Open now",
    "flag": "Real estate developer. Rs 134.64 cr issue (90.9% fresh), band Rs 129-136. Added 18 Dec 2026.",
    "source_url": "https://www.chittorgarh.com/ipo/krishna-buildspace-ipo/2839/",
    "source_label": "Chittorgarh",
@@ -11877,6 +11398,11 @@
     "mcap_post": 536.53,
     "promoter_pre": 95.24,
     "promoter_post": 71.23,
+    "anchor_cr": 40.39,
+    "sub_total": 0.01,
+    "sub_qib": 0.0,
+    "sub_nii": 0.01,
+    "sub_retail": 0.02,
     "rev_cagr": 21.9,
     "pat_cagr": 49.0,
     "revenue": [
@@ -11998,6 +11524,204 @@
     "pat_margin": "13.00%",
     "ebitda_margin": "21.39%",
     "de": 0.44,
+    "de_period": "latest restated period (borrowing / net worth)"
+   },
+   "f3_ind": "F",
+   "passed": 2,
+   "fails": 4,
+   "unknown": 2,
+   "verdict": "Rejected"
+  },
+  {
+   "company": "Shriram Food Industry",
+   "group": "Upcoming",
+   "new": true,
+   "timing": "28-Dec",
+   "status": "Upcoming",
+   "flag": "Fresh Rs 120.79 cr + OFS Rs 29.64 cr (80.3% fresh), band Rs 52-57; entire Rs 70 cr of objects is borrowing repayment; post-issue P/E 10.9x; promoter 100% pre / 74.90% post; revenue CAGR FY24-26 42.9%, PAT CAGR 49.5%; D/E 0.92 (Mar 2026), 1.33 (Jun 2026). Opens 28 Dec 2026. Added 22 Dec 2026.",
+   "source_url": "https://www.chittorgarh.com/ipo/shriram-food-industry-ipo/2613/",
+   "source_label": "Chittorgarh",
+   "f1": "F",
+   "f2": "F",
+   "f3": "P",
+   "f4": "U",
+   "f5": "P",
+   "f6": "P",
+   "f7": "P",
+   "f8": "U",
+   "sources": {
+    "f1": "Fresh Rs 120.79 cr of Rs 150.43 cr = 80.3% < 90% (Chittorgarh)",
+    "f2": "Objects: only borrowing repayment Rs 70 cr plus general corporate purposes; no productive capex (Chittorgarh objects table)",
+    "f3": "Post-issue P/E 10.9x at upper band (EPS Rs 5.23) <= 25x (Chittorgarh valuation table, 22 Dec 2026)",
+    "f5": "Operating cash flow FY26 +8,868.17 lakhs (6,980.97 outflow for Jun 2026 quarter) (RHP https://cmsapi.choiceindia.com/assets/e30ec02b-13e8-4a8c-bba7-d97fffbbe6e9 p.294, p.362); D/E 0.92 at Mar 2026 (Chittorgarh KPI; 1.33 at Jun 2026)",
+    "f6": "Total income 674.07 (FY24) -> 1,375.62 cr (FY26): CAGR 42.9%; PAT 14.48 -> 32.35 cr: CAGR 49.5% (Chittorgarh restated)",
+    "f7": "Post-issue promoter holding 74.90% (Chittorgarh); none of promoter shares pledged (RHP https://cmsapi.choiceindia.com/assets/e30ec02b-13e8-4a8c-bba7-d97fffbbe6e9 p.114)"
+   },
+   "u_reasons": {
+    "f8": "Anchor allocation not yet made; auditor qualification not verified (RHP notes CARO observations p.57, opinion not checked)",
+    "f4": "Bidding not yet open"
+   },
+   "stale": {},
+   "soft": {},
+   "m": {
+    "objects": [
+     [
+      "Repayment and/or pre-payment, in full or part, of certain borrowings availed by Company from banks or financial institutions",
+      70.0
+     ],
+     [
+      "General Corporate Purposes",
+      null
+     ]
+    ],
+    "pe_pre": 14.81,
+    "pe_post": 10.9,
+    "eps_pre": 3.85,
+    "eps_post": 5.23,
+    "mcap_pre": 478.8,
+    "mcap_post": 599.64,
+    "promoter_pre": 100.0,
+    "promoter_post": 74.9,
+    "rev_cagr": 42.9,
+    "pat_cagr": 49.5,
+    "revenue": [
+     508.22,
+     1375.62,
+     1370.71,
+     674.07
+    ],
+    "pat": [
+     13.76,
+     32.35,
+     42.76,
+     14.48
+    ],
+    "periods": [
+     "30 Jun 2026",
+     "31 Mar 2026",
+     "31 Mar 2025",
+     "31 Mar 2024"
+    ],
+    "borrowing": [
+     254.51,
+     162.83,
+     222.36,
+     24.03
+    ],
+    "networth": [
+     191.36,
+     177.45,
+     145.69,
+     102.96
+    ],
+    "de_calc": 1.33,
+    "roe": "7.46%",
+    "roce": "5.45%",
+    "ronw": "7.46%",
+    "pat_margin": "2.71%",
+    "ebitda_margin": "4.47%",
+    "de": 1.33,
+    "de_period": "latest restated period (borrowing / net worth)"
+   },
+   "f3_ind": "P",
+   "passed": 4,
+   "fails": 2,
+   "unknown": 2,
+   "verdict": "Review"
+  },
+  {
+   "company": "Oswal Cables",
+   "group": "Upcoming",
+   "new": true,
+   "timing": "28-Dec",
+   "status": "Upcoming",
+   "flag": "Fresh Rs 300 cr + OFS Rs 135 cr (69.0% fresh), band Rs 100-106; capex Rs 178.74 cr vs debt repayment Rs 48 cr; post-issue P/E 26.0x; promoter 93% pre / 75.04% post; FY26 operating cash flow negative; D/E 1.70. Opens 28 Dec 2026. Added 22 Dec 2026.",
+   "source_url": "https://www.chittorgarh.com/ipo/oswal-cables-ipo/2677/",
+   "source_label": "Chittorgarh",
+   "f1": "F",
+   "f2": "P",
+   "f3": "F",
+   "f4": "U",
+   "f5": "F",
+   "f6": "F",
+   "f7": "P",
+   "f8": "U",
+   "sources": {
+    "f1": "Fresh Rs 300 cr of Rs 435 cr = 69.0% < 90% (Chittorgarh)",
+    "f2": "Objects: new project capex Rs 178.74 cr vs borrowing repayment Rs 48 cr (Chittorgarh objects table)",
+    "f3": "Post-issue P/E 26.04x at upper band (EPS Rs 4.07) > 25x (Chittorgarh valuation table, 22 Dec 2026)",
+    "f5": "Operating cash flow FY26 -525.01 mn (FY25 +492.17; Sep 2026 half-year +70.98) (RHP https://oswalcables.com/wp-content/uploads/2026/12/RHP.pdf p.82); D/E 1.70 at Mar 2026 (Chittorgarh KPI)",
+    "f6": "Total income 504.46 (FY24) -> 626.47 cr (FY26): CAGR 11.4% < 15%; PAT 26.74 -> 28.93 cr: CAGR 4.0% (Chittorgarh restated)",
+    "f7": "Post-issue promoter holding 75.04% (Chittorgarh); none of promoter shares pledged (RHP https://oswalcables.com/wp-content/uploads/2026/12/RHP.pdf p.114)"
+   },
+   "u_reasons": {
+    "f8": "Anchor allocation not yet made; auditor qualification not verified in RHP",
+    "f4": "Bidding not yet open"
+   },
+   "stale": {},
+   "soft": {},
+   "m": {
+    "objects": [
+     [
+      "Funding capital expenditure requirements for setting up a new project",
+      178.74
+     ],
+     [
+      "Repayment/pre-payment, in part or full, of certain borrowings availed by Company",
+      48.0
+     ],
+     [
+      "General Corporate Purposes",
+      null
+     ]
+    ],
+    "pe_pre": 69.28,
+    "pe_post": 26.04,
+    "eps_pre": 1.53,
+    "eps_post": 4.07,
+    "mcap_pre": 2003.4,
+    "mcap_post": 2303.4,
+    "promoter_pre": 93.0,
+    "promoter_post": 75.04,
+    "rev_cagr": 11.4,
+    "pat_cagr": 4.0,
+    "revenue": [
+     657.11,
+     626.47,
+     638.9,
+     504.46
+    ],
+    "pat": [
+     44.23,
+     28.93,
+     29.77,
+     26.74
+    ],
+    "periods": [
+     "30 Sep 2026",
+     "31 Mar 2026",
+     "31 Mar 2025",
+     "31 Mar 2024"
+    ],
+    "borrowing": [
+     314.13,
+     233.32,
+     118.43,
+     104.34
+    ],
+    "networth": [
+     181.77,
+     137.45,
+     108.58,
+     78.95
+    ],
+    "de_calc": 1.73,
+    "roe": "24.33%",
+    "roce": "13.53%",
+    "ronw": "24.33%",
+    "pat_margin": "6.73%",
+    "ebitda_margin": "10.42%",
+    "de": 1.73,
     "de_period": "latest restated period (borrowing / net worth)"
    },
    "f3_ind": "F",
